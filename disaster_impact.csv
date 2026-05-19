@@ -1,0 +1,1373 @@
+year,state,crop,disaster_type,affected_area_ha,loss_tons,loss_value_cr,recovery_percent
+2018,Andhra Pradesh,Rice,None,2799,10968,10,72
+2018,Andhra Pradesh,Wheat,Flood,7751,1426,76,100
+2018,Andhra Pradesh,Maize,None,11461,10198,25,75
+2018,Andhra Pradesh,Millet,Drought,8804,2505,60,58
+2018,Andhra Pradesh,Cotton,Flood,6314,7396,18,53
+2018,Andhra Pradesh,Sugarcane,Drought,6720,8124,15,64
+2018,Andhra Pradesh,Pulses,Flood,14598,8820,9,57
+2018,Arunachal Pradesh,Rice,Heatwave,6572,10134,56,64
+2018,Arunachal Pradesh,Wheat,Cyclone,1956,2540,52,73
+2018,Arunachal Pradesh,Maize,Cyclone,5146,962,59,85
+2018,Arunachal Pradesh,Millet,None,1365,10435,6,62
+2018,Arunachal Pradesh,Cotton,Flood,14731,5051,72,94
+2018,Arunachal Pradesh,Sugarcane,Cyclone,8477,3994,62,99
+2018,Arunachal Pradesh,Pulses,Cyclone,774,10819,69,73
+2018,Assam,Rice,Drought,9019,2974,54,34
+2018,Assam,Wheat,Cyclone,5867,10530,30,73
+2018,Assam,Maize,None,10083,8161,64,74
+2018,Assam,Millet,Heatwave,6671,737,65,44
+2018,Assam,Cotton,None,3693,3085,6,49
+2018,Assam,Sugarcane,Flood,6857,2060,71,70
+2018,Assam,Pulses,Flood,9611,11607,23,65
+2018,Bihar,Rice,Drought,8614,9319,51,79
+2018,Bihar,Wheat,Flood,10186,10845,7,67
+2018,Bihar,Maize,Flood,14225,8951,55,55
+2018,Bihar,Millet,Heatwave,14785,5413,67,85
+2018,Bihar,Cotton,None,12223,11083,60,37
+2018,Bihar,Sugarcane,None,6029,10178,72,96
+2018,Bihar,Pulses,None,14283,10250,26,67
+2018,Chhattisgarh,Rice,Flood,7847,6928,55,60
+2018,Chhattisgarh,Wheat,Heatwave,12698,7831,21,88
+2018,Chhattisgarh,Maize,Heatwave,12123,11702,71,62
+2018,Chhattisgarh,Millet,Heatwave,3320,10833,78,72
+2018,Chhattisgarh,Cotton,Cyclone,9517,3688,50,54
+2018,Chhattisgarh,Sugarcane,Heatwave,7682,6636,49,47
+2018,Chhattisgarh,Pulses,Cyclone,14125,3811,52,99
+2018,Goa,Rice,Drought,11275,6297,72,92
+2018,Goa,Wheat,None,10084,9688,34,94
+2018,Goa,Maize,Flood,13596,7939,66,63
+2018,Goa,Millet,Flood,14815,11050,72,46
+2018,Goa,Cotton,Flood,11332,10264,24,68
+2018,Goa,Sugarcane,None,8363,5952,61,62
+2018,Goa,Pulses,Flood,13901,6324,11,86
+2018,Gujarat,Rice,Heatwave,1375,778,62,67
+2018,Gujarat,Wheat,None,7087,3254,69,65
+2018,Gujarat,Maize,Cyclone,3725,1396,12,94
+2018,Gujarat,Millet,Flood,1396,9878,15,48
+2018,Gujarat,Cotton,Flood,2030,5740,72,74
+2018,Gujarat,Sugarcane,Drought,13859,7886,53,41
+2018,Gujarat,Pulses,Heatwave,2057,7836,76,48
+2018,Haryana,Rice,Heatwave,9956,5801,51,95
+2018,Haryana,Wheat,Heatwave,14928,735,27,41
+2018,Haryana,Maize,Heatwave,8544,6219,62,73
+2018,Haryana,Millet,Drought,14303,3791,61,82
+2018,Haryana,Cotton,None,9458,10498,12,65
+2018,Haryana,Sugarcane,Flood,10506,2447,20,64
+2018,Haryana,Pulses,Heatwave,5955,6785,65,91
+2018,Himachal Pradesh,Rice,Heatwave,2929,2628,76,61
+2018,Himachal Pradesh,Wheat,Cyclone,7672,7279,47,79
+2018,Himachal Pradesh,Maize,Cyclone,11289,865,76,36
+2018,Himachal Pradesh,Millet,Heatwave,7189,6162,42,36
+2018,Himachal Pradesh,Cotton,Drought,2011,5991,31,68
+2018,Himachal Pradesh,Sugarcane,Drought,1069,5604,20,93
+2018,Himachal Pradesh,Pulses,Flood,5925,11895,31,91
+2018,Jharkhand,Rice,Cyclone,12711,2394,19,76
+2018,Jharkhand,Wheat,Flood,6690,6370,63,51
+2018,Jharkhand,Maize,Heatwave,4335,10493,32,79
+2018,Jharkhand,Millet,None,4358,7053,7,84
+2018,Jharkhand,Cotton,Drought,618,10677,11,56
+2018,Jharkhand,Sugarcane,Drought,11380,6143,61,69
+2018,Jharkhand,Pulses,Cyclone,14627,8443,13,67
+2018,Karnataka,Rice,Drought,7654,2670,69,49
+2018,Karnataka,Wheat,Flood,13512,9025,9,65
+2018,Karnataka,Maize,Cyclone,6040,4829,78,45
+2018,Karnataka,Millet,Flood,7779,9825,55,52
+2018,Karnataka,Cotton,Drought,10697,9826,13,79
+2018,Karnataka,Sugarcane,Flood,6532,1970,75,67
+2018,Karnataka,Pulses,Cyclone,5199,5232,33,59
+2018,Kerala,Rice,Drought,13706,7851,38,99
+2018,Kerala,Wheat,None,1533,10651,40,46
+2018,Kerala,Maize,None,3588,7201,68,98
+2018,Kerala,Millet,None,12031,4975,23,92
+2018,Kerala,Cotton,Flood,3071,7674,75,99
+2018,Kerala,Sugarcane,Flood,7927,1341,76,99
+2018,Kerala,Pulses,None,6013,4070,75,89
+2018,Madhya Pradesh,Rice,Cyclone,9844,9844,68,71
+2018,Madhya Pradesh,Wheat,Flood,11479,461,12,36
+2018,Madhya Pradesh,Maize,Heatwave,5306,4414,45,76
+2018,Madhya Pradesh,Millet,Cyclone,4294,554,61,47
+2018,Madhya Pradesh,Cotton,Heatwave,556,8617,52,67
+2018,Madhya Pradesh,Sugarcane,Cyclone,13461,3679,35,67
+2018,Madhya Pradesh,Pulses,Flood,1837,8994,75,38
+2018,Maharashtra,Rice,Heatwave,5794,3249,51,30
+2018,Maharashtra,Wheat,Heatwave,5261,9397,53,95
+2018,Maharashtra,Maize,Heatwave,4777,2007,68,42
+2018,Maharashtra,Millet,Drought,6591,2610,54,54
+2018,Maharashtra,Cotton,Heatwave,9212,8525,78,34
+2018,Maharashtra,Sugarcane,Drought,5822,8063,7,40
+2018,Maharashtra,Pulses,Heatwave,3227,11605,30,40
+2018,Manipur,Rice,Drought,2494,1528,54,54
+2018,Manipur,Wheat,Drought,12601,6658,44,62
+2018,Manipur,Maize,Cyclone,8904,6801,57,48
+2018,Manipur,Millet,Cyclone,9088,9877,72,94
+2018,Manipur,Cotton,Flood,5938,11469,73,84
+2018,Manipur,Sugarcane,Drought,7001,5854,20,89
+2018,Manipur,Pulses,Flood,5893,333,40,96
+2018,Meghalaya,Rice,Drought,1053,8590,11,45
+2018,Meghalaya,Wheat,Cyclone,14004,5236,15,86
+2018,Meghalaya,Maize,Flood,12634,4430,19,74
+2018,Meghalaya,Millet,None,5394,4387,28,47
+2018,Meghalaya,Cotton,Flood,2211,1059,53,70
+2018,Meghalaya,Sugarcane,None,1068,11134,33,91
+2018,Meghalaya,Pulses,Drought,1583,1968,38,100
+2018,Mizoram,Rice,Cyclone,7176,10326,80,89
+2018,Mizoram,Wheat,Cyclone,13128,6316,12,30
+2018,Mizoram,Maize,None,4005,3600,37,73
+2018,Mizoram,Millet,None,8760,3916,25,32
+2018,Mizoram,Cotton,Flood,2377,3635,51,81
+2018,Mizoram,Sugarcane,None,13498,4756,54,43
+2018,Mizoram,Pulses,Drought,3826,4653,31,92
+2018,Nagaland,Rice,Cyclone,13628,10510,19,36
+2018,Nagaland,Wheat,Flood,11807,9895,64,78
+2018,Nagaland,Maize,Drought,8977,6829,49,69
+2018,Nagaland,Millet,None,12602,6621,28,95
+2018,Nagaland,Cotton,Flood,14278,7861,72,38
+2018,Nagaland,Sugarcane,Heatwave,13987,10716,72,53
+2018,Nagaland,Pulses,None,13614,310,8,82
+2018,Odisha,Rice,Cyclone,13344,4722,48,34
+2018,Odisha,Wheat,Drought,6603,3688,40,67
+2018,Odisha,Maize,Cyclone,4505,535,5,98
+2018,Odisha,Millet,Cyclone,7916,729,77,89
+2018,Odisha,Cotton,None,12552,3697,48,74
+2018,Odisha,Sugarcane,None,4454,2429,53,31
+2018,Odisha,Pulses,Flood,10484,1718,14,90
+2018,Punjab,Rice,Heatwave,12133,690,77,38
+2018,Punjab,Wheat,Drought,4661,10017,40,93
+2018,Punjab,Maize,None,10109,10665,13,56
+2018,Punjab,Millet,Heatwave,13840,5103,72,48
+2018,Punjab,Cotton,Drought,712,9064,21,40
+2018,Punjab,Sugarcane,Drought,14213,3598,11,45
+2018,Punjab,Pulses,Drought,5280,892,42,99
+2018,Rajasthan,Rice,Drought,3909,7460,79,36
+2018,Rajasthan,Wheat,Drought,5284,8812,55,68
+2018,Rajasthan,Maize,Flood,12255,804,43,67
+2018,Rajasthan,Millet,Drought,6654,3537,41,65
+2018,Rajasthan,Cotton,None,10549,1429,61,86
+2018,Rajasthan,Sugarcane,Flood,578,10330,42,99
+2018,Rajasthan,Pulses,Drought,12652,10580,49,70
+2018,Sikkim,Rice,Heatwave,2469,1067,38,41
+2018,Sikkim,Wheat,Drought,11916,2479,72,70
+2018,Sikkim,Maize,None,6038,1416,80,61
+2018,Sikkim,Millet,Flood,10663,7238,23,60
+2018,Sikkim,Cotton,Cyclone,1242,4632,20,88
+2018,Sikkim,Sugarcane,Heatwave,1489,2220,63,85
+2018,Sikkim,Pulses,Heatwave,13594,11672,67,73
+2018,Tamil Nadu,Rice,Cyclone,10653,1481,55,33
+2018,Tamil Nadu,Wheat,Drought,1039,3748,65,75
+2018,Tamil Nadu,Maize,Heatwave,1183,8290,78,77
+2018,Tamil Nadu,Millet,Heatwave,8219,8753,43,97
+2018,Tamil Nadu,Cotton,None,1234,10160,40,85
+2018,Tamil Nadu,Sugarcane,None,12926,3634,42,95
+2018,Tamil Nadu,Pulses,Cyclone,12699,2458,75,33
+2018,Telangana,Rice,Cyclone,11772,6863,37,54
+2018,Telangana,Wheat,None,3972,1535,65,93
+2018,Telangana,Maize,Flood,12352,867,65,76
+2018,Telangana,Millet,Cyclone,8555,10310,11,87
+2018,Telangana,Cotton,Heatwave,9334,5247,28,85
+2018,Telangana,Sugarcane,Flood,13699,6759,36,74
+2018,Telangana,Pulses,None,9546,5626,21,88
+2018,Tripura,Rice,Cyclone,13119,7857,70,79
+2018,Tripura,Wheat,Cyclone,2035,3765,7,40
+2018,Tripura,Maize,Cyclone,5177,2884,80,31
+2018,Tripura,Millet,None,8268,8817,75,98
+2018,Tripura,Cotton,Drought,6809,9700,50,78
+2018,Tripura,Sugarcane,Flood,11010,1924,78,70
+2018,Tripura,Pulses,None,2979,7742,46,37
+2018,Uttar Pradesh,Rice,Flood,3044,11032,58,94
+2018,Uttar Pradesh,Wheat,None,12172,9648,31,47
+2018,Uttar Pradesh,Maize,Cyclone,1496,10318,72,41
+2018,Uttar Pradesh,Millet,Flood,11692,7460,62,86
+2018,Uttar Pradesh,Cotton,Cyclone,14579,9341,50,42
+2018,Uttar Pradesh,Sugarcane,Cyclone,6923,706,42,44
+2018,Uttar Pradesh,Pulses,None,3541,6815,14,87
+2018,Uttarakhand,Rice,None,3228,7533,24,47
+2018,Uttarakhand,Wheat,Cyclone,14928,5466,21,89
+2018,Uttarakhand,Maize,Heatwave,7849,1368,27,44
+2018,Uttarakhand,Millet,Flood,4490,3258,76,72
+2018,Uttarakhand,Cotton,Drought,5793,10774,59,83
+2018,Uttarakhand,Sugarcane,Heatwave,8325,6874,57,40
+2018,Uttarakhand,Pulses,Drought,6578,8552,17,50
+2018,West Bengal,Rice,Drought,11567,7330,63,53
+2018,West Bengal,Wheat,Heatwave,5564,10481,55,70
+2018,West Bengal,Maize,Flood,12461,6122,79,76
+2018,West Bengal,Millet,Flood,6091,994,45,66
+2018,West Bengal,Cotton,Heatwave,7561,5994,15,99
+2018,West Bengal,Sugarcane,Drought,12745,10087,57,36
+2018,West Bengal,Pulses,Cyclone,10377,6905,14,81
+2019,Andhra Pradesh,Rice,Heatwave,7453,8133,38,95
+2019,Andhra Pradesh,Wheat,Drought,2844,8610,27,90
+2019,Andhra Pradesh,Maize,Cyclone,13668,4270,74,100
+2019,Andhra Pradesh,Millet,Cyclone,3786,1076,5,96
+2019,Andhra Pradesh,Cotton,Cyclone,4388,1311,23,67
+2019,Andhra Pradesh,Sugarcane,None,8611,6349,30,99
+2019,Andhra Pradesh,Pulses,Drought,13617,4334,10,64
+2019,Arunachal Pradesh,Rice,Heatwave,13299,11836,17,40
+2019,Arunachal Pradesh,Wheat,Heatwave,6380,4336,9,88
+2019,Arunachal Pradesh,Maize,Cyclone,11156,10227,40,68
+2019,Arunachal Pradesh,Millet,Cyclone,6259,2417,72,99
+2019,Arunachal Pradesh,Cotton,None,10265,2215,19,75
+2019,Arunachal Pradesh,Sugarcane,Drought,6057,1743,35,95
+2019,Arunachal Pradesh,Pulses,Cyclone,1438,11389,41,55
+2019,Assam,Rice,Cyclone,2138,1278,48,31
+2019,Assam,Wheat,None,14099,332,74,43
+2019,Assam,Maize,Heatwave,1901,3462,39,97
+2019,Assam,Millet,Drought,13556,11069,18,94
+2019,Assam,Cotton,Cyclone,5487,669,45,67
+2019,Assam,Sugarcane,Cyclone,1693,5969,73,96
+2019,Assam,Pulses,Heatwave,9189,11236,26,44
+2019,Bihar,Rice,Drought,5694,3484,70,88
+2019,Bihar,Wheat,Drought,1447,7668,30,95
+2019,Bihar,Maize,None,1681,4795,53,97
+2019,Bihar,Millet,None,13932,6331,11,37
+2019,Bihar,Cotton,Cyclone,7765,11906,52,42
+2019,Bihar,Sugarcane,Drought,5977,8230,64,54
+2019,Bihar,Pulses,None,13227,2111,6,31
+2019,Chhattisgarh,Rice,Flood,7140,9245,48,76
+2019,Chhattisgarh,Wheat,Cyclone,2949,7686,76,36
+2019,Chhattisgarh,Maize,Heatwave,12736,1059,57,84
+2019,Chhattisgarh,Millet,Cyclone,944,11913,65,73
+2019,Chhattisgarh,Cotton,None,2931,11412,76,96
+2019,Chhattisgarh,Sugarcane,Flood,1169,986,65,45
+2019,Chhattisgarh,Pulses,Drought,4173,1378,56,95
+2019,Goa,Rice,Heatwave,13725,3319,14,72
+2019,Goa,Wheat,Cyclone,3907,2174,37,43
+2019,Goa,Maize,Drought,8083,9805,45,95
+2019,Goa,Millet,Flood,9109,4669,56,71
+2019,Goa,Cotton,Flood,13264,10113,40,38
+2019,Goa,Sugarcane,Cyclone,13002,11710,58,31
+2019,Goa,Pulses,Cyclone,681,7221,12,55
+2019,Gujarat,Rice,Cyclone,2745,4224,38,50
+2019,Gujarat,Wheat,None,3307,10562,11,43
+2019,Gujarat,Maize,None,13443,4889,37,81
+2019,Gujarat,Millet,Drought,7033,5234,47,34
+2019,Gujarat,Cotton,None,6547,10312,45,55
+2019,Gujarat,Sugarcane,Cyclone,8428,10686,62,60
+2019,Gujarat,Pulses,Drought,5505,9441,37,78
+2019,Haryana,Rice,Heatwave,6746,11051,27,84
+2019,Haryana,Wheat,Heatwave,4513,6672,37,65
+2019,Haryana,Maize,Drought,3841,5102,13,33
+2019,Haryana,Millet,Heatwave,14695,6894,26,78
+2019,Haryana,Cotton,Flood,967,8604,49,76
+2019,Haryana,Sugarcane,Cyclone,3013,7981,33,73
+2019,Haryana,Pulses,Cyclone,14836,2442,48,79
+2019,Himachal Pradesh,Rice,Drought,4270,5135,59,72
+2019,Himachal Pradesh,Wheat,Cyclone,597,9848,71,91
+2019,Himachal Pradesh,Maize,Drought,7837,2714,28,73
+2019,Himachal Pradesh,Millet,Cyclone,5875,10204,13,35
+2019,Himachal Pradesh,Cotton,Heatwave,9180,1973,74,71
+2019,Himachal Pradesh,Sugarcane,Drought,7329,5360,19,36
+2019,Himachal Pradesh,Pulses,Drought,12849,4804,45,93
+2019,Jharkhand,Rice,None,11013,9639,7,56
+2019,Jharkhand,Wheat,Drought,3084,5341,78,64
+2019,Jharkhand,Maize,Heatwave,13196,6895,20,89
+2019,Jharkhand,Millet,Cyclone,8175,6723,33,49
+2019,Jharkhand,Cotton,Heatwave,13406,4315,48,100
+2019,Jharkhand,Sugarcane,Heatwave,4781,9999,71,65
+2019,Jharkhand,Pulses,None,2824,11733,27,99
+2019,Karnataka,Rice,Drought,11684,8187,15,65
+2019,Karnataka,Wheat,Flood,13880,10450,63,76
+2019,Karnataka,Maize,Cyclone,5881,2677,56,66
+2019,Karnataka,Millet,None,12652,1140,8,71
+2019,Karnataka,Cotton,Heatwave,1843,1922,21,85
+2019,Karnataka,Sugarcane,Flood,5396,2859,23,83
+2019,Karnataka,Pulses,Flood,2631,2952,31,90
+2019,Kerala,Rice,Drought,3012,9337,67,77
+2019,Kerala,Wheat,Heatwave,13916,11248,35,70
+2019,Kerala,Maize,Cyclone,9771,2466,31,48
+2019,Kerala,Millet,Cyclone,622,7645,76,33
+2019,Kerala,Cotton,Heatwave,3823,2300,33,75
+2019,Kerala,Sugarcane,Flood,9128,10952,51,72
+2019,Kerala,Pulses,Flood,11318,8782,44,84
+2019,Madhya Pradesh,Rice,None,3786,9486,50,82
+2019,Madhya Pradesh,Wheat,Cyclone,4479,9203,72,87
+2019,Madhya Pradesh,Maize,None,10247,5148,73,98
+2019,Madhya Pradesh,Millet,Cyclone,13098,11633,35,89
+2019,Madhya Pradesh,Cotton,Drought,574,7285,48,72
+2019,Madhya Pradesh,Sugarcane,Cyclone,14528,3016,24,68
+2019,Madhya Pradesh,Pulses,Heatwave,638,2931,46,43
+2019,Maharashtra,Rice,None,11905,1623,40,35
+2019,Maharashtra,Wheat,Cyclone,8704,7841,78,54
+2019,Maharashtra,Maize,None,5827,1023,25,32
+2019,Maharashtra,Millet,Flood,10273,2649,25,58
+2019,Maharashtra,Cotton,Flood,3059,7063,53,65
+2019,Maharashtra,Sugarcane,Flood,5806,11048,35,82
+2019,Maharashtra,Pulses,Flood,7615,11551,57,69
+2019,Manipur,Rice,Cyclone,14960,2735,40,31
+2019,Manipur,Wheat,None,3052,11844,72,38
+2019,Manipur,Maize,Heatwave,4557,5411,67,92
+2019,Manipur,Millet,None,7882,2892,62,41
+2019,Manipur,Cotton,Drought,1579,8534,80,63
+2019,Manipur,Sugarcane,Heatwave,4423,9216,7,45
+2019,Manipur,Pulses,Heatwave,11461,7816,33,74
+2019,Meghalaya,Rice,Flood,13056,303,39,30
+2019,Meghalaya,Wheat,Cyclone,9685,5727,20,100
+2019,Meghalaya,Maize,Cyclone,4182,3442,17,71
+2019,Meghalaya,Millet,Cyclone,5489,9809,12,55
+2019,Meghalaya,Cotton,Heatwave,1994,2167,56,89
+2019,Meghalaya,Sugarcane,Drought,8803,6012,21,85
+2019,Meghalaya,Pulses,Heatwave,14201,7193,80,72
+2019,Mizoram,Rice,Flood,4210,7136,55,33
+2019,Mizoram,Wheat,Drought,2749,5178,58,64
+2019,Mizoram,Maize,None,13733,9265,54,39
+2019,Mizoram,Millet,Flood,1731,10527,26,83
+2019,Mizoram,Cotton,Heatwave,14896,6702,14,69
+2019,Mizoram,Sugarcane,None,8758,1110,39,44
+2019,Mizoram,Pulses,Drought,3662,1617,40,58
+2019,Nagaland,Rice,Flood,4234,2014,18,34
+2019,Nagaland,Wheat,Flood,1106,2870,8,42
+2019,Nagaland,Maize,None,3297,2141,14,41
+2019,Nagaland,Millet,Heatwave,5331,7075,30,81
+2019,Nagaland,Cotton,Flood,4114,2155,80,95
+2019,Nagaland,Sugarcane,None,7539,10615,73,30
+2019,Nagaland,Pulses,None,14422,3653,43,94
+2019,Odisha,Rice,Heatwave,4999,7842,79,30
+2019,Odisha,Wheat,Drought,11181,7563,17,50
+2019,Odisha,Maize,Flood,9159,943,52,62
+2019,Odisha,Millet,Flood,6318,10500,6,74
+2019,Odisha,Cotton,Drought,2604,2594,26,34
+2019,Odisha,Sugarcane,Cyclone,8864,6998,40,58
+2019,Odisha,Pulses,Flood,10647,10976,51,37
+2019,Punjab,Rice,Heatwave,13077,416,15,45
+2019,Punjab,Wheat,None,11081,8362,24,82
+2019,Punjab,Maize,Heatwave,4849,11449,33,43
+2019,Punjab,Millet,Cyclone,12471,4814,65,50
+2019,Punjab,Cotton,Heatwave,9513,2038,46,87
+2019,Punjab,Sugarcane,Heatwave,5274,2608,62,87
+2019,Punjab,Pulses,Drought,524,5796,33,33
+2019,Rajasthan,Rice,None,9117,10096,46,100
+2019,Rajasthan,Wheat,Cyclone,4013,6241,47,47
+2019,Rajasthan,Maize,Drought,11500,5518,22,74
+2019,Rajasthan,Millet,Drought,4466,10028,56,45
+2019,Rajasthan,Cotton,Cyclone,4568,9271,16,90
+2019,Rajasthan,Sugarcane,Cyclone,13667,4464,60,40
+2019,Rajasthan,Pulses,None,13065,8443,56,65
+2019,Sikkim,Rice,Drought,3244,553,40,57
+2019,Sikkim,Wheat,Cyclone,11100,6853,41,41
+2019,Sikkim,Maize,None,14377,9072,55,40
+2019,Sikkim,Millet,Flood,751,4095,27,69
+2019,Sikkim,Cotton,Drought,11482,350,52,80
+2019,Sikkim,Sugarcane,Drought,6123,6904,61,57
+2019,Sikkim,Pulses,None,9742,4013,59,79
+2019,Tamil Nadu,Rice,Cyclone,12441,7944,64,81
+2019,Tamil Nadu,Wheat,Drought,1311,712,59,47
+2019,Tamil Nadu,Maize,Heatwave,11162,7458,26,44
+2019,Tamil Nadu,Millet,None,11035,4250,52,42
+2019,Tamil Nadu,Cotton,Flood,10142,7344,41,75
+2019,Tamil Nadu,Sugarcane,Flood,7188,3448,52,87
+2019,Tamil Nadu,Pulses,Flood,6288,4404,45,85
+2019,Telangana,Rice,None,8134,9775,13,84
+2019,Telangana,Wheat,Flood,1584,5129,36,68
+2019,Telangana,Maize,Heatwave,9630,1880,25,84
+2019,Telangana,Millet,Drought,14307,11400,20,52
+2019,Telangana,Cotton,Heatwave,2891,11943,21,67
+2019,Telangana,Sugarcane,Heatwave,1274,3576,63,53
+2019,Telangana,Pulses,Flood,1765,5303,69,100
+2019,Tripura,Rice,None,3539,5488,19,59
+2019,Tripura,Wheat,Cyclone,2607,1045,26,42
+2019,Tripura,Maize,Heatwave,7758,2316,79,59
+2019,Tripura,Millet,Cyclone,6028,1215,37,76
+2019,Tripura,Cotton,Flood,3063,5464,39,40
+2019,Tripura,Sugarcane,None,13199,3462,68,98
+2019,Tripura,Pulses,Drought,2633,3008,66,100
+2019,Uttar Pradesh,Rice,Flood,9854,9370,23,83
+2019,Uttar Pradesh,Wheat,Drought,3917,3611,55,42
+2019,Uttar Pradesh,Maize,Drought,11629,9044,5,83
+2019,Uttar Pradesh,Millet,Heatwave,9640,7405,8,44
+2019,Uttar Pradesh,Cotton,Drought,14072,9142,16,75
+2019,Uttar Pradesh,Sugarcane,Cyclone,12452,5382,18,88
+2019,Uttar Pradesh,Pulses,Cyclone,3269,6162,62,43
+2019,Uttarakhand,Rice,Flood,13414,549,14,32
+2019,Uttarakhand,Wheat,Cyclone,5888,888,48,56
+2019,Uttarakhand,Maize,Drought,10201,7877,53,98
+2019,Uttarakhand,Millet,Heatwave,6728,2595,23,91
+2019,Uttarakhand,Cotton,Drought,2146,3783,74,71
+2019,Uttarakhand,Sugarcane,Drought,4712,2416,45,30
+2019,Uttarakhand,Pulses,None,9132,10623,64,96
+2019,West Bengal,Rice,Drought,13810,3084,74,55
+2019,West Bengal,Wheat,Heatwave,5390,8896,48,36
+2019,West Bengal,Maize,Drought,4610,9945,79,37
+2019,West Bengal,Millet,Drought,3137,3488,64,32
+2019,West Bengal,Cotton,Flood,11078,637,62,40
+2019,West Bengal,Sugarcane,Cyclone,10641,4157,63,32
+2019,West Bengal,Pulses,Heatwave,9076,4091,24,67
+2020,Andhra Pradesh,Rice,Drought,8026,4153,11,74
+2020,Andhra Pradesh,Wheat,Heatwave,8279,5285,67,97
+2020,Andhra Pradesh,Maize,Flood,599,11392,64,65
+2020,Andhra Pradesh,Millet,Heatwave,1122,7259,71,45
+2020,Andhra Pradesh,Cotton,Heatwave,10654,11573,23,47
+2020,Andhra Pradesh,Sugarcane,Drought,4367,2161,27,77
+2020,Andhra Pradesh,Pulses,Drought,749,9348,5,51
+2020,Arunachal Pradesh,Rice,Drought,8749,11298,7,67
+2020,Arunachal Pradesh,Wheat,None,12756,762,27,62
+2020,Arunachal Pradesh,Maize,None,11153,3368,69,96
+2020,Arunachal Pradesh,Millet,Cyclone,9848,7392,8,61
+2020,Arunachal Pradesh,Cotton,Cyclone,12735,1739,40,99
+2020,Arunachal Pradesh,Sugarcane,Heatwave,11999,7303,20,88
+2020,Arunachal Pradesh,Pulses,Flood,13053,2975,61,84
+2020,Assam,Rice,Drought,1393,10992,45,93
+2020,Assam,Wheat,Cyclone,11098,7346,44,95
+2020,Assam,Maize,None,5133,3819,57,87
+2020,Assam,Millet,Flood,6177,8020,61,80
+2020,Assam,Cotton,Heatwave,14880,329,72,56
+2020,Assam,Sugarcane,Drought,11565,418,51,63
+2020,Assam,Pulses,Cyclone,4419,959,40,39
+2020,Bihar,Rice,Drought,4698,8334,19,56
+2020,Bihar,Wheat,Flood,7005,8552,35,71
+2020,Bihar,Maize,Flood,7257,2031,13,32
+2020,Bihar,Millet,Cyclone,9023,10445,10,85
+2020,Bihar,Cotton,None,11237,3463,26,30
+2020,Bihar,Sugarcane,Drought,13963,10694,49,69
+2020,Bihar,Pulses,Cyclone,8252,8992,40,100
+2020,Chhattisgarh,Rice,Drought,11569,9771,46,93
+2020,Chhattisgarh,Wheat,Drought,13830,7114,39,50
+2020,Chhattisgarh,Maize,Drought,7039,7538,65,62
+2020,Chhattisgarh,Millet,Cyclone,1531,6502,12,95
+2020,Chhattisgarh,Cotton,Flood,4942,2853,58,68
+2020,Chhattisgarh,Sugarcane,Cyclone,9829,3177,9,81
+2020,Chhattisgarh,Pulses,Flood,10609,11616,51,47
+2020,Goa,Rice,Cyclone,11556,8668,78,40
+2020,Goa,Wheat,Flood,9622,10855,13,48
+2020,Goa,Maize,Cyclone,3108,3245,42,72
+2020,Goa,Millet,Drought,5820,9286,58,68
+2020,Goa,Cotton,Cyclone,10715,7983,74,79
+2020,Goa,Sugarcane,Drought,14683,4642,8,93
+2020,Goa,Pulses,Flood,5960,3490,14,86
+2020,Gujarat,Rice,None,7444,1029,21,57
+2020,Gujarat,Wheat,Heatwave,11077,7301,48,65
+2020,Gujarat,Maize,Drought,2671,7301,68,50
+2020,Gujarat,Millet,Cyclone,13699,5101,21,72
+2020,Gujarat,Cotton,Flood,5329,2506,63,63
+2020,Gujarat,Sugarcane,None,2092,4543,11,63
+2020,Gujarat,Pulses,Flood,10510,6718,47,30
+2020,Haryana,Rice,Flood,6149,11531,44,91
+2020,Haryana,Wheat,Cyclone,3142,4219,38,80
+2020,Haryana,Maize,Drought,9429,3629,27,76
+2020,Haryana,Millet,Cyclone,4207,1001,51,95
+2020,Haryana,Cotton,Heatwave,9786,4301,42,96
+2020,Haryana,Sugarcane,Drought,1306,8689,40,64
+2020,Haryana,Pulses,Heatwave,4573,8169,15,85
+2020,Himachal Pradesh,Rice,Drought,5480,11799,54,70
+2020,Himachal Pradesh,Wheat,Drought,8398,8678,58,76
+2020,Himachal Pradesh,Maize,None,14634,4334,53,79
+2020,Himachal Pradesh,Millet,Heatwave,3831,10815,37,68
+2020,Himachal Pradesh,Cotton,Cyclone,1254,1761,6,74
+2020,Himachal Pradesh,Sugarcane,Drought,6138,4544,30,88
+2020,Himachal Pradesh,Pulses,Drought,1190,5930,28,60
+2020,Jharkhand,Rice,Heatwave,6649,9303,52,99
+2020,Jharkhand,Wheat,Heatwave,12274,7358,33,73
+2020,Jharkhand,Maize,Cyclone,11649,10542,28,68
+2020,Jharkhand,Millet,Cyclone,1077,1381,76,70
+2020,Jharkhand,Cotton,Heatwave,11711,3532,17,53
+2020,Jharkhand,Sugarcane,Flood,10483,7791,30,63
+2020,Jharkhand,Pulses,Flood,11024,1652,21,52
+2020,Karnataka,Rice,Heatwave,12666,4759,47,66
+2020,Karnataka,Wheat,None,11705,10708,51,40
+2020,Karnataka,Maize,Drought,917,304,43,72
+2020,Karnataka,Millet,Heatwave,6568,3553,10,85
+2020,Karnataka,Cotton,None,14600,6698,37,96
+2020,Karnataka,Sugarcane,Flood,1846,10007,65,45
+2020,Karnataka,Pulses,Heatwave,7696,10993,73,86
+2020,Kerala,Rice,Heatwave,6425,6480,65,76
+2020,Kerala,Wheat,None,11481,9296,48,42
+2020,Kerala,Maize,Cyclone,10957,7269,10,88
+2020,Kerala,Millet,Cyclone,4337,2976,58,85
+2020,Kerala,Cotton,Heatwave,12735,7237,30,37
+2020,Kerala,Sugarcane,Cyclone,13905,1870,33,74
+2020,Kerala,Pulses,Heatwave,864,2253,46,45
+2020,Madhya Pradesh,Rice,None,5620,5604,59,53
+2020,Madhya Pradesh,Wheat,Cyclone,10640,5487,44,86
+2020,Madhya Pradesh,Maize,Cyclone,12284,2407,57,78
+2020,Madhya Pradesh,Millet,Flood,3752,9798,74,43
+2020,Madhya Pradesh,Cotton,Drought,11245,3103,75,80
+2020,Madhya Pradesh,Sugarcane,Drought,4488,6839,15,71
+2020,Madhya Pradesh,Pulses,Flood,7989,7543,77,80
+2020,Maharashtra,Rice,Flood,8699,10838,58,71
+2020,Maharashtra,Wheat,Cyclone,5000,4006,26,50
+2020,Maharashtra,Maize,None,8075,3039,65,79
+2020,Maharashtra,Millet,None,4273,10978,61,77
+2020,Maharashtra,Cotton,Drought,1136,6615,19,80
+2020,Maharashtra,Sugarcane,Heatwave,4907,889,43,92
+2020,Maharashtra,Pulses,None,8175,7009,68,51
+2020,Manipur,Rice,None,6572,10224,65,51
+2020,Manipur,Wheat,None,9461,1772,76,63
+2020,Manipur,Maize,Cyclone,5575,3805,45,47
+2020,Manipur,Millet,None,14551,9898,43,99
+2020,Manipur,Cotton,Heatwave,10065,3423,49,81
+2020,Manipur,Sugarcane,None,11018,7408,76,93
+2020,Manipur,Pulses,Drought,3467,6555,26,73
+2020,Meghalaya,Rice,None,3872,10292,25,98
+2020,Meghalaya,Wheat,Heatwave,6518,10971,30,30
+2020,Meghalaya,Maize,Flood,9991,4384,11,66
+2020,Meghalaya,Millet,None,2390,588,25,32
+2020,Meghalaya,Cotton,Flood,3812,7162,65,52
+2020,Meghalaya,Sugarcane,Flood,6965,5210,11,59
+2020,Meghalaya,Pulses,Flood,1999,5502,61,72
+2020,Mizoram,Rice,None,10524,7453,23,38
+2020,Mizoram,Wheat,None,9754,4912,66,100
+2020,Mizoram,Maize,Cyclone,14885,3478,17,76
+2020,Mizoram,Millet,Drought,740,9900,40,40
+2020,Mizoram,Cotton,Flood,5978,5888,79,55
+2020,Mizoram,Sugarcane,Flood,2906,10699,69,53
+2020,Mizoram,Pulses,None,580,10935,41,66
+2020,Nagaland,Rice,None,6291,10805,70,72
+2020,Nagaland,Wheat,Drought,12642,1298,29,36
+2020,Nagaland,Maize,Flood,8239,419,41,70
+2020,Nagaland,Millet,None,7274,1138,37,99
+2020,Nagaland,Cotton,Drought,6088,6405,45,36
+2020,Nagaland,Sugarcane,Drought,3140,1161,55,39
+2020,Nagaland,Pulses,Heatwave,9816,7503,65,75
+2020,Odisha,Rice,None,12863,10327,37,73
+2020,Odisha,Wheat,Flood,10902,8556,66,78
+2020,Odisha,Maize,Drought,8520,1807,48,42
+2020,Odisha,Millet,Drought,9745,8992,39,86
+2020,Odisha,Cotton,Cyclone,11863,8518,80,35
+2020,Odisha,Sugarcane,Flood,2202,11530,45,55
+2020,Odisha,Pulses,Drought,4676,6155,42,83
+2020,Punjab,Rice,Flood,6597,10059,21,47
+2020,Punjab,Wheat,Cyclone,8103,7133,76,64
+2020,Punjab,Maize,Flood,3278,7957,74,78
+2020,Punjab,Millet,None,634,1405,55,46
+2020,Punjab,Cotton,None,14907,8446,15,57
+2020,Punjab,Sugarcane,Heatwave,10130,3267,66,32
+2020,Punjab,Pulses,Heatwave,538,912,22,46
+2020,Rajasthan,Rice,Heatwave,6316,7712,66,77
+2020,Rajasthan,Wheat,Drought,12072,10344,57,46
+2020,Rajasthan,Maize,Flood,3179,4421,55,99
+2020,Rajasthan,Millet,Flood,5580,10268,11,73
+2020,Rajasthan,Cotton,Drought,4293,6715,37,62
+2020,Rajasthan,Sugarcane,Heatwave,4230,3341,42,45
+2020,Rajasthan,Pulses,Flood,11155,3870,32,83
+2020,Sikkim,Rice,Heatwave,14091,10821,51,74
+2020,Sikkim,Wheat,Heatwave,4462,338,65,73
+2020,Sikkim,Maize,Heatwave,696,6360,73,71
+2020,Sikkim,Millet,Heatwave,9571,8289,51,33
+2020,Sikkim,Cotton,Drought,3728,1283,16,42
+2020,Sikkim,Sugarcane,Flood,7278,8699,61,49
+2020,Sikkim,Pulses,Flood,1228,4171,57,62
+2020,Tamil Nadu,Rice,Flood,3217,8518,77,78
+2020,Tamil Nadu,Wheat,Drought,7443,11335,49,96
+2020,Tamil Nadu,Maize,Heatwave,7961,4710,56,50
+2020,Tamil Nadu,Millet,None,10121,2477,67,87
+2020,Tamil Nadu,Cotton,Drought,14084,5346,79,57
+2020,Tamil Nadu,Sugarcane,Heatwave,10030,11575,6,35
+2020,Tamil Nadu,Pulses,Heatwave,12663,3613,24,77
+2020,Telangana,Rice,Drought,9636,8834,15,46
+2020,Telangana,Wheat,Heatwave,12412,9839,32,46
+2020,Telangana,Maize,Heatwave,2135,10623,41,79
+2020,Telangana,Millet,Cyclone,6178,11194,20,42
+2020,Telangana,Cotton,None,3200,3193,70,79
+2020,Telangana,Sugarcane,Heatwave,6682,9418,73,90
+2020,Telangana,Pulses,Flood,2879,10397,12,99
+2020,Tripura,Rice,Cyclone,13814,9384,48,85
+2020,Tripura,Wheat,None,7601,9079,74,52
+2020,Tripura,Maize,Heatwave,10128,3486,11,82
+2020,Tripura,Millet,Heatwave,10558,4091,13,41
+2020,Tripura,Cotton,Heatwave,14307,8272,65,38
+2020,Tripura,Sugarcane,Drought,7324,9451,5,91
+2020,Tripura,Pulses,Drought,11118,9962,28,72
+2020,Uttar Pradesh,Rice,Drought,14079,4916,29,61
+2020,Uttar Pradesh,Wheat,Drought,8731,2305,15,65
+2020,Uttar Pradesh,Maize,Drought,4317,5471,77,75
+2020,Uttar Pradesh,Millet,Heatwave,11700,11235,10,54
+2020,Uttar Pradesh,Cotton,Drought,6014,7812,56,32
+2020,Uttar Pradesh,Sugarcane,Flood,4071,9324,50,98
+2020,Uttar Pradesh,Pulses,Heatwave,8784,4167,52,30
+2020,Uttarakhand,Rice,Flood,11702,5690,55,37
+2020,Uttarakhand,Wheat,Heatwave,13735,8465,58,42
+2020,Uttarakhand,Maize,Cyclone,3056,6450,47,57
+2020,Uttarakhand,Millet,None,3347,308,51,68
+2020,Uttarakhand,Cotton,None,4573,3438,40,53
+2020,Uttarakhand,Sugarcane,Drought,1587,6188,26,80
+2020,Uttarakhand,Pulses,Drought,2458,9726,46,98
+2020,West Bengal,Rice,Flood,4954,6358,61,71
+2020,West Bengal,Wheat,Flood,11007,9828,17,85
+2020,West Bengal,Maize,Heatwave,1729,3302,10,30
+2020,West Bengal,Millet,Cyclone,780,2398,16,54
+2020,West Bengal,Cotton,Cyclone,7304,4705,16,53
+2020,West Bengal,Sugarcane,Drought,2538,3780,21,58
+2020,West Bengal,Pulses,Heatwave,3053,5194,63,40
+2021,Andhra Pradesh,Rice,Drought,9572,2767,38,60
+2021,Andhra Pradesh,Wheat,Heatwave,8345,6883,8,46
+2021,Andhra Pradesh,Maize,Heatwave,8059,1515,65,58
+2021,Andhra Pradesh,Millet,Heatwave,12160,7232,45,89
+2021,Andhra Pradesh,Cotton,Cyclone,9291,4014,78,48
+2021,Andhra Pradesh,Sugarcane,Flood,526,10143,47,95
+2021,Andhra Pradesh,Pulses,Flood,2894,1348,18,92
+2021,Arunachal Pradesh,Rice,None,12837,9572,26,70
+2021,Arunachal Pradesh,Wheat,Flood,8143,1848,11,95
+2021,Arunachal Pradesh,Maize,None,3373,6734,78,82
+2021,Arunachal Pradesh,Millet,None,2531,11623,7,86
+2021,Arunachal Pradesh,Cotton,Flood,14333,8189,19,75
+2021,Arunachal Pradesh,Sugarcane,Drought,716,9938,16,62
+2021,Arunachal Pradesh,Pulses,None,12445,11849,62,95
+2021,Assam,Rice,Heatwave,14139,2072,47,55
+2021,Assam,Wheat,Flood,14570,9582,20,60
+2021,Assam,Maize,None,7461,10799,40,55
+2021,Assam,Millet,Drought,13453,2333,23,99
+2021,Assam,Cotton,Drought,13405,8956,70,33
+2021,Assam,Sugarcane,Flood,6726,3874,26,31
+2021,Assam,Pulses,Heatwave,8059,4110,77,87
+2021,Bihar,Rice,Drought,6896,6722,5,45
+2021,Bihar,Wheat,Flood,10358,3928,39,67
+2021,Bihar,Maize,Heatwave,10555,7203,59,87
+2021,Bihar,Millet,Cyclone,14979,3829,30,37
+2021,Bihar,Cotton,None,2678,4022,54,85
+2021,Bihar,Sugarcane,Drought,8932,5181,66,69
+2021,Bihar,Pulses,Cyclone,7815,5811,38,76
+2021,Chhattisgarh,Rice,Heatwave,2150,9436,80,41
+2021,Chhattisgarh,Wheat,Cyclone,13121,10973,78,94
+2021,Chhattisgarh,Maize,Flood,4836,3908,52,56
+2021,Chhattisgarh,Millet,None,4974,4339,56,41
+2021,Chhattisgarh,Cotton,Heatwave,13799,785,71,57
+2021,Chhattisgarh,Sugarcane,None,997,11813,26,97
+2021,Chhattisgarh,Pulses,None,2571,9472,64,65
+2021,Goa,Rice,Cyclone,5722,1717,39,62
+2021,Goa,Wheat,Flood,3491,7724,29,41
+2021,Goa,Maize,None,4428,11819,33,93
+2021,Goa,Millet,Drought,1433,1009,31,91
+2021,Goa,Cotton,None,4728,2146,53,63
+2021,Goa,Sugarcane,Cyclone,12966,11737,75,65
+2021,Goa,Pulses,None,3753,7124,67,63
+2021,Gujarat,Rice,None,10654,6240,54,89
+2021,Gujarat,Wheat,Heatwave,8385,10295,56,43
+2021,Gujarat,Maize,Cyclone,12811,10290,31,42
+2021,Gujarat,Millet,Heatwave,14819,8288,74,64
+2021,Gujarat,Cotton,Cyclone,2406,10222,49,41
+2021,Gujarat,Sugarcane,Drought,6357,1679,54,99
+2021,Gujarat,Pulses,Flood,528,2629,55,54
+2021,Haryana,Rice,Drought,11836,3945,67,70
+2021,Haryana,Wheat,Cyclone,10962,1558,9,54
+2021,Haryana,Maize,Flood,11950,10619,5,88
+2021,Haryana,Millet,Cyclone,13114,11536,25,75
+2021,Haryana,Cotton,Heatwave,14477,11798,79,57
+2021,Haryana,Sugarcane,Heatwave,13188,7642,18,53
+2021,Haryana,Pulses,Drought,9354,3233,16,48
+2021,Himachal Pradesh,Rice,Flood,13094,1738,54,38
+2021,Himachal Pradesh,Wheat,Cyclone,9145,6420,21,83
+2021,Himachal Pradesh,Maize,Flood,9855,8603,42,58
+2021,Himachal Pradesh,Millet,Drought,14928,426,16,57
+2021,Himachal Pradesh,Cotton,None,7812,9982,47,75
+2021,Himachal Pradesh,Sugarcane,Drought,6740,8559,5,48
+2021,Himachal Pradesh,Pulses,Flood,2954,2893,30,54
+2021,Jharkhand,Rice,Heatwave,5944,5477,30,82
+2021,Jharkhand,Wheat,Drought,1097,4351,18,86
+2021,Jharkhand,Maize,Drought,13996,4111,32,44
+2021,Jharkhand,Millet,Flood,7625,6622,64,52
+2021,Jharkhand,Cotton,Flood,7844,5096,73,99
+2021,Jharkhand,Sugarcane,Flood,1598,4745,48,82
+2021,Jharkhand,Pulses,Drought,10881,2441,38,93
+2021,Karnataka,Rice,Cyclone,3209,6267,60,43
+2021,Karnataka,Wheat,Flood,7223,5747,36,46
+2021,Karnataka,Maize,Drought,2373,7698,68,46
+2021,Karnataka,Millet,Drought,3593,5428,69,33
+2021,Karnataka,Cotton,None,13422,5829,5,90
+2021,Karnataka,Sugarcane,Drought,12511,5775,43,70
+2021,Karnataka,Pulses,Heatwave,6540,10331,5,37
+2021,Kerala,Rice,Flood,8674,8615,15,64
+2021,Kerala,Wheat,None,13026,3265,39,93
+2021,Kerala,Maize,Heatwave,14582,4527,49,90
+2021,Kerala,Millet,None,962,2943,19,53
+2021,Kerala,Cotton,Drought,11028,4335,51,67
+2021,Kerala,Sugarcane,Drought,14982,11648,76,62
+2021,Kerala,Pulses,Cyclone,4604,3552,77,82
+2021,Madhya Pradesh,Rice,Drought,13827,4112,50,69
+2021,Madhya Pradesh,Wheat,Cyclone,5561,2131,29,37
+2021,Madhya Pradesh,Maize,Heatwave,10093,5057,49,51
+2021,Madhya Pradesh,Millet,None,14494,3770,6,57
+2021,Madhya Pradesh,Cotton,Cyclone,12411,10316,72,38
+2021,Madhya Pradesh,Sugarcane,Drought,12905,2499,78,68
+2021,Madhya Pradesh,Pulses,None,5812,1295,32,78
+2021,Maharashtra,Rice,Cyclone,7560,5046,12,72
+2021,Maharashtra,Wheat,Flood,9040,11472,59,31
+2021,Maharashtra,Maize,None,11005,6212,39,70
+2021,Maharashtra,Millet,Cyclone,1326,671,5,40
+2021,Maharashtra,Cotton,Cyclone,8701,11629,53,44
+2021,Maharashtra,Sugarcane,Heatwave,3912,3968,51,54
+2021,Maharashtra,Pulses,Heatwave,13910,6001,47,68
+2021,Manipur,Rice,Heatwave,2844,7320,61,59
+2021,Manipur,Wheat,Drought,8285,4912,15,76
+2021,Manipur,Maize,Drought,14543,7422,78,43
+2021,Manipur,Millet,Drought,3968,1938,62,64
+2021,Manipur,Cotton,None,9239,8023,46,48
+2021,Manipur,Sugarcane,Heatwave,1302,10450,23,88
+2021,Manipur,Pulses,Cyclone,3878,9472,77,64
+2021,Meghalaya,Rice,Drought,3034,9851,55,90
+2021,Meghalaya,Wheat,None,5688,4283,59,66
+2021,Meghalaya,Maize,Cyclone,9028,6715,57,82
+2021,Meghalaya,Millet,Drought,7705,1226,8,71
+2021,Meghalaya,Cotton,Heatwave,2952,5513,80,76
+2021,Meghalaya,Sugarcane,Flood,4744,6187,66,49
+2021,Meghalaya,Pulses,None,1464,7191,33,63
+2021,Mizoram,Rice,None,13994,7820,59,98
+2021,Mizoram,Wheat,Drought,13528,1301,64,55
+2021,Mizoram,Maize,Heatwave,1311,1105,54,79
+2021,Mizoram,Millet,None,7140,6788,27,58
+2021,Mizoram,Cotton,Flood,11620,6841,45,93
+2021,Mizoram,Sugarcane,Flood,744,10848,71,67
+2021,Mizoram,Pulses,Heatwave,14588,3504,41,69
+2021,Nagaland,Rice,None,4351,5266,49,59
+2021,Nagaland,Wheat,Drought,4667,2835,16,50
+2021,Nagaland,Maize,Heatwave,10813,1547,51,76
+2021,Nagaland,Millet,Heatwave,5719,7782,13,65
+2021,Nagaland,Cotton,Heatwave,11570,4588,71,58
+2021,Nagaland,Sugarcane,Drought,12554,881,31,45
+2021,Nagaland,Pulses,None,4116,1013,11,45
+2021,Odisha,Rice,Drought,8287,2567,15,67
+2021,Odisha,Wheat,None,10992,5859,65,52
+2021,Odisha,Maize,Cyclone,5792,4666,72,91
+2021,Odisha,Millet,Drought,1788,7312,39,90
+2021,Odisha,Cotton,Cyclone,5256,10893,27,74
+2021,Odisha,Sugarcane,Cyclone,686,4552,44,45
+2021,Odisha,Pulses,Flood,13000,11788,38,67
+2021,Punjab,Rice,Cyclone,5925,4772,57,78
+2021,Punjab,Wheat,Heatwave,13953,3972,72,53
+2021,Punjab,Maize,Drought,2583,10999,30,82
+2021,Punjab,Millet,Drought,7278,5031,21,56
+2021,Punjab,Cotton,Flood,4573,10887,27,38
+2021,Punjab,Sugarcane,Flood,8364,10142,22,92
+2021,Punjab,Pulses,Heatwave,2357,3237,42,65
+2021,Rajasthan,Rice,Cyclone,10988,6424,78,71
+2021,Rajasthan,Wheat,Flood,5872,10501,55,54
+2021,Rajasthan,Maize,Drought,9390,10418,43,53
+2021,Rajasthan,Millet,Drought,10750,10479,79,30
+2021,Rajasthan,Cotton,None,13185,7131,34,88
+2021,Rajasthan,Sugarcane,Heatwave,13484,2566,30,49
+2021,Rajasthan,Pulses,Flood,3048,7678,28,84
+2021,Sikkim,Rice,Heatwave,12805,2359,19,78
+2021,Sikkim,Wheat,Heatwave,14234,11172,32,36
+2021,Sikkim,Maize,Heatwave,5991,3663,54,49
+2021,Sikkim,Millet,Cyclone,6693,7668,71,39
+2021,Sikkim,Cotton,Heatwave,1631,10861,44,87
+2021,Sikkim,Sugarcane,Heatwave,1615,10057,64,44
+2021,Sikkim,Pulses,Flood,3302,8237,54,85
+2021,Tamil Nadu,Rice,Flood,11534,8102,54,55
+2021,Tamil Nadu,Wheat,Heatwave,9282,11846,9,60
+2021,Tamil Nadu,Maize,Heatwave,14223,5001,53,31
+2021,Tamil Nadu,Millet,None,10046,7354,73,72
+2021,Tamil Nadu,Cotton,Cyclone,1947,1062,39,38
+2021,Tamil Nadu,Sugarcane,None,9034,5844,67,61
+2021,Tamil Nadu,Pulses,None,14782,504,69,57
+2021,Telangana,Rice,Heatwave,12519,8542,55,85
+2021,Telangana,Wheat,Cyclone,1664,2101,9,73
+2021,Telangana,Maize,None,6636,10039,32,80
+2021,Telangana,Millet,Cyclone,701,3457,17,38
+2021,Telangana,Cotton,Flood,5199,8574,68,68
+2021,Telangana,Sugarcane,None,9016,5382,35,30
+2021,Telangana,Pulses,None,14095,4213,36,85
+2021,Tripura,Rice,None,7878,4494,16,72
+2021,Tripura,Wheat,Drought,9892,1583,29,44
+2021,Tripura,Maize,Flood,7687,9906,63,73
+2021,Tripura,Millet,Cyclone,526,972,69,42
+2021,Tripura,Cotton,Flood,540,9101,40,32
+2021,Tripura,Sugarcane,Cyclone,8434,9447,59,81
+2021,Tripura,Pulses,Drought,11693,6507,62,48
+2021,Uttar Pradesh,Rice,Heatwave,519,5420,33,91
+2021,Uttar Pradesh,Wheat,Heatwave,4121,598,25,70
+2021,Uttar Pradesh,Maize,None,5401,4897,39,43
+2021,Uttar Pradesh,Millet,Cyclone,14274,10174,53,79
+2021,Uttar Pradesh,Cotton,Cyclone,14664,3036,60,87
+2021,Uttar Pradesh,Sugarcane,Heatwave,7365,4375,54,60
+2021,Uttar Pradesh,Pulses,Flood,14107,4792,40,62
+2021,Uttarakhand,Rice,Drought,9972,1706,16,92
+2021,Uttarakhand,Wheat,Heatwave,14895,6532,77,97
+2021,Uttarakhand,Maize,Heatwave,7707,1366,20,69
+2021,Uttarakhand,Millet,Drought,8345,4380,45,43
+2021,Uttarakhand,Cotton,Drought,4618,2517,45,53
+2021,Uttarakhand,Sugarcane,Heatwave,8919,11324,27,55
+2021,Uttarakhand,Pulses,Heatwave,7571,10242,39,83
+2021,West Bengal,Rice,Flood,12260,4890,43,94
+2021,West Bengal,Wheat,Heatwave,10164,1715,37,51
+2021,West Bengal,Maize,None,2424,8952,68,57
+2021,West Bengal,Millet,Heatwave,2854,8795,51,83
+2021,West Bengal,Cotton,Flood,9020,4868,68,78
+2021,West Bengal,Sugarcane,Heatwave,3384,8320,35,98
+2021,West Bengal,Pulses,Heatwave,4681,8805,55,94
+2022,Andhra Pradesh,Rice,Cyclone,5498,2134,8,84
+2022,Andhra Pradesh,Wheat,None,12447,3485,42,48
+2022,Andhra Pradesh,Maize,Cyclone,5642,3304,15,59
+2022,Andhra Pradesh,Millet,Flood,9188,10447,31,63
+2022,Andhra Pradesh,Cotton,Flood,14122,3460,52,78
+2022,Andhra Pradesh,Sugarcane,Drought,12407,4332,34,100
+2022,Andhra Pradesh,Pulses,Flood,1026,10098,16,90
+2022,Arunachal Pradesh,Rice,None,5689,7630,53,48
+2022,Arunachal Pradesh,Wheat,None,3090,8049,53,54
+2022,Arunachal Pradesh,Maize,Heatwave,12176,5910,77,90
+2022,Arunachal Pradesh,Millet,Drought,8557,1430,30,42
+2022,Arunachal Pradesh,Cotton,Drought,5766,6300,59,41
+2022,Arunachal Pradesh,Sugarcane,Heatwave,8380,2083,17,58
+2022,Arunachal Pradesh,Pulses,Heatwave,13088,7364,14,60
+2022,Assam,Rice,None,9625,8455,70,79
+2022,Assam,Wheat,Heatwave,4760,4328,63,51
+2022,Assam,Maize,Drought,14711,3906,67,68
+2022,Assam,Millet,Cyclone,2249,3491,40,34
+2022,Assam,Cotton,Flood,12023,3625,22,89
+2022,Assam,Sugarcane,Drought,12990,10103,12,35
+2022,Assam,Pulses,Cyclone,3061,462,20,56
+2022,Bihar,Rice,Cyclone,10071,1032,15,75
+2022,Bihar,Wheat,None,14949,5424,29,74
+2022,Bihar,Maize,Drought,10386,11367,41,97
+2022,Bihar,Millet,None,1579,7535,58,39
+2022,Bihar,Cotton,None,13352,1100,56,41
+2022,Bihar,Sugarcane,Flood,7498,4886,70,75
+2022,Bihar,Pulses,None,12152,7388,24,59
+2022,Chhattisgarh,Rice,Flood,13827,11411,28,51
+2022,Chhattisgarh,Wheat,Flood,4460,3001,49,96
+2022,Chhattisgarh,Maize,Heatwave,4626,4888,57,31
+2022,Chhattisgarh,Millet,Drought,2483,5175,6,79
+2022,Chhattisgarh,Cotton,Cyclone,2694,10174,75,57
+2022,Chhattisgarh,Sugarcane,Heatwave,3099,2856,38,55
+2022,Chhattisgarh,Pulses,Heatwave,14314,4328,34,75
+2022,Goa,Rice,Cyclone,4120,7188,74,92
+2022,Goa,Wheat,Heatwave,4061,2493,52,96
+2022,Goa,Maize,Heatwave,1164,8238,45,30
+2022,Goa,Millet,Heatwave,13199,5693,51,100
+2022,Goa,Cotton,Flood,3091,11261,13,98
+2022,Goa,Sugarcane,Drought,12144,7076,16,77
+2022,Goa,Pulses,Drought,5923,375,69,33
+2022,Gujarat,Rice,Heatwave,503,11379,24,55
+2022,Gujarat,Wheat,Cyclone,10538,11534,38,89
+2022,Gujarat,Maize,Flood,1340,3420,52,87
+2022,Gujarat,Millet,Cyclone,10179,3337,29,88
+2022,Gujarat,Cotton,Cyclone,4974,10312,28,48
+2022,Gujarat,Sugarcane,Flood,10175,5717,16,76
+2022,Gujarat,Pulses,Drought,594,7703,48,85
+2022,Haryana,Rice,Cyclone,9945,3099,43,96
+2022,Haryana,Wheat,None,12300,10671,26,87
+2022,Haryana,Maize,Heatwave,7097,2361,20,88
+2022,Haryana,Millet,Flood,10761,10344,74,63
+2022,Haryana,Cotton,Cyclone,13326,4537,6,68
+2022,Haryana,Sugarcane,Cyclone,12951,6272,20,57
+2022,Haryana,Pulses,Heatwave,4785,10013,54,37
+2022,Himachal Pradesh,Rice,Cyclone,11824,7114,11,67
+2022,Himachal Pradesh,Wheat,Heatwave,8201,11490,33,98
+2022,Himachal Pradesh,Maize,Cyclone,3607,6497,8,73
+2022,Himachal Pradesh,Millet,Flood,12003,3772,56,61
+2022,Himachal Pradesh,Cotton,Drought,1814,5356,52,39
+2022,Himachal Pradesh,Sugarcane,Heatwave,9767,1255,67,96
+2022,Himachal Pradesh,Pulses,Heatwave,10240,11509,63,53
+2022,Jharkhand,Rice,Flood,12147,7145,71,97
+2022,Jharkhand,Wheat,Flood,8033,837,77,96
+2022,Jharkhand,Maize,Flood,6499,6532,24,33
+2022,Jharkhand,Millet,Cyclone,10332,2363,43,50
+2022,Jharkhand,Cotton,Heatwave,6809,11451,30,77
+2022,Jharkhand,Sugarcane,None,1578,9782,76,56
+2022,Jharkhand,Pulses,Heatwave,3932,7770,16,57
+2022,Karnataka,Rice,Heatwave,9212,9309,70,54
+2022,Karnataka,Wheat,Cyclone,638,1569,25,74
+2022,Karnataka,Maize,Cyclone,4420,11764,32,73
+2022,Karnataka,Millet,Flood,6481,7768,58,37
+2022,Karnataka,Cotton,Drought,11416,3927,9,31
+2022,Karnataka,Sugarcane,None,9108,7232,68,53
+2022,Karnataka,Pulses,Flood,13917,4220,41,50
+2022,Kerala,Rice,None,7484,6261,76,99
+2022,Kerala,Wheat,None,1339,300,16,38
+2022,Kerala,Maize,None,12007,6474,17,62
+2022,Kerala,Millet,Heatwave,14828,6467,74,41
+2022,Kerala,Cotton,Heatwave,14421,2011,39,46
+2022,Kerala,Sugarcane,Flood,715,952,65,49
+2022,Kerala,Pulses,Cyclone,5723,4534,61,96
+2022,Madhya Pradesh,Rice,Drought,12959,7056,75,34
+2022,Madhya Pradesh,Wheat,Drought,9910,11739,51,85
+2022,Madhya Pradesh,Maize,Cyclone,12962,3434,56,61
+2022,Madhya Pradesh,Millet,None,10852,1868,60,100
+2022,Madhya Pradesh,Cotton,Drought,6890,1227,58,46
+2022,Madhya Pradesh,Sugarcane,Heatwave,4974,6780,80,57
+2022,Madhya Pradesh,Pulses,Cyclone,2099,9621,25,41
+2022,Maharashtra,Rice,None,2713,5134,14,32
+2022,Maharashtra,Wheat,Drought,6714,8150,43,52
+2022,Maharashtra,Maize,None,13953,7985,59,95
+2022,Maharashtra,Millet,Drought,5974,10686,7,63
+2022,Maharashtra,Cotton,Drought,13828,7841,60,33
+2022,Maharashtra,Sugarcane,Drought,3716,10696,60,83
+2022,Maharashtra,Pulses,Flood,9772,8570,60,47
+2022,Manipur,Rice,Flood,12806,11905,77,64
+2022,Manipur,Wheat,Heatwave,9942,8638,45,49
+2022,Manipur,Maize,None,12295,6480,78,91
+2022,Manipur,Millet,Flood,1275,2562,77,87
+2022,Manipur,Cotton,Flood,10704,8738,69,48
+2022,Manipur,Sugarcane,Cyclone,1145,6878,76,70
+2022,Manipur,Pulses,Drought,11855,10026,74,76
+2022,Meghalaya,Rice,Cyclone,8645,9745,54,36
+2022,Meghalaya,Wheat,Heatwave,13209,4041,76,32
+2022,Meghalaya,Maize,Drought,6654,7840,79,31
+2022,Meghalaya,Millet,Drought,6153,8185,50,33
+2022,Meghalaya,Cotton,Heatwave,11905,11577,63,58
+2022,Meghalaya,Sugarcane,Heatwave,7544,7675,39,75
+2022,Meghalaya,Pulses,None,10147,5606,14,42
+2022,Mizoram,Rice,Drought,11158,11658,39,94
+2022,Mizoram,Wheat,Cyclone,1982,814,67,80
+2022,Mizoram,Maize,None,8891,10059,5,88
+2022,Mizoram,Millet,Flood,13050,3009,43,77
+2022,Mizoram,Cotton,Flood,4004,5157,78,55
+2022,Mizoram,Sugarcane,Drought,10806,1438,20,70
+2022,Mizoram,Pulses,Cyclone,9768,3651,48,43
+2022,Nagaland,Rice,None,3779,1097,62,88
+2022,Nagaland,Wheat,None,1229,9105,28,52
+2022,Nagaland,Maize,Heatwave,6688,5860,30,71
+2022,Nagaland,Millet,Drought,798,1509,33,93
+2022,Nagaland,Cotton,None,3965,6805,45,82
+2022,Nagaland,Sugarcane,Heatwave,1889,3181,10,47
+2022,Nagaland,Pulses,Cyclone,3211,5297,28,68
+2022,Odisha,Rice,Heatwave,10547,2882,46,89
+2022,Odisha,Wheat,None,9209,7484,58,89
+2022,Odisha,Maize,None,7042,10083,9,55
+2022,Odisha,Millet,Heatwave,11636,5809,37,51
+2022,Odisha,Cotton,Drought,5664,7637,77,42
+2022,Odisha,Sugarcane,Cyclone,3905,2624,31,63
+2022,Odisha,Pulses,Flood,2921,5005,18,53
+2022,Punjab,Rice,Cyclone,4819,4731,50,45
+2022,Punjab,Wheat,None,6788,8551,48,50
+2022,Punjab,Maize,Flood,11283,3485,27,67
+2022,Punjab,Millet,Flood,833,444,57,100
+2022,Punjab,Cotton,None,1482,8138,46,35
+2022,Punjab,Sugarcane,Cyclone,13109,10636,51,89
+2022,Punjab,Pulses,None,4267,351,42,61
+2022,Rajasthan,Rice,None,8520,5260,67,47
+2022,Rajasthan,Wheat,Flood,7787,10279,32,63
+2022,Rajasthan,Maize,Heatwave,3603,11604,65,53
+2022,Rajasthan,Millet,Heatwave,6967,9324,62,32
+2022,Rajasthan,Cotton,Flood,7002,408,46,36
+2022,Rajasthan,Sugarcane,Flood,7379,3237,40,94
+2022,Rajasthan,Pulses,None,11478,1236,61,37
+2022,Sikkim,Rice,Flood,14185,7449,22,84
+2022,Sikkim,Wheat,Heatwave,3259,938,37,65
+2022,Sikkim,Maize,Drought,12713,2089,50,34
+2022,Sikkim,Millet,Drought,2343,4695,30,76
+2022,Sikkim,Cotton,Flood,10354,10557,12,45
+2022,Sikkim,Sugarcane,Drought,10099,1667,24,77
+2022,Sikkim,Pulses,Flood,13963,6276,35,44
+2022,Tamil Nadu,Rice,Heatwave,1830,1843,73,96
+2022,Tamil Nadu,Wheat,Drought,13841,7647,12,44
+2022,Tamil Nadu,Maize,Heatwave,4535,8893,45,46
+2022,Tamil Nadu,Millet,Cyclone,1728,1668,72,63
+2022,Tamil Nadu,Cotton,Cyclone,7274,8869,69,76
+2022,Tamil Nadu,Sugarcane,Flood,3894,9797,18,66
+2022,Tamil Nadu,Pulses,Drought,3520,10353,70,80
+2022,Telangana,Rice,None,1314,5427,37,30
+2022,Telangana,Wheat,Heatwave,560,3629,18,100
+2022,Telangana,Maize,None,6865,10701,62,88
+2022,Telangana,Millet,Cyclone,9862,3553,62,40
+2022,Telangana,Cotton,Cyclone,13348,2068,66,50
+2022,Telangana,Sugarcane,Cyclone,12978,1727,21,87
+2022,Telangana,Pulses,Cyclone,13088,8064,33,89
+2022,Tripura,Rice,Flood,8897,8745,46,36
+2022,Tripura,Wheat,None,14926,6615,54,54
+2022,Tripura,Maize,Cyclone,7655,11033,48,79
+2022,Tripura,Millet,Flood,1831,3312,10,57
+2022,Tripura,Cotton,Heatwave,14359,517,36,66
+2022,Tripura,Sugarcane,Cyclone,2540,9226,54,50
+2022,Tripura,Pulses,Cyclone,9206,541,47,80
+2022,Uttar Pradesh,Rice,Cyclone,2501,7778,30,47
+2022,Uttar Pradesh,Wheat,None,14581,2754,18,37
+2022,Uttar Pradesh,Maize,Flood,10853,5277,25,42
+2022,Uttar Pradesh,Millet,Drought,14511,7154,31,86
+2022,Uttar Pradesh,Cotton,Flood,12561,8774,75,69
+2022,Uttar Pradesh,Sugarcane,Flood,4411,614,43,85
+2022,Uttar Pradesh,Pulses,Cyclone,4603,8153,13,79
+2022,Uttarakhand,Rice,None,7325,5435,27,94
+2022,Uttarakhand,Wheat,Drought,9249,10851,69,75
+2022,Uttarakhand,Maize,Heatwave,4222,10184,42,41
+2022,Uttarakhand,Millet,Heatwave,14079,5734,20,62
+2022,Uttarakhand,Cotton,Drought,7878,8532,31,78
+2022,Uttarakhand,Sugarcane,Flood,8106,6565,49,58
+2022,Uttarakhand,Pulses,Cyclone,9609,4771,56,98
+2022,West Bengal,Rice,Cyclone,12493,5521,53,35
+2022,West Bengal,Wheat,Cyclone,14693,1235,33,32
+2022,West Bengal,Maize,None,2990,10043,20,53
+2022,West Bengal,Millet,None,2253,2925,17,49
+2022,West Bengal,Cotton,None,14014,11217,24,100
+2022,West Bengal,Sugarcane,Cyclone,11919,9456,77,77
+2022,West Bengal,Pulses,Flood,11626,5812,78,91
+2023,Andhra Pradesh,Rice,None,6783,5562,47,90
+2023,Andhra Pradesh,Wheat,Flood,12269,3583,32,33
+2023,Andhra Pradesh,Maize,Drought,12704,6091,12,74
+2023,Andhra Pradesh,Millet,Flood,4453,7147,25,52
+2023,Andhra Pradesh,Cotton,Drought,8984,6811,28,74
+2023,Andhra Pradesh,Sugarcane,Cyclone,12809,1616,21,61
+2023,Andhra Pradesh,Pulses,None,6789,2243,70,100
+2023,Arunachal Pradesh,Rice,Flood,2611,730,77,40
+2023,Arunachal Pradesh,Wheat,Flood,10153,5833,57,82
+2023,Arunachal Pradesh,Maize,None,4942,8985,28,31
+2023,Arunachal Pradesh,Millet,Flood,2972,9413,61,51
+2023,Arunachal Pradesh,Cotton,Flood,11323,10408,77,51
+2023,Arunachal Pradesh,Sugarcane,Flood,5585,860,71,76
+2023,Arunachal Pradesh,Pulses,Drought,10990,4950,68,67
+2023,Assam,Rice,None,14366,1162,46,83
+2023,Assam,Wheat,Cyclone,9221,4806,41,64
+2023,Assam,Maize,Flood,2813,1516,57,51
+2023,Assam,Millet,Flood,5077,4554,34,74
+2023,Assam,Cotton,Cyclone,13353,1715,77,32
+2023,Assam,Sugarcane,Flood,2136,11723,36,46
+2023,Assam,Pulses,Heatwave,4275,4604,70,60
+2023,Bihar,Rice,Flood,7735,5697,45,88
+2023,Bihar,Wheat,Cyclone,9395,10671,72,32
+2023,Bihar,Maize,None,13298,1042,31,41
+2023,Bihar,Millet,None,6571,11782,66,68
+2023,Bihar,Cotton,Drought,11248,5813,59,61
+2023,Bihar,Sugarcane,Drought,8824,1054,63,98
+2023,Bihar,Pulses,Cyclone,10296,3440,47,95
+2023,Chhattisgarh,Rice,Heatwave,804,1322,43,92
+2023,Chhattisgarh,Wheat,Flood,873,500,14,79
+2023,Chhattisgarh,Maize,Drought,14501,7226,67,94
+2023,Chhattisgarh,Millet,Heatwave,4371,8631,71,34
+2023,Chhattisgarh,Cotton,Cyclone,12663,3711,54,66
+2023,Chhattisgarh,Sugarcane,Drought,13341,6959,35,86
+2023,Chhattisgarh,Pulses,Flood,7841,6816,8,74
+2023,Goa,Rice,Heatwave,6896,9777,11,74
+2023,Goa,Wheat,Drought,13278,9001,9,37
+2023,Goa,Maize,Cyclone,9382,4735,17,88
+2023,Goa,Millet,Drought,840,2348,67,43
+2023,Goa,Cotton,Flood,2972,6339,76,56
+2023,Goa,Sugarcane,Drought,13131,6020,11,67
+2023,Goa,Pulses,Drought,12639,942,69,43
+2023,Gujarat,Rice,Drought,7590,11587,9,82
+2023,Gujarat,Wheat,Drought,1285,8707,63,52
+2023,Gujarat,Maize,Flood,13421,1311,9,77
+2023,Gujarat,Millet,Cyclone,14653,422,10,36
+2023,Gujarat,Cotton,Heatwave,11696,7640,36,83
+2023,Gujarat,Sugarcane,None,13730,1637,33,73
+2023,Gujarat,Pulses,Cyclone,2219,5372,27,95
+2023,Haryana,Rice,Cyclone,2794,3617,63,96
+2023,Haryana,Wheat,Drought,4261,11540,56,73
+2023,Haryana,Maize,Heatwave,3333,8519,48,91
+2023,Haryana,Millet,None,2611,11015,19,96
+2023,Haryana,Cotton,Cyclone,13258,5691,79,94
+2023,Haryana,Sugarcane,Cyclone,1230,8269,79,81
+2023,Haryana,Pulses,Cyclone,1257,9362,49,81
+2023,Himachal Pradesh,Rice,Cyclone,5048,6198,7,48
+2023,Himachal Pradesh,Wheat,Heatwave,11683,2937,27,92
+2023,Himachal Pradesh,Maize,None,6075,6346,80,78
+2023,Himachal Pradesh,Millet,Drought,3237,1157,16,73
+2023,Himachal Pradesh,Cotton,Flood,6519,10461,38,41
+2023,Himachal Pradesh,Sugarcane,Cyclone,14602,10812,20,68
+2023,Himachal Pradesh,Pulses,None,4533,933,66,36
+2023,Jharkhand,Rice,Heatwave,1130,8774,60,79
+2023,Jharkhand,Wheat,Drought,4852,6103,50,97
+2023,Jharkhand,Maize,Flood,3393,9602,7,78
+2023,Jharkhand,Millet,Cyclone,10523,4822,21,94
+2023,Jharkhand,Cotton,Cyclone,4996,8218,78,78
+2023,Jharkhand,Sugarcane,Flood,7105,8564,54,89
+2023,Jharkhand,Pulses,Flood,13365,720,39,75
+2023,Karnataka,Rice,Heatwave,14818,5881,54,86
+2023,Karnataka,Wheat,Heatwave,5269,2843,20,58
+2023,Karnataka,Maize,Heatwave,6375,9208,20,100
+2023,Karnataka,Millet,Drought,1863,3979,77,88
+2023,Karnataka,Cotton,Heatwave,14676,5428,65,76
+2023,Karnataka,Sugarcane,Heatwave,4369,4569,55,68
+2023,Karnataka,Pulses,None,8590,3775,24,33
+2023,Kerala,Rice,Flood,13518,3557,54,100
+2023,Kerala,Wheat,Cyclone,14922,8207,23,44
+2023,Kerala,Maize,Heatwave,10649,11672,11,30
+2023,Kerala,Millet,Drought,14587,11151,41,44
+2023,Kerala,Cotton,None,9381,4579,14,34
+2023,Kerala,Sugarcane,Drought,5075,4371,74,79
+2023,Kerala,Pulses,None,1182,3933,66,73
+2023,Madhya Pradesh,Rice,None,13818,11796,32,52
+2023,Madhya Pradesh,Wheat,Flood,7809,11766,25,87
+2023,Madhya Pradesh,Maize,Cyclone,2964,3678,39,73
+2023,Madhya Pradesh,Millet,Heatwave,6363,1055,29,72
+2023,Madhya Pradesh,Cotton,Flood,9170,11042,65,69
+2023,Madhya Pradesh,Sugarcane,Cyclone,14156,11902,54,82
+2023,Madhya Pradesh,Pulses,Heatwave,13688,2911,7,39
+2023,Maharashtra,Rice,Cyclone,2451,1213,62,56
+2023,Maharashtra,Wheat,None,5939,6621,20,92
+2023,Maharashtra,Maize,Cyclone,14505,4631,25,56
+2023,Maharashtra,Millet,Cyclone,9475,2570,58,40
+2023,Maharashtra,Cotton,Flood,5801,8496,24,83
+2023,Maharashtra,Sugarcane,Drought,979,4950,11,88
+2023,Maharashtra,Pulses,Cyclone,11790,8180,39,58
+2023,Manipur,Rice,Drought,9393,10796,26,97
+2023,Manipur,Wheat,Flood,13916,8533,64,47
+2023,Manipur,Maize,Flood,5174,11825,76,48
+2023,Manipur,Millet,Heatwave,14414,610,7,57
+2023,Manipur,Cotton,Heatwave,8627,7060,72,98
+2023,Manipur,Sugarcane,None,5656,9383,66,96
+2023,Manipur,Pulses,Drought,4320,2083,15,54
+2023,Meghalaya,Rice,Heatwave,7316,495,44,58
+2023,Meghalaya,Wheat,None,13707,1685,43,60
+2023,Meghalaya,Maize,Flood,14877,4283,42,65
+2023,Meghalaya,Millet,Flood,4309,9171,39,68
+2023,Meghalaya,Cotton,Flood,9688,6386,6,64
+2023,Meghalaya,Sugarcane,Cyclone,9300,5304,26,60
+2023,Meghalaya,Pulses,Heatwave,14457,10648,59,42
+2023,Mizoram,Rice,Drought,2597,4943,17,91
+2023,Mizoram,Wheat,None,1347,2706,53,82
+2023,Mizoram,Maize,Heatwave,11656,9834,69,45
+2023,Mizoram,Millet,None,10366,3559,63,92
+2023,Mizoram,Cotton,Flood,9491,9046,67,48
+2023,Mizoram,Sugarcane,None,10564,2902,60,58
+2023,Mizoram,Pulses,Cyclone,10385,3860,77,94
+2023,Nagaland,Rice,Flood,7886,7992,28,100
+2023,Nagaland,Wheat,Heatwave,9276,10677,66,84
+2023,Nagaland,Maize,None,3667,7734,15,73
+2023,Nagaland,Millet,Drought,1071,5876,5,57
+2023,Nagaland,Cotton,Drought,8833,9125,10,55
+2023,Nagaland,Sugarcane,Cyclone,13146,7118,43,63
+2023,Nagaland,Pulses,Flood,13741,8586,48,92
+2023,Odisha,Rice,Heatwave,9279,9791,65,73
+2023,Odisha,Wheat,Flood,4436,714,38,33
+2023,Odisha,Maize,Flood,2584,6745,12,55
+2023,Odisha,Millet,Cyclone,4688,9152,46,82
+2023,Odisha,Cotton,Heatwave,2249,2891,62,93
+2023,Odisha,Sugarcane,Flood,3975,6923,58,95
+2023,Odisha,Pulses,None,14485,9005,58,37
+2023,Punjab,Rice,Cyclone,11200,5630,70,78
+2023,Punjab,Wheat,None,7176,1570,52,95
+2023,Punjab,Maize,Drought,5433,2271,43,83
+2023,Punjab,Millet,Drought,8205,5126,67,96
+2023,Punjab,Cotton,None,10393,1351,73,57
+2023,Punjab,Sugarcane,Cyclone,5956,11165,23,44
+2023,Punjab,Pulses,Drought,7275,3876,24,60
+2023,Rajasthan,Rice,Drought,4309,6389,24,53
+2023,Rajasthan,Wheat,Flood,12275,7817,27,78
+2023,Rajasthan,Maize,Heatwave,4040,3469,73,32
+2023,Rajasthan,Millet,Drought,5639,2362,41,78
+2023,Rajasthan,Cotton,Cyclone,11539,6940,32,83
+2023,Rajasthan,Sugarcane,Heatwave,6976,9440,42,93
+2023,Rajasthan,Pulses,Flood,4800,4603,59,56
+2023,Sikkim,Rice,Heatwave,8403,5780,21,73
+2023,Sikkim,Wheat,Cyclone,5948,10082,55,37
+2023,Sikkim,Maize,Cyclone,9087,599,72,89
+2023,Sikkim,Millet,Drought,13185,4265,6,50
+2023,Sikkim,Cotton,Drought,13144,8352,57,83
+2023,Sikkim,Sugarcane,Drought,6108,305,15,47
+2023,Sikkim,Pulses,Drought,9094,3555,51,43
+2023,Tamil Nadu,Rice,Cyclone,4693,11779,18,49
+2023,Tamil Nadu,Wheat,Flood,7424,2029,69,90
+2023,Tamil Nadu,Maize,Drought,2390,9443,77,37
+2023,Tamil Nadu,Millet,Flood,5420,7948,48,67
+2023,Tamil Nadu,Cotton,Heatwave,12169,1514,76,90
+2023,Tamil Nadu,Sugarcane,Cyclone,1606,336,53,61
+2023,Tamil Nadu,Pulses,Cyclone,7413,8511,54,100
+2023,Telangana,Rice,Flood,4033,11749,63,38
+2023,Telangana,Wheat,Flood,9962,8758,20,62
+2023,Telangana,Maize,Flood,826,4647,34,34
+2023,Telangana,Millet,Drought,6148,8087,47,100
+2023,Telangana,Cotton,Heatwave,13011,6812,30,41
+2023,Telangana,Sugarcane,Drought,13982,9525,23,68
+2023,Telangana,Pulses,Drought,4104,9234,75,84
+2023,Tripura,Rice,Cyclone,5981,7581,52,36
+2023,Tripura,Wheat,Heatwave,8946,336,41,80
+2023,Tripura,Maize,Cyclone,14050,2477,29,83
+2023,Tripura,Millet,Drought,12483,7767,32,38
+2023,Tripura,Cotton,Flood,1122,10471,54,32
+2023,Tripura,Sugarcane,Flood,6312,2039,17,33
+2023,Tripura,Pulses,None,5842,1228,15,54
+2023,Uttar Pradesh,Rice,Cyclone,11427,11621,66,97
+2023,Uttar Pradesh,Wheat,Drought,6347,4583,50,80
+2023,Uttar Pradesh,Maize,Cyclone,10889,1031,52,73
+2023,Uttar Pradesh,Millet,Drought,7564,10281,5,57
+2023,Uttar Pradesh,Cotton,Flood,9432,6369,16,42
+2023,Uttar Pradesh,Sugarcane,Cyclone,5006,3640,68,70
+2023,Uttar Pradesh,Pulses,Flood,10794,9228,29,92
+2023,Uttarakhand,Rice,None,14411,8824,27,87
+2023,Uttarakhand,Wheat,Cyclone,11440,3859,43,67
+2023,Uttarakhand,Maize,Flood,3926,2631,51,69
+2023,Uttarakhand,Millet,Cyclone,11557,1450,34,39
+2023,Uttarakhand,Cotton,Cyclone,2988,4300,36,44
+2023,Uttarakhand,Sugarcane,Cyclone,3876,3517,80,82
+2023,Uttarakhand,Pulses,Cyclone,7965,7269,35,76
+2023,West Bengal,Rice,Drought,13191,1013,5,81
+2023,West Bengal,Wheat,Heatwave,12284,9846,6,93
+2023,West Bengal,Maize,Flood,12023,8895,51,31
+2023,West Bengal,Millet,Cyclone,8080,316,51,37
+2023,West Bengal,Cotton,Flood,715,6446,23,48
+2023,West Bengal,Sugarcane,Cyclone,1922,991,12,87
+2023,West Bengal,Pulses,None,2392,6381,37,89
+2024,Andhra Pradesh,Rice,Heatwave,3664,10208,42,87
+2024,Andhra Pradesh,Wheat,Heatwave,2604,9720,34,44
+2024,Andhra Pradesh,Maize,Drought,13407,681,6,98
+2024,Andhra Pradesh,Millet,Heatwave,3391,1236,9,91
+2024,Andhra Pradesh,Cotton,Drought,12347,6312,51,77
+2024,Andhra Pradesh,Sugarcane,Cyclone,13952,11838,47,48
+2024,Andhra Pradesh,Pulses,Flood,14470,2693,28,88
+2024,Arunachal Pradesh,Rice,None,14789,10934,32,45
+2024,Arunachal Pradesh,Wheat,Cyclone,11545,11162,77,68
+2024,Arunachal Pradesh,Maize,Drought,13699,2035,46,54
+2024,Arunachal Pradesh,Millet,Heatwave,8034,750,60,81
+2024,Arunachal Pradesh,Cotton,None,3624,2232,46,79
+2024,Arunachal Pradesh,Sugarcane,Heatwave,6503,1846,37,52
+2024,Arunachal Pradesh,Pulses,Drought,3030,3704,79,32
+2024,Assam,Rice,Drought,3199,9916,75,90
+2024,Assam,Wheat,Heatwave,6570,8758,20,67
+2024,Assam,Maize,None,12445,4050,54,57
+2024,Assam,Millet,None,1936,783,75,92
+2024,Assam,Cotton,None,5707,3167,24,35
+2024,Assam,Sugarcane,None,12537,4633,25,43
+2024,Assam,Pulses,None,6516,3970,8,90
+2024,Bihar,Rice,Flood,14809,6556,35,55
+2024,Bihar,Wheat,Heatwave,11798,554,41,61
+2024,Bihar,Maize,Drought,2402,3950,67,30
+2024,Bihar,Millet,Cyclone,12687,8122,78,69
+2024,Bihar,Cotton,Cyclone,9043,9373,15,36
+2024,Bihar,Sugarcane,None,1850,7185,67,39
+2024,Bihar,Pulses,Drought,14232,1314,39,89
+2024,Chhattisgarh,Rice,Drought,7636,9338,66,51
+2024,Chhattisgarh,Wheat,None,755,3633,41,89
+2024,Chhattisgarh,Maize,Heatwave,3809,2105,69,71
+2024,Chhattisgarh,Millet,None,5710,617,52,37
+2024,Chhattisgarh,Cotton,None,1785,2097,13,34
+2024,Chhattisgarh,Sugarcane,Drought,5602,3511,38,42
+2024,Chhattisgarh,Pulses,Drought,8811,558,19,36
+2024,Goa,Rice,Drought,6797,6505,55,92
+2024,Goa,Wheat,None,4237,1365,76,100
+2024,Goa,Maize,Cyclone,3794,7948,12,87
+2024,Goa,Millet,Cyclone,7284,9835,67,89
+2024,Goa,Cotton,None,1512,8271,79,55
+2024,Goa,Sugarcane,Drought,12182,753,38,71
+2024,Goa,Pulses,Heatwave,4793,1197,56,71
+2024,Gujarat,Rice,Heatwave,8440,3953,34,80
+2024,Gujarat,Wheat,Drought,4861,8053,6,43
+2024,Gujarat,Maize,Drought,14964,5740,30,51
+2024,Gujarat,Millet,Flood,5589,10240,27,50
+2024,Gujarat,Cotton,None,14499,9159,47,32
+2024,Gujarat,Sugarcane,None,8396,11546,58,61
+2024,Gujarat,Pulses,Drought,11411,3904,56,64
+2024,Haryana,Rice,Flood,4860,8717,27,77
+2024,Haryana,Wheat,Flood,7256,9591,31,92
+2024,Haryana,Maize,Cyclone,6466,857,23,45
+2024,Haryana,Millet,Drought,2198,530,19,66
+2024,Haryana,Cotton,Drought,7138,10963,74,57
+2024,Haryana,Sugarcane,Cyclone,13901,8340,67,31
+2024,Haryana,Pulses,Cyclone,12111,9125,32,38
+2024,Himachal Pradesh,Rice,Drought,6316,6684,42,43
+2024,Himachal Pradesh,Wheat,None,14805,2390,51,53
+2024,Himachal Pradesh,Maize,Cyclone,9760,4633,63,87
+2024,Himachal Pradesh,Millet,Heatwave,6063,3973,28,43
+2024,Himachal Pradesh,Cotton,Cyclone,1072,1098,47,52
+2024,Himachal Pradesh,Sugarcane,Heatwave,13448,11095,9,34
+2024,Himachal Pradesh,Pulses,None,5946,5363,23,79
+2024,Jharkhand,Rice,Flood,8700,8488,70,75
+2024,Jharkhand,Wheat,Drought,7565,2575,78,62
+2024,Jharkhand,Maize,Heatwave,10103,6937,10,46
+2024,Jharkhand,Millet,Drought,6071,7147,20,36
+2024,Jharkhand,Cotton,Cyclone,1086,1660,61,43
+2024,Jharkhand,Sugarcane,None,12067,9325,13,79
+2024,Jharkhand,Pulses,Cyclone,7275,4842,67,83
+2024,Karnataka,Rice,Cyclone,780,7058,74,88
+2024,Karnataka,Wheat,Flood,6107,7690,27,97
+2024,Karnataka,Maize,Flood,772,6131,43,46
+2024,Karnataka,Millet,Flood,14152,4906,14,51
+2024,Karnataka,Cotton,Flood,11282,1533,18,91
+2024,Karnataka,Sugarcane,Drought,7111,9874,42,51
+2024,Karnataka,Pulses,Flood,8247,1552,71,48
+2024,Kerala,Rice,None,2718,9821,80,44
+2024,Kerala,Wheat,Drought,5995,3544,63,52
+2024,Kerala,Maize,Drought,7094,7391,21,88
+2024,Kerala,Millet,Cyclone,3487,1233,7,99
+2024,Kerala,Cotton,Heatwave,3271,9334,31,52
+2024,Kerala,Sugarcane,Heatwave,7154,3163,31,97
+2024,Kerala,Pulses,Flood,13978,2246,33,92
+2024,Madhya Pradesh,Rice,Flood,12745,717,30,46
+2024,Madhya Pradesh,Wheat,Flood,3927,9150,28,56
+2024,Madhya Pradesh,Maize,Flood,1115,9000,5,87
+2024,Madhya Pradesh,Millet,Flood,1998,3830,48,90
+2024,Madhya Pradesh,Cotton,None,9810,549,70,95
+2024,Madhya Pradesh,Sugarcane,Heatwave,9872,2389,19,86
+2024,Madhya Pradesh,Pulses,Cyclone,3297,9678,70,82
+2024,Maharashtra,Rice,Cyclone,4276,4090,51,90
+2024,Maharashtra,Wheat,Flood,7092,304,43,62
+2024,Maharashtra,Maize,Drought,8851,5516,5,75
+2024,Maharashtra,Millet,Drought,5621,2822,29,41
+2024,Maharashtra,Cotton,Heatwave,2967,541,13,67
+2024,Maharashtra,Sugarcane,Flood,1746,3490,80,55
+2024,Maharashtra,Pulses,Flood,13581,4508,57,90
+2024,Manipur,Rice,Heatwave,2190,3830,31,76
+2024,Manipur,Wheat,Flood,14015,6547,51,38
+2024,Manipur,Maize,Heatwave,13871,1696,30,77
+2024,Manipur,Millet,Cyclone,9178,1102,27,97
+2024,Manipur,Cotton,Flood,6114,9740,46,94
+2024,Manipur,Sugarcane,Drought,10271,4079,32,32
+2024,Manipur,Pulses,Drought,10908,11768,54,70
+2024,Meghalaya,Rice,Cyclone,10217,5632,61,67
+2024,Meghalaya,Wheat,Flood,2111,8289,9,62
+2024,Meghalaya,Maize,Cyclone,8192,2674,40,30
+2024,Meghalaya,Millet,Drought,2717,3822,64,53
+2024,Meghalaya,Cotton,Heatwave,6860,10315,63,39
+2024,Meghalaya,Sugarcane,Cyclone,3856,5947,14,31
+2024,Meghalaya,Pulses,Cyclone,4873,5326,75,72
+2024,Mizoram,Rice,Cyclone,11340,3975,47,50
+2024,Mizoram,Wheat,Drought,2814,6436,30,99
+2024,Mizoram,Maize,Heatwave,1835,1122,20,49
+2024,Mizoram,Millet,Heatwave,14607,6601,6,53
+2024,Mizoram,Cotton,None,7345,8908,17,75
+2024,Mizoram,Sugarcane,Drought,5815,5225,44,38
+2024,Mizoram,Pulses,Cyclone,5061,10673,28,88
+2024,Nagaland,Rice,Flood,1365,3727,60,54
+2024,Nagaland,Wheat,None,8427,8298,12,83
+2024,Nagaland,Maize,Flood,7533,2487,48,81
+2024,Nagaland,Millet,Cyclone,10223,795,70,75
+2024,Nagaland,Cotton,Cyclone,9702,6288,78,54
+2024,Nagaland,Sugarcane,Cyclone,1935,2674,7,63
+2024,Nagaland,Pulses,Flood,534,5743,42,69
+2024,Odisha,Rice,Flood,9554,8331,77,81
+2024,Odisha,Wheat,Cyclone,6406,3384,24,74
+2024,Odisha,Maize,None,10948,2504,15,64
+2024,Odisha,Millet,Drought,6829,10137,62,88
+2024,Odisha,Cotton,Cyclone,11516,9726,17,48
+2024,Odisha,Sugarcane,None,3432,4978,42,91
+2024,Odisha,Pulses,Cyclone,14044,4767,10,86
+2024,Punjab,Rice,Heatwave,1380,7602,67,87
+2024,Punjab,Wheat,Cyclone,2612,8106,43,97
+2024,Punjab,Maize,Flood,10439,3288,65,37
+2024,Punjab,Millet,Cyclone,8530,7808,77,69
+2024,Punjab,Cotton,Flood,8943,2221,8,100
+2024,Punjab,Sugarcane,None,3026,7126,14,86
+2024,Punjab,Pulses,Cyclone,13045,6041,62,34
+2024,Rajasthan,Rice,Heatwave,3556,10213,20,64
+2024,Rajasthan,Wheat,Drought,5003,10987,45,84
+2024,Rajasthan,Maize,None,8873,7047,34,56
+2024,Rajasthan,Millet,Drought,3993,11297,44,71
+2024,Rajasthan,Cotton,Flood,10715,10084,55,72
+2024,Rajasthan,Sugarcane,Cyclone,5713,5086,14,85
+2024,Rajasthan,Pulses,Drought,11792,4336,49,36
+2024,Sikkim,Rice,Heatwave,6045,5311,13,36
+2024,Sikkim,Wheat,Flood,3494,5765,15,69
+2024,Sikkim,Maize,Cyclone,1754,11457,18,95
+2024,Sikkim,Millet,None,5771,1077,65,94
+2024,Sikkim,Cotton,Cyclone,7767,6663,24,61
+2024,Sikkim,Sugarcane,Flood,10598,11290,42,85
+2024,Sikkim,Pulses,Cyclone,1659,11218,12,82
+2024,Tamil Nadu,Rice,None,8732,4096,78,40
+2024,Tamil Nadu,Wheat,Heatwave,935,5974,25,33
+2024,Tamil Nadu,Maize,Drought,3407,847,50,83
+2024,Tamil Nadu,Millet,Heatwave,10554,2578,60,41
+2024,Tamil Nadu,Cotton,Heatwave,14010,3188,11,84
+2024,Tamil Nadu,Sugarcane,Flood,1254,3020,70,30
+2024,Tamil Nadu,Pulses,Flood,4453,11812,23,95
+2024,Telangana,Rice,Heatwave,7684,10901,18,89
+2024,Telangana,Wheat,Heatwave,14806,3264,40,87
+2024,Telangana,Maize,None,12457,10859,42,71
+2024,Telangana,Millet,None,12185,2301,78,99
+2024,Telangana,Cotton,Cyclone,3293,2161,75,66
+2024,Telangana,Sugarcane,Heatwave,6483,4537,49,47
+2024,Telangana,Pulses,Cyclone,5437,3004,41,76
+2024,Tripura,Rice,None,11655,3028,36,53
+2024,Tripura,Wheat,Drought,642,1486,43,32
+2024,Tripura,Maize,Cyclone,10311,5572,59,61
+2024,Tripura,Millet,Heatwave,8302,11307,27,48
+2024,Tripura,Cotton,None,5218,2298,33,36
+2024,Tripura,Sugarcane,Drought,5886,6830,21,81
+2024,Tripura,Pulses,Flood,1901,854,26,32
+2024,Uttar Pradesh,Rice,None,3365,1654,21,71
+2024,Uttar Pradesh,Wheat,Heatwave,13960,396,47,84
+2024,Uttar Pradesh,Maize,Drought,4582,10151,57,91
+2024,Uttar Pradesh,Millet,Heatwave,11495,7604,26,95
+2024,Uttar Pradesh,Cotton,Flood,13541,8349,79,32
+2024,Uttar Pradesh,Sugarcane,Heatwave,1464,1114,26,67
+2024,Uttar Pradesh,Pulses,Cyclone,2835,971,15,51
+2024,Uttarakhand,Rice,None,6181,10910,70,74
+2024,Uttarakhand,Wheat,Drought,1039,3157,32,86
+2024,Uttarakhand,Maize,None,801,6395,23,97
+2024,Uttarakhand,Millet,Cyclone,7353,7681,9,93
+2024,Uttarakhand,Cotton,Drought,8710,10231,58,45
+2024,Uttarakhand,Sugarcane,Cyclone,10470,1084,57,61
+2024,Uttarakhand,Pulses,Heatwave,7499,6837,42,79
+2024,West Bengal,Rice,Drought,7961,5732,53,62
+2024,West Bengal,Wheat,Cyclone,13104,5704,69,83
+2024,West Bengal,Maize,Cyclone,3727,3205,45,90
+2024,West Bengal,Millet,Flood,8963,11414,20,56
+2024,West Bengal,Cotton,None,10552,6137,44,35
+2024,West Bengal,Sugarcane,None,3262,1133,76,33
+2024,West Bengal,Pulses,None,9030,11484,44,62

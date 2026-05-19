@@ -1,0 +1,197 @@
+state,crop,area_ha,production,water_usage_mm,irrigation_type
+Andhra Pradesh,Rice,82867,519245,1262,Tube Well
+Andhra Pradesh,Wheat,89603,204065,1392,Canal
+Andhra Pradesh,Maize,116839,484482,690,Rainfed
+Andhra Pradesh,Millet,81773,122509,705,Canal
+Andhra Pradesh,Cotton,48971,262118,704,Drip
+Andhra Pradesh,Sugarcane,117069,600588,652,Canal
+Andhra Pradesh,Pulses,97516,622482,1381,Rainfed
+Arunachal Pradesh,Rice,121625,711577,1348,Canal
+Arunachal Pradesh,Wheat,79531,564121,798,Tube Well
+Arunachal Pradesh,Maize,68165,550901,1260,Drip
+Arunachal Pradesh,Millet,131057,465719,1251,Rainfed
+Arunachal Pradesh,Cotton,147398,558575,643,Tube Well
+Arunachal Pradesh,Sugarcane,131295,372598,1420,Canal
+Arunachal Pradesh,Pulses,47176,379595,1273,Canal
+Assam,Rice,66313,764730,1311,Rainfed
+Assam,Wheat,51771,200282,1239,Tube Well
+Assam,Maize,96910,154740,671,Drip
+Assam,Millet,83107,676066,692,Tube Well
+Assam,Cotton,108557,291678,1045,Tube Well
+Assam,Sugarcane,136683,451494,1317,Canal
+Assam,Pulses,118537,394882,1355,Canal
+Bihar,Rice,47574,728894,860,Rainfed
+Bihar,Wheat,130284,587366,1238,Canal
+Bihar,Maize,64085,128387,528,Drip
+Bihar,Millet,74354,559467,779,Canal
+Bihar,Cotton,141868,565399,1006,Canal
+Bihar,Sugarcane,124627,358260,740,Canal
+Bihar,Pulses,66072,560456,949,Drip
+Chhattisgarh,Rice,51308,228820,719,Tube Well
+Chhattisgarh,Wheat,80409,500136,847,Rainfed
+Chhattisgarh,Maize,94530,756854,997,Tube Well
+Chhattisgarh,Millet,137427,437039,1069,Tube Well
+Chhattisgarh,Cotton,107850,619533,877,Canal
+Chhattisgarh,Sugarcane,52387,585300,963,Canal
+Chhattisgarh,Pulses,98696,657905,1458,Rainfed
+Goa,Rice,99989,486564,535,Drip
+Goa,Wheat,137057,554704,1218,Rainfed
+Goa,Maize,148445,492067,1065,Rainfed
+Goa,Millet,91648,626199,1030,Canal
+Goa,Cotton,95074,518632,746,Drip
+Goa,Sugarcane,112724,730464,1305,Drip
+Goa,Pulses,41304,152465,1047,Drip
+Gujarat,Rice,49783,738418,1375,Rainfed
+Gujarat,Wheat,113741,188219,1225,Rainfed
+Gujarat,Maize,116085,683851,1208,Drip
+Gujarat,Millet,136449,498496,1197,Drip
+Gujarat,Cotton,39065,311209,1301,Tube Well
+Gujarat,Sugarcane,137671,656859,1409,Rainfed
+Gujarat,Pulses,128686,647070,1361,Tube Well
+Haryana,Rice,90947,605675,1010,Rainfed
+Haryana,Wheat,62237,713420,582,Tube Well
+Haryana,Maize,117260,153749,1248,Tube Well
+Haryana,Millet,142281,732944,1411,Canal
+Haryana,Cotton,49846,126400,879,Canal
+Haryana,Sugarcane,60581,676455,849,Rainfed
+Haryana,Pulses,119009,487338,1210,Canal
+Himachal Pradesh,Rice,91601,262519,1039,Rainfed
+Himachal Pradesh,Wheat,48251,710916,972,Drip
+Himachal Pradesh,Maize,140884,347235,927,Drip
+Himachal Pradesh,Millet,91245,492259,1384,Canal
+Himachal Pradesh,Cotton,43489,142883,959,Drip
+Himachal Pradesh,Sugarcane,110574,279508,855,Drip
+Himachal Pradesh,Pulses,104207,445387,664,Tube Well
+Jharkhand,Rice,104457,781525,901,Tube Well
+Jharkhand,Wheat,97632,559561,766,Tube Well
+Jharkhand,Maize,38801,450699,833,Canal
+Jharkhand,Millet,108926,182882,621,Canal
+Jharkhand,Cotton,111152,656448,1467,Drip
+Jharkhand,Sugarcane,91657,500241,887,Drip
+Jharkhand,Pulses,45298,284649,969,Canal
+Karnataka,Rice,69271,178957,1470,Canal
+Karnataka,Wheat,74990,656251,1230,Canal
+Karnataka,Maize,113179,154062,773,Tube Well
+Karnataka,Millet,130754,380255,659,Tube Well
+Karnataka,Cotton,118059,389077,1184,Canal
+Karnataka,Sugarcane,94303,111061,1471,Drip
+Karnataka,Pulses,80546,775102,635,Drip
+Kerala,Rice,116463,150795,824,Canal
+Kerala,Wheat,139094,268748,549,Canal
+Kerala,Maize,69582,530583,1146,Canal
+Kerala,Millet,74045,328415,754,Drip
+Kerala,Cotton,126653,750816,1367,Rainfed
+Kerala,Sugarcane,96275,451419,1194,Tube Well
+Kerala,Pulses,55407,412830,890,Rainfed
+Madhya Pradesh,Rice,141622,414158,564,Drip
+Madhya Pradesh,Wheat,141938,550668,793,Canal
+Madhya Pradesh,Maize,131250,193456,1200,Drip
+Madhya Pradesh,Millet,117926,716735,788,Tube Well
+Madhya Pradesh,Cotton,55116,579113,1398,Tube Well
+Madhya Pradesh,Sugarcane,44221,484529,632,Drip
+Madhya Pradesh,Pulses,117552,128579,560,Canal
+Maharashtra,Rice,128976,570600,1134,Drip
+Maharashtra,Wheat,143765,169981,1491,Rainfed
+Maharashtra,Maize,147118,206950,588,Rainfed
+Maharashtra,Millet,57215,681376,629,Drip
+Maharashtra,Cotton,109005,360507,789,Drip
+Maharashtra,Sugarcane,46202,167249,1015,Tube Well
+Maharashtra,Pulses,137142,765071,553,Rainfed
+Manipur,Rice,141074,705214,783,Tube Well
+Manipur,Wheat,41360,171195,594,Rainfed
+Manipur,Maize,86714,233792,1115,Canal
+Manipur,Millet,37180,454590,588,Drip
+Manipur,Cotton,98619,390364,915,Drip
+Manipur,Sugarcane,37277,428701,1344,Rainfed
+Manipur,Pulses,129079,106357,1087,Canal
+Meghalaya,Rice,93357,439848,1091,Rainfed
+Meghalaya,Wheat,40622,763222,633,Canal
+Meghalaya,Maize,34759,771098,1332,Rainfed
+Meghalaya,Millet,41953,200183,887,Rainfed
+Meghalaya,Cotton,128670,362361,1331,Tube Well
+Meghalaya,Sugarcane,107793,701979,1248,Drip
+Meghalaya,Pulses,37603,388611,884,Canal
+Mizoram,Rice,46070,143275,625,Rainfed
+Mizoram,Wheat,95686,441285,1337,Rainfed
+Mizoram,Maize,91841,750399,885,Tube Well
+Mizoram,Millet,118873,766437,1372,Rainfed
+Mizoram,Cotton,48758,530767,610,Canal
+Mizoram,Sugarcane,103276,644979,1349,Rainfed
+Mizoram,Pulses,80645,300533,1031,Rainfed
+Nagaland,Rice,76277,350541,708,Tube Well
+Nagaland,Wheat,87370,592587,623,Drip
+Nagaland,Maize,88330,119726,1207,Drip
+Nagaland,Millet,90579,498928,1491,Drip
+Nagaland,Cotton,96513,753115,594,Drip
+Nagaland,Sugarcane,100702,234908,1236,Drip
+Nagaland,Pulses,94875,179748,1432,Drip
+Odisha,Rice,79762,421398,1146,Canal
+Odisha,Wheat,116092,290796,786,Canal
+Odisha,Maize,76083,721808,921,Tube Well
+Odisha,Millet,65148,410436,1264,Drip
+Odisha,Cotton,84901,492118,656,Canal
+Odisha,Sugarcane,96181,576275,1466,Canal
+Odisha,Pulses,131946,520229,1383,Drip
+Punjab,Rice,46760,481382,1469,Tube Well
+Punjab,Wheat,140612,117186,704,Rainfed
+Punjab,Maize,43302,347264,870,Canal
+Punjab,Millet,134788,722649,1272,Tube Well
+Punjab,Cotton,118950,238790,662,Drip
+Punjab,Sugarcane,145810,356727,696,Drip
+Punjab,Pulses,40901,643491,827,Rainfed
+Rajasthan,Rice,104325,300342,731,Canal
+Rajasthan,Wheat,101627,238621,640,Tube Well
+Rajasthan,Maize,35803,464513,1065,Rainfed
+Rajasthan,Millet,139529,470447,1249,Canal
+Rajasthan,Cotton,142309,150649,504,Rainfed
+Rajasthan,Sugarcane,66686,754142,651,Tube Well
+Rajasthan,Pulses,71198,113248,1113,Canal
+Sikkim,Rice,60950,649744,1324,Canal
+Sikkim,Wheat,74578,647537,995,Canal
+Sikkim,Maize,59231,484639,1278,Rainfed
+Sikkim,Millet,116507,756752,1434,Rainfed
+Sikkim,Cotton,75988,792993,949,Rainfed
+Sikkim,Sugarcane,30571,321970,945,Canal
+Sikkim,Pulses,43718,707791,907,Canal
+Tamil Nadu,Rice,41461,380072,1250,Drip
+Tamil Nadu,Wheat,139579,743819,1131,Drip
+Tamil Nadu,Maize,30253,382302,1019,Tube Well
+Tamil Nadu,Millet,134807,343815,511,Canal
+Tamil Nadu,Cotton,57402,533199,1176,Drip
+Tamil Nadu,Sugarcane,43569,253083,1450,Tube Well
+Tamil Nadu,Pulses,48992,191837,669,Canal
+Telangana,Rice,79211,289417,941,Drip
+Telangana,Wheat,123857,486065,1457,Canal
+Telangana,Maize,51082,415341,962,Rainfed
+Telangana,Millet,125956,692234,1028,Drip
+Telangana,Cotton,124767,457082,1454,Drip
+Telangana,Sugarcane,46906,506388,982,Tube Well
+Telangana,Pulses,42341,586461,1306,Canal
+Tripura,Rice,118225,472950,944,Drip
+Tripura,Wheat,134757,671680,1343,Canal
+Tripura,Maize,43216,754512,1176,Drip
+Tripura,Millet,121663,236114,968,Drip
+Tripura,Cotton,149858,707548,1219,Canal
+Tripura,Sugarcane,79229,780461,1396,Rainfed
+Tripura,Pulses,87204,547469,1369,Tube Well
+Uttar Pradesh,Rice,130248,160583,1426,Drip
+Uttar Pradesh,Wheat,119215,792696,722,Drip
+Uttar Pradesh,Maize,70503,600511,576,Rainfed
+Uttar Pradesh,Millet,63320,634628,524,Drip
+Uttar Pradesh,Cotton,104849,780421,968,Tube Well
+Uttar Pradesh,Sugarcane,93800,713928,962,Drip
+Uttar Pradesh,Pulses,135366,739500,1431,Rainfed
+Uttarakhand,Rice,90546,730070,1417,Tube Well
+Uttarakhand,Wheat,57197,657906,809,Rainfed
+Uttarakhand,Maize,37954,316893,1399,Rainfed
+Uttarakhand,Millet,130656,551811,1377,Drip
+Uttarakhand,Cotton,56991,603696,1233,Tube Well
+Uttarakhand,Sugarcane,115367,573720,702,Tube Well
+Uttarakhand,Pulses,80458,517296,889,Canal
+West Bengal,Rice,92549,310942,820,Canal
+West Bengal,Wheat,46475,337445,815,Tube Well
+West Bengal,Maize,117068,656048,1230,Drip
+West Bengal,Millet,41644,440049,636,Tube Well
+West Bengal,Cotton,147782,489926,1294,Rainfed
+West Bengal,Sugarcane,147571,650042,1231,Tube Well
+West Bengal,Pulses,132274,591958,1454,Rainfed

@@ -1,0 +1,1373 @@
+year,state,crop,rainfall_mm,avg_temp_c,yield_tons,extreme_event
+2018,Andhra Pradesh,Rice,1514,19.6,3614,Yes
+2018,Andhra Pradesh,Wheat,1200,27.6,5279,Yes
+2018,Andhra Pradesh,Maize,1447,31.4,2031,No
+2018,Andhra Pradesh,Millet,772,27.4,1544,No
+2018,Andhra Pradesh,Cotton,1202,31.9,3638,No
+2018,Andhra Pradesh,Sugarcane,494,22.7,3561,No
+2018,Andhra Pradesh,Pulses,1112,37.0,5585,Yes
+2018,Arunachal Pradesh,Rice,1307,19.5,4387,No
+2018,Arunachal Pradesh,Wheat,617,28.5,1798,Yes
+2018,Arunachal Pradesh,Maize,873,21.3,3304,No
+2018,Arunachal Pradesh,Millet,1670,22.8,2785,Yes
+2018,Arunachal Pradesh,Cotton,649,18.1,2562,No
+2018,Arunachal Pradesh,Sugarcane,1617,33.2,4107,No
+2018,Arunachal Pradesh,Pulses,1652,20.5,5587,Yes
+2018,Assam,Rice,1587,25.6,2163,No
+2018,Assam,Wheat,1844,25.2,4864,Yes
+2018,Assam,Maize,1676,37.3,3835,Yes
+2018,Assam,Millet,637,32.5,4590,No
+2018,Assam,Cotton,1364,23.5,3828,No
+2018,Assam,Sugarcane,1724,34.6,1732,Yes
+2018,Assam,Pulses,1873,23.7,2229,No
+2018,Bihar,Rice,934,32.7,3829,No
+2018,Bihar,Wheat,826,29.2,3101,No
+2018,Bihar,Maize,1031,19.7,5826,No
+2018,Bihar,Millet,629,29.5,4076,No
+2018,Bihar,Cotton,1382,20.8,5945,No
+2018,Bihar,Sugarcane,1541,26.6,1509,Yes
+2018,Bihar,Pulses,1079,25.6,5088,Yes
+2018,Chhattisgarh,Rice,780,37.3,4397,Yes
+2018,Chhattisgarh,Wheat,510,33.1,4000,No
+2018,Chhattisgarh,Maize,1896,36.2,1901,No
+2018,Chhattisgarh,Millet,1142,33.3,3935,Yes
+2018,Chhattisgarh,Cotton,1439,37.2,2380,Yes
+2018,Chhattisgarh,Sugarcane,1606,29.8,2827,Yes
+2018,Chhattisgarh,Pulses,1707,25.1,3995,No
+2018,Goa,Rice,801,23.2,5610,No
+2018,Goa,Wheat,1924,23.7,1979,No
+2018,Goa,Maize,1987,20.2,2980,No
+2018,Goa,Millet,1038,19.9,4254,No
+2018,Goa,Cotton,1995,37.8,1555,No
+2018,Goa,Sugarcane,1712,29.6,3099,No
+2018,Goa,Pulses,1476,35.8,5836,Yes
+2018,Gujarat,Rice,921,31.1,3152,Yes
+2018,Gujarat,Wheat,1392,35.0,4542,Yes
+2018,Gujarat,Maize,540,18.3,1874,No
+2018,Gujarat,Millet,1678,22.3,1937,No
+2018,Gujarat,Cotton,777,18.1,3282,No
+2018,Gujarat,Sugarcane,994,33.7,2707,No
+2018,Gujarat,Pulses,587,30.0,2351,Yes
+2018,Haryana,Rice,1367,28.1,5580,Yes
+2018,Haryana,Wheat,492,33.3,3159,Yes
+2018,Haryana,Maize,1670,20.9,3416,Yes
+2018,Haryana,Millet,1147,22.3,4625,Yes
+2018,Haryana,Cotton,1321,33.8,3264,No
+2018,Haryana,Sugarcane,1256,30.7,2089,No
+2018,Haryana,Pulses,443,27.7,3076,No
+2018,Himachal Pradesh,Rice,855,37.3,2192,No
+2018,Himachal Pradesh,Wheat,1027,33.5,3235,No
+2018,Himachal Pradesh,Maize,544,23.2,1697,No
+2018,Himachal Pradesh,Millet,1143,22.6,2782,No
+2018,Himachal Pradesh,Cotton,1652,35.5,5365,Yes
+2018,Himachal Pradesh,Sugarcane,726,24.4,2627,Yes
+2018,Himachal Pradesh,Pulses,799,35.1,2938,Yes
+2018,Jharkhand,Rice,1451,19.3,1965,Yes
+2018,Jharkhand,Wheat,1819,24.7,1623,No
+2018,Jharkhand,Maize,988,19.7,1939,No
+2018,Jharkhand,Millet,1210,19.9,1994,No
+2018,Jharkhand,Cotton,415,29.8,1942,Yes
+2018,Jharkhand,Sugarcane,700,26.5,4592,No
+2018,Jharkhand,Pulses,1285,25.0,5149,No
+2018,Karnataka,Rice,730,20.0,2339,Yes
+2018,Karnataka,Wheat,1561,37.8,5275,No
+2018,Karnataka,Maize,444,23.3,2319,No
+2018,Karnataka,Millet,1531,28.1,4093,No
+2018,Karnataka,Cotton,1646,36.0,3360,Yes
+2018,Karnataka,Sugarcane,1615,30.4,4367,No
+2018,Karnataka,Pulses,748,33.1,2933,Yes
+2018,Kerala,Rice,831,18.9,2047,No
+2018,Kerala,Wheat,1145,36.7,3624,No
+2018,Kerala,Maize,710,36.8,5942,No
+2018,Kerala,Millet,739,34.6,2501,No
+2018,Kerala,Cotton,431,34.8,4245,Yes
+2018,Kerala,Sugarcane,1705,29.7,2379,No
+2018,Kerala,Pulses,884,37.8,5226,Yes
+2018,Madhya Pradesh,Rice,1115,25.1,2629,No
+2018,Madhya Pradesh,Wheat,1714,31.9,5778,Yes
+2018,Madhya Pradesh,Maize,1016,24.3,5642,No
+2018,Madhya Pradesh,Millet,916,37.6,2761,Yes
+2018,Madhya Pradesh,Cotton,565,31.7,4100,Yes
+2018,Madhya Pradesh,Sugarcane,727,37.0,5185,Yes
+2018,Madhya Pradesh,Pulses,493,24.8,2303,Yes
+2018,Maharashtra,Rice,1671,32.6,5939,No
+2018,Maharashtra,Wheat,905,35.8,5303,No
+2018,Maharashtra,Maize,1545,33.3,4477,No
+2018,Maharashtra,Millet,1565,36.7,3063,No
+2018,Maharashtra,Cotton,942,20.4,3963,Yes
+2018,Maharashtra,Sugarcane,1080,21.3,3771,Yes
+2018,Maharashtra,Pulses,632,18.9,5944,No
+2018,Manipur,Rice,644,28.4,4179,No
+2018,Manipur,Wheat,1977,20.2,4327,No
+2018,Manipur,Maize,510,27.4,2501,Yes
+2018,Manipur,Millet,735,33.6,2530,Yes
+2018,Manipur,Cotton,509,28.6,5764,Yes
+2018,Manipur,Sugarcane,493,30.7,3593,No
+2018,Manipur,Pulses,1057,36.1,3981,Yes
+2018,Meghalaya,Rice,709,21.7,5593,Yes
+2018,Meghalaya,Wheat,639,30.3,3497,Yes
+2018,Meghalaya,Maize,750,20.8,5199,Yes
+2018,Meghalaya,Millet,759,18.5,5606,Yes
+2018,Meghalaya,Cotton,1247,31.2,2807,Yes
+2018,Meghalaya,Sugarcane,1670,25.8,2364,No
+2018,Meghalaya,Pulses,1281,37.8,1686,No
+2018,Mizoram,Rice,677,28.1,4670,Yes
+2018,Mizoram,Wheat,1847,35.6,2960,Yes
+2018,Mizoram,Maize,887,35.8,4469,No
+2018,Mizoram,Millet,450,20.4,3316,No
+2018,Mizoram,Cotton,1942,21.1,5237,No
+2018,Mizoram,Sugarcane,794,33.5,2336,No
+2018,Mizoram,Pulses,1691,36.9,4929,Yes
+2018,Nagaland,Rice,1531,22.3,5502,Yes
+2018,Nagaland,Wheat,924,33.4,3838,No
+2018,Nagaland,Maize,1126,29.4,4558,Yes
+2018,Nagaland,Millet,622,27.3,5911,No
+2018,Nagaland,Cotton,1985,34.4,4598,Yes
+2018,Nagaland,Sugarcane,554,28.9,2525,No
+2018,Nagaland,Pulses,596,34.6,2191,Yes
+2018,Odisha,Rice,1717,31.9,5610,Yes
+2018,Odisha,Wheat,1786,26.4,5403,Yes
+2018,Odisha,Maize,1628,27.4,3228,Yes
+2018,Odisha,Millet,1331,21.5,3506,No
+2018,Odisha,Cotton,1468,28.6,4788,Yes
+2018,Odisha,Sugarcane,1930,22.6,2673,Yes
+2018,Odisha,Pulses,1139,24.4,3102,Yes
+2018,Punjab,Rice,1126,31.2,5366,Yes
+2018,Punjab,Wheat,1962,18.8,2058,No
+2018,Punjab,Maize,775,18.1,3118,No
+2018,Punjab,Millet,1868,36.5,3160,Yes
+2018,Punjab,Cotton,1739,36.4,5251,No
+2018,Punjab,Sugarcane,1706,25.5,5252,Yes
+2018,Punjab,Pulses,703,31.3,4118,Yes
+2018,Rajasthan,Rice,1450,26.8,1563,No
+2018,Rajasthan,Wheat,1457,26.0,3879,Yes
+2018,Rajasthan,Maize,852,33.1,5863,No
+2018,Rajasthan,Millet,1860,25.2,1555,No
+2018,Rajasthan,Cotton,1316,18.9,3161,No
+2018,Rajasthan,Sugarcane,604,26.9,3221,No
+2018,Rajasthan,Pulses,924,30.2,3257,No
+2018,Sikkim,Rice,1592,36.1,5297,Yes
+2018,Sikkim,Wheat,1187,29.9,5313,No
+2018,Sikkim,Maize,1306,21.4,3780,No
+2018,Sikkim,Millet,1801,36.4,2289,No
+2018,Sikkim,Cotton,986,22.2,3914,Yes
+2018,Sikkim,Sugarcane,1422,30.9,3003,Yes
+2018,Sikkim,Pulses,1442,20.8,4147,No
+2018,Tamil Nadu,Rice,1086,37.7,2618,Yes
+2018,Tamil Nadu,Wheat,623,32.8,4432,No
+2018,Tamil Nadu,Maize,1579,33.4,5189,Yes
+2018,Tamil Nadu,Millet,1859,31.2,2391,Yes
+2018,Tamil Nadu,Cotton,1924,22.8,1578,Yes
+2018,Tamil Nadu,Sugarcane,907,28.6,3731,Yes
+2018,Tamil Nadu,Pulses,1518,30.3,3159,No
+2018,Telangana,Rice,938,25.6,2245,Yes
+2018,Telangana,Wheat,1458,30.9,4883,No
+2018,Telangana,Maize,574,24.5,3116,No
+2018,Telangana,Millet,1290,33.8,1772,No
+2018,Telangana,Cotton,993,25.5,2443,Yes
+2018,Telangana,Sugarcane,1557,24.7,5507,No
+2018,Telangana,Pulses,486,35.0,4358,No
+2018,Tripura,Rice,802,36.3,4349,No
+2018,Tripura,Wheat,1860,23.6,5216,Yes
+2018,Tripura,Maize,479,22.7,1795,No
+2018,Tripura,Millet,1957,23.6,4764,Yes
+2018,Tripura,Cotton,668,36.6,4430,Yes
+2018,Tripura,Sugarcane,1467,23.2,2093,No
+2018,Tripura,Pulses,517,22.4,1976,No
+2018,Uttar Pradesh,Rice,859,18.7,3529,No
+2018,Uttar Pradesh,Wheat,1942,36.7,5315,No
+2018,Uttar Pradesh,Maize,1885,21.2,3970,Yes
+2018,Uttar Pradesh,Millet,1872,18.5,5890,Yes
+2018,Uttar Pradesh,Cotton,637,34.3,3223,Yes
+2018,Uttar Pradesh,Sugarcane,402,37.6,4700,No
+2018,Uttar Pradesh,Pulses,1479,34.5,5552,No
+2018,Uttarakhand,Rice,810,28.2,3991,Yes
+2018,Uttarakhand,Wheat,928,21.4,3098,No
+2018,Uttarakhand,Maize,620,34.4,2838,No
+2018,Uttarakhand,Millet,1214,25.9,5375,Yes
+2018,Uttarakhand,Cotton,1017,28.5,3508,No
+2018,Uttarakhand,Sugarcane,756,37.6,5812,Yes
+2018,Uttarakhand,Pulses,832,32.6,4654,No
+2018,West Bengal,Rice,1024,28.9,4297,No
+2018,West Bengal,Wheat,1034,25.9,5991,Yes
+2018,West Bengal,Maize,1482,20.7,2352,Yes
+2018,West Bengal,Millet,1601,32.1,5540,Yes
+2018,West Bengal,Cotton,1732,26.0,4582,No
+2018,West Bengal,Sugarcane,1231,31.4,1641,No
+2018,West Bengal,Pulses,1309,33.7,2616,Yes
+2019,Andhra Pradesh,Rice,1801,34.1,3913,Yes
+2019,Andhra Pradesh,Wheat,721,24.6,1939,No
+2019,Andhra Pradesh,Maize,1066,21.3,2553,No
+2019,Andhra Pradesh,Millet,1041,18.3,5579,Yes
+2019,Andhra Pradesh,Cotton,967,29.7,5040,Yes
+2019,Andhra Pradesh,Sugarcane,1492,33.0,2074,No
+2019,Andhra Pradesh,Pulses,515,32.7,5755,Yes
+2019,Arunachal Pradesh,Rice,471,26.1,3657,No
+2019,Arunachal Pradesh,Wheat,1006,35.9,5453,No
+2019,Arunachal Pradesh,Maize,1514,36.8,4058,No
+2019,Arunachal Pradesh,Millet,1391,18.2,3227,Yes
+2019,Arunachal Pradesh,Cotton,1011,31.7,5198,Yes
+2019,Arunachal Pradesh,Sugarcane,750,25.3,3774,No
+2019,Arunachal Pradesh,Pulses,1249,24.3,3990,No
+2019,Assam,Rice,1933,33.7,5623,Yes
+2019,Assam,Wheat,1771,34.8,2726,No
+2019,Assam,Maize,615,33.4,1952,Yes
+2019,Assam,Millet,1628,31.9,1531,Yes
+2019,Assam,Cotton,739,32.7,5455,No
+2019,Assam,Sugarcane,1481,20.3,2155,No
+2019,Assam,Pulses,1202,35.7,3344,No
+2019,Bihar,Rice,1043,23.5,3094,No
+2019,Bihar,Wheat,1355,34.5,2909,Yes
+2019,Bihar,Maize,1529,37.5,5780,Yes
+2019,Bihar,Millet,1065,29.3,5637,No
+2019,Bihar,Cotton,671,26.2,5991,Yes
+2019,Bihar,Sugarcane,511,30.2,1922,Yes
+2019,Bihar,Pulses,654,30.2,5314,No
+2019,Chhattisgarh,Rice,924,35.2,1822,No
+2019,Chhattisgarh,Wheat,622,22.3,3019,Yes
+2019,Chhattisgarh,Maize,524,29.9,5819,No
+2019,Chhattisgarh,Millet,1401,24.6,4285,No
+2019,Chhattisgarh,Cotton,706,30.9,4995,No
+2019,Chhattisgarh,Sugarcane,727,35.8,5477,Yes
+2019,Chhattisgarh,Pulses,1097,23.7,3874,No
+2019,Goa,Rice,1718,25.8,3794,No
+2019,Goa,Wheat,1492,18.9,2216,No
+2019,Goa,Maize,1378,27.7,1843,Yes
+2019,Goa,Millet,1094,28.7,2176,No
+2019,Goa,Cotton,1025,37.4,2272,Yes
+2019,Goa,Sugarcane,1196,32.9,5989,Yes
+2019,Goa,Pulses,785,35.1,3498,No
+2019,Gujarat,Rice,1523,33.7,5379,Yes
+2019,Gujarat,Wheat,404,33.7,4352,Yes
+2019,Gujarat,Maize,1871,22.9,4352,No
+2019,Gujarat,Millet,1016,36.5,4746,Yes
+2019,Gujarat,Cotton,1700,23.8,3060,Yes
+2019,Gujarat,Sugarcane,1671,24.5,1752,No
+2019,Gujarat,Pulses,457,30.6,5651,Yes
+2019,Haryana,Rice,669,37.0,4785,Yes
+2019,Haryana,Wheat,732,37.1,3587,Yes
+2019,Haryana,Maize,842,37.5,2524,Yes
+2019,Haryana,Millet,1540,24.2,4344,No
+2019,Haryana,Cotton,793,28.0,4014,Yes
+2019,Haryana,Sugarcane,1666,33.7,3123,Yes
+2019,Haryana,Pulses,1029,29.9,2765,Yes
+2019,Himachal Pradesh,Rice,1571,19.1,5095,Yes
+2019,Himachal Pradesh,Wheat,959,24.0,2232,No
+2019,Himachal Pradesh,Maize,1093,25.1,3217,Yes
+2019,Himachal Pradesh,Millet,1886,32.8,4982,No
+2019,Himachal Pradesh,Cotton,1696,27.4,3310,Yes
+2019,Himachal Pradesh,Sugarcane,1027,37.9,3589,Yes
+2019,Himachal Pradesh,Pulses,937,32.6,2757,Yes
+2019,Jharkhand,Rice,1855,32.0,4868,Yes
+2019,Jharkhand,Wheat,1332,37.5,2241,Yes
+2019,Jharkhand,Maize,1937,35.3,3198,Yes
+2019,Jharkhand,Millet,430,33.5,5220,No
+2019,Jharkhand,Cotton,1832,33.9,5273,Yes
+2019,Jharkhand,Sugarcane,478,24.3,4797,No
+2019,Jharkhand,Pulses,1791,26.9,2239,No
+2019,Karnataka,Rice,1348,30.0,4916,Yes
+2019,Karnataka,Wheat,1262,24.8,3819,No
+2019,Karnataka,Maize,673,21.8,2409,Yes
+2019,Karnataka,Millet,1311,20.6,1973,Yes
+2019,Karnataka,Cotton,663,35.5,2585,Yes
+2019,Karnataka,Sugarcane,745,29.8,1544,Yes
+2019,Karnataka,Pulses,1521,35.3,5652,Yes
+2019,Kerala,Rice,508,24.3,4584,Yes
+2019,Kerala,Wheat,1532,24.7,3205,No
+2019,Kerala,Maize,616,18.3,5545,No
+2019,Kerala,Millet,548,33.4,3269,No
+2019,Kerala,Cotton,1333,24.8,5940,Yes
+2019,Kerala,Sugarcane,1267,23.2,3996,No
+2019,Kerala,Pulses,973,20.4,5608,No
+2019,Madhya Pradesh,Rice,1051,27.0,1972,No
+2019,Madhya Pradesh,Wheat,566,31.4,3952,No
+2019,Madhya Pradesh,Maize,697,18.3,1999,Yes
+2019,Madhya Pradesh,Millet,464,29.2,5903,No
+2019,Madhya Pradesh,Cotton,971,33.7,5316,No
+2019,Madhya Pradesh,Sugarcane,1482,33.3,3315,Yes
+2019,Madhya Pradesh,Pulses,1598,22.6,2778,Yes
+2019,Maharashtra,Rice,436,33.6,3235,Yes
+2019,Maharashtra,Wheat,672,27.5,2632,Yes
+2019,Maharashtra,Maize,1853,28.2,5276,No
+2019,Maharashtra,Millet,641,21.4,1731,Yes
+2019,Maharashtra,Cotton,1178,32.3,3177,Yes
+2019,Maharashtra,Sugarcane,1704,29.6,2524,No
+2019,Maharashtra,Pulses,1636,18.7,1665,No
+2019,Manipur,Rice,1946,27.5,4461,Yes
+2019,Manipur,Wheat,1251,18.3,5521,No
+2019,Manipur,Maize,1504,24.4,5576,Yes
+2019,Manipur,Millet,1013,28.7,2442,Yes
+2019,Manipur,Cotton,1985,34.6,4861,No
+2019,Manipur,Sugarcane,1795,35.0,3465,Yes
+2019,Manipur,Pulses,1089,33.3,5405,No
+2019,Meghalaya,Rice,1821,35.1,2762,Yes
+2019,Meghalaya,Wheat,1087,37.6,5385,Yes
+2019,Meghalaya,Maize,1967,33.0,2051,No
+2019,Meghalaya,Millet,548,24.3,5089,Yes
+2019,Meghalaya,Cotton,1334,36.1,2480,No
+2019,Meghalaya,Sugarcane,974,33.8,5096,No
+2019,Meghalaya,Pulses,1986,25.6,2133,Yes
+2019,Mizoram,Rice,850,27.1,1590,Yes
+2019,Mizoram,Wheat,1361,34.8,3794,Yes
+2019,Mizoram,Maize,507,34.6,4675,No
+2019,Mizoram,Millet,1096,33.6,4386,No
+2019,Mizoram,Cotton,1789,19.2,1927,Yes
+2019,Mizoram,Sugarcane,400,24.3,4989,Yes
+2019,Mizoram,Pulses,945,23.1,4344,No
+2019,Nagaland,Rice,765,35.6,2541,Yes
+2019,Nagaland,Wheat,1763,35.9,4220,Yes
+2019,Nagaland,Maize,1367,31.7,4812,No
+2019,Nagaland,Millet,1274,18.2,5415,No
+2019,Nagaland,Cotton,1062,20.2,2970,Yes
+2019,Nagaland,Sugarcane,1995,24.0,3436,Yes
+2019,Nagaland,Pulses,438,30.6,5691,No
+2019,Odisha,Rice,1229,33.3,2493,No
+2019,Odisha,Wheat,930,29.0,2411,Yes
+2019,Odisha,Maize,1388,22.0,2502,No
+2019,Odisha,Millet,662,28.7,4606,No
+2019,Odisha,Cotton,910,31.7,3701,Yes
+2019,Odisha,Sugarcane,1817,29.7,3100,Yes
+2019,Odisha,Pulses,1264,28.4,4864,Yes
+2019,Punjab,Rice,1006,35.0,4516,No
+2019,Punjab,Wheat,1936,19.7,2784,Yes
+2019,Punjab,Maize,1344,37.8,2782,No
+2019,Punjab,Millet,1672,18.8,5331,No
+2019,Punjab,Cotton,1541,20.2,2703,No
+2019,Punjab,Sugarcane,738,32.2,5197,Yes
+2019,Punjab,Pulses,793,36.4,5449,Yes
+2019,Rajasthan,Rice,1402,25.5,3931,Yes
+2019,Rajasthan,Wheat,1705,22.0,5475,No
+2019,Rajasthan,Maize,1469,21.1,4905,No
+2019,Rajasthan,Millet,1445,35.0,4687,No
+2019,Rajasthan,Cotton,1739,31.4,5608,Yes
+2019,Rajasthan,Sugarcane,1120,18.9,3577,Yes
+2019,Rajasthan,Pulses,695,18.7,3349,No
+2019,Sikkim,Rice,1877,36.9,3328,No
+2019,Sikkim,Wheat,1967,20.8,1842,Yes
+2019,Sikkim,Maize,1719,23.7,2942,No
+2019,Sikkim,Millet,1141,27.2,3133,No
+2019,Sikkim,Cotton,1217,36.4,4954,Yes
+2019,Sikkim,Sugarcane,1715,29.0,2360,No
+2019,Sikkim,Pulses,1762,31.5,5334,Yes
+2019,Tamil Nadu,Rice,1215,32.7,2331,Yes
+2019,Tamil Nadu,Wheat,1370,36.0,2318,No
+2019,Tamil Nadu,Maize,1227,19.6,5815,No
+2019,Tamil Nadu,Millet,1401,29.2,3148,Yes
+2019,Tamil Nadu,Cotton,905,29.2,3645,Yes
+2019,Tamil Nadu,Sugarcane,1674,30.9,3562,Yes
+2019,Tamil Nadu,Pulses,1842,37.0,2457,No
+2019,Telangana,Rice,1004,28.0,1895,Yes
+2019,Telangana,Wheat,1462,25.0,1717,Yes
+2019,Telangana,Maize,1982,35.1,5966,Yes
+2019,Telangana,Millet,1130,31.1,4147,No
+2019,Telangana,Cotton,506,28.6,5793,No
+2019,Telangana,Sugarcane,1286,27.3,5178,Yes
+2019,Telangana,Pulses,1002,30.3,3945,No
+2019,Tripura,Rice,1810,30.5,1774,Yes
+2019,Tripura,Wheat,995,31.1,3739,Yes
+2019,Tripura,Maize,1702,30.2,5864,No
+2019,Tripura,Millet,1739,30.1,1976,No
+2019,Tripura,Cotton,648,25.8,3740,Yes
+2019,Tripura,Sugarcane,1753,22.0,4961,Yes
+2019,Tripura,Pulses,1203,27.9,2229,No
+2019,Uttar Pradesh,Rice,1552,22.8,3198,No
+2019,Uttar Pradesh,Wheat,1495,21.2,3855,No
+2019,Uttar Pradesh,Maize,1661,32.4,3184,Yes
+2019,Uttar Pradesh,Millet,1509,34.6,2237,No
+2019,Uttar Pradesh,Cotton,590,35.3,3246,No
+2019,Uttar Pradesh,Sugarcane,948,30.1,3664,No
+2019,Uttar Pradesh,Pulses,1381,19.7,4452,No
+2019,Uttarakhand,Rice,527,31.9,5665,No
+2019,Uttarakhand,Wheat,583,18.6,4752,Yes
+2019,Uttarakhand,Maize,704,33.9,3420,No
+2019,Uttarakhand,Millet,1064,30.6,4710,No
+2019,Uttarakhand,Cotton,1722,22.5,2602,Yes
+2019,Uttarakhand,Sugarcane,1267,21.1,2425,No
+2019,Uttarakhand,Pulses,1282,36.0,4126,Yes
+2019,West Bengal,Rice,1374,20.6,5056,Yes
+2019,West Bengal,Wheat,1693,32.7,2190,No
+2019,West Bengal,Maize,769,18.7,5594,Yes
+2019,West Bengal,Millet,1099,20.4,3491,No
+2019,West Bengal,Cotton,745,33.5,3072,No
+2019,West Bengal,Sugarcane,822,24.1,4272,No
+2019,West Bengal,Pulses,897,26.4,1921,No
+2020,Andhra Pradesh,Rice,804,18.7,3407,No
+2020,Andhra Pradesh,Wheat,672,33.6,5580,No
+2020,Andhra Pradesh,Maize,1574,20.2,4465,No
+2020,Andhra Pradesh,Millet,923,21.6,1708,Yes
+2020,Andhra Pradesh,Cotton,1072,20.2,4646,No
+2020,Andhra Pradesh,Sugarcane,1138,26.8,1851,Yes
+2020,Andhra Pradesh,Pulses,863,33.1,3722,No
+2020,Arunachal Pradesh,Rice,1514,27.9,2399,Yes
+2020,Arunachal Pradesh,Wheat,1614,29.2,2998,No
+2020,Arunachal Pradesh,Maize,1187,30.7,3052,No
+2020,Arunachal Pradesh,Millet,1668,34.9,4326,No
+2020,Arunachal Pradesh,Cotton,1134,37.6,4617,Yes
+2020,Arunachal Pradesh,Sugarcane,1863,32.3,3172,No
+2020,Arunachal Pradesh,Pulses,1709,28.1,5687,Yes
+2020,Assam,Rice,1205,22.4,2427,No
+2020,Assam,Wheat,1836,29.3,4631,Yes
+2020,Assam,Maize,1882,29.2,4724,Yes
+2020,Assam,Millet,1629,37.9,3549,Yes
+2020,Assam,Cotton,1596,28.9,3540,No
+2020,Assam,Sugarcane,1148,24.6,1529,Yes
+2020,Assam,Pulses,958,33.6,4014,No
+2020,Bihar,Rice,599,29.2,4879,No
+2020,Bihar,Wheat,875,33.6,3386,No
+2020,Bihar,Maize,1944,32.5,2293,Yes
+2020,Bihar,Millet,1881,27.4,3229,Yes
+2020,Bihar,Cotton,1080,27.7,1967,Yes
+2020,Bihar,Sugarcane,1390,24.6,4088,No
+2020,Bihar,Pulses,927,31.7,5545,Yes
+2020,Chhattisgarh,Rice,1185,18.1,4110,Yes
+2020,Chhattisgarh,Wheat,634,26.4,4941,No
+2020,Chhattisgarh,Maize,1547,25.4,3988,Yes
+2020,Chhattisgarh,Millet,1713,29.9,5097,No
+2020,Chhattisgarh,Cotton,615,21.4,3057,No
+2020,Chhattisgarh,Sugarcane,1781,22.0,3458,Yes
+2020,Chhattisgarh,Pulses,1189,30.7,3956,Yes
+2020,Goa,Rice,725,21.2,2917,Yes
+2020,Goa,Wheat,814,19.2,4996,No
+2020,Goa,Maize,1778,35.9,2997,Yes
+2020,Goa,Millet,887,26.3,3537,No
+2020,Goa,Cotton,1565,30.4,2682,Yes
+2020,Goa,Sugarcane,956,27.2,5389,No
+2020,Goa,Pulses,911,19.0,2391,No
+2020,Gujarat,Rice,1613,33.6,5950,No
+2020,Gujarat,Wheat,1388,20.3,1807,Yes
+2020,Gujarat,Maize,1784,27.6,1926,Yes
+2020,Gujarat,Millet,1841,23.0,3516,No
+2020,Gujarat,Cotton,1520,27.3,5924,No
+2020,Gujarat,Sugarcane,893,25.8,3048,Yes
+2020,Gujarat,Pulses,1911,29.3,5301,No
+2020,Haryana,Rice,1746,34.2,1645,Yes
+2020,Haryana,Wheat,1595,32.2,4815,Yes
+2020,Haryana,Maize,483,18.4,2029,No
+2020,Haryana,Millet,960,35.8,3081,Yes
+2020,Haryana,Cotton,843,23.4,2428,No
+2020,Haryana,Sugarcane,1290,29.5,2764,No
+2020,Haryana,Pulses,1345,26.2,3927,No
+2020,Himachal Pradesh,Rice,823,23.5,5118,No
+2020,Himachal Pradesh,Wheat,1831,27.6,5231,Yes
+2020,Himachal Pradesh,Maize,1820,31.9,4157,No
+2020,Himachal Pradesh,Millet,1531,23.8,5737,No
+2020,Himachal Pradesh,Cotton,1636,25.3,4838,Yes
+2020,Himachal Pradesh,Sugarcane,1326,25.7,5969,Yes
+2020,Himachal Pradesh,Pulses,761,20.3,2156,Yes
+2020,Jharkhand,Rice,1544,25.2,2830,No
+2020,Jharkhand,Wheat,1060,21.4,2923,Yes
+2020,Jharkhand,Maize,1742,31.7,3408,No
+2020,Jharkhand,Millet,451,28.0,3100,Yes
+2020,Jharkhand,Cotton,1539,33.3,4476,No
+2020,Jharkhand,Sugarcane,1146,24.7,2336,Yes
+2020,Jharkhand,Pulses,1346,37.3,5109,Yes
+2020,Karnataka,Rice,925,33.6,5686,Yes
+2020,Karnataka,Wheat,1905,23.4,3238,Yes
+2020,Karnataka,Maize,605,28.1,3449,No
+2020,Karnataka,Millet,620,30.0,2386,Yes
+2020,Karnataka,Cotton,491,19.0,2692,Yes
+2020,Karnataka,Sugarcane,1808,21.1,4238,Yes
+2020,Karnataka,Pulses,1781,37.2,3268,No
+2020,Kerala,Rice,678,28.6,5667,No
+2020,Kerala,Wheat,742,34.4,5513,No
+2020,Kerala,Maize,775,21.7,5734,Yes
+2020,Kerala,Millet,1300,25.8,4073,No
+2020,Kerala,Cotton,891,19.0,3699,Yes
+2020,Kerala,Sugarcane,1717,23.6,4337,No
+2020,Kerala,Pulses,625,21.5,4746,Yes
+2020,Madhya Pradesh,Rice,516,27.7,3567,No
+2020,Madhya Pradesh,Wheat,1320,21.2,2099,Yes
+2020,Madhya Pradesh,Maize,1261,35.9,3775,Yes
+2020,Madhya Pradesh,Millet,421,28.3,2405,No
+2020,Madhya Pradesh,Cotton,1803,37.2,2253,No
+2020,Madhya Pradesh,Sugarcane,1767,22.5,5011,No
+2020,Madhya Pradesh,Pulses,1931,35.6,2501,No
+2020,Maharashtra,Rice,447,33.4,4857,No
+2020,Maharashtra,Wheat,634,27.5,2954,No
+2020,Maharashtra,Maize,1529,37.6,3556,Yes
+2020,Maharashtra,Millet,1242,37.5,4539,Yes
+2020,Maharashtra,Cotton,548,32.0,4509,Yes
+2020,Maharashtra,Sugarcane,759,29.4,2060,Yes
+2020,Maharashtra,Pulses,629,25.7,5923,No
+2020,Manipur,Rice,1947,20.0,3219,No
+2020,Manipur,Wheat,1830,20.6,3017,No
+2020,Manipur,Maize,409,30.8,4939,No
+2020,Manipur,Millet,576,18.4,3330,Yes
+2020,Manipur,Cotton,441,33.3,5897,Yes
+2020,Manipur,Sugarcane,590,20.2,3101,Yes
+2020,Manipur,Pulses,1051,22.2,3840,No
+2020,Meghalaya,Rice,1969,19.5,1959,No
+2020,Meghalaya,Wheat,430,22.1,5258,No
+2020,Meghalaya,Maize,1365,36.1,4179,No
+2020,Meghalaya,Millet,838,20.7,3124,No
+2020,Meghalaya,Cotton,574,23.5,4898,Yes
+2020,Meghalaya,Sugarcane,1429,34.8,4895,No
+2020,Meghalaya,Pulses,1561,19.5,4724,No
+2020,Mizoram,Rice,1141,28.1,3468,Yes
+2020,Mizoram,Wheat,1913,19.8,5462,Yes
+2020,Mizoram,Maize,932,33.6,3246,No
+2020,Mizoram,Millet,1051,23.7,5924,Yes
+2020,Mizoram,Cotton,1630,22.7,3737,Yes
+2020,Mizoram,Sugarcane,952,32.6,3712,No
+2020,Mizoram,Pulses,1793,34.5,5668,Yes
+2020,Nagaland,Rice,1208,32.9,1831,No
+2020,Nagaland,Wheat,1259,30.0,5042,Yes
+2020,Nagaland,Maize,804,37.7,3039,No
+2020,Nagaland,Millet,1606,28.8,2033,Yes
+2020,Nagaland,Cotton,1967,32.7,3324,No
+2020,Nagaland,Sugarcane,540,37.2,3400,Yes
+2020,Nagaland,Pulses,855,18.5,2848,No
+2020,Odisha,Rice,1460,35.3,2770,Yes
+2020,Odisha,Wheat,1048,21.4,4878,Yes
+2020,Odisha,Maize,1959,18.6,4420,Yes
+2020,Odisha,Millet,1266,32.9,2975,Yes
+2020,Odisha,Cotton,679,35.7,2825,Yes
+2020,Odisha,Sugarcane,634,21.9,5810,Yes
+2020,Odisha,Pulses,636,22.8,3783,Yes
+2020,Punjab,Rice,545,20.5,1870,Yes
+2020,Punjab,Wheat,1600,24.5,2396,No
+2020,Punjab,Maize,486,20.0,2137,No
+2020,Punjab,Millet,1400,37.2,2161,Yes
+2020,Punjab,Cotton,1247,24.0,5096,Yes
+2020,Punjab,Sugarcane,505,33.7,2786,No
+2020,Punjab,Pulses,1673,35.5,2376,Yes
+2020,Rajasthan,Rice,877,36.1,2397,No
+2020,Rajasthan,Wheat,966,24.3,5588,No
+2020,Rajasthan,Maize,681,32.6,2525,Yes
+2020,Rajasthan,Millet,1229,19.0,3188,No
+2020,Rajasthan,Cotton,1649,19.5,4242,Yes
+2020,Rajasthan,Sugarcane,1863,19.9,1724,Yes
+2020,Rajasthan,Pulses,667,18.0,5914,No
+2020,Sikkim,Rice,1405,37.2,3141,Yes
+2020,Sikkim,Wheat,948,28.2,3720,Yes
+2020,Sikkim,Maize,457,25.9,1869,Yes
+2020,Sikkim,Millet,1853,27.2,5901,Yes
+2020,Sikkim,Cotton,1252,19.4,2860,Yes
+2020,Sikkim,Sugarcane,1547,25.1,2211,No
+2020,Sikkim,Pulses,1282,36.7,5390,No
+2020,Tamil Nadu,Rice,754,30.5,5150,No
+2020,Tamil Nadu,Wheat,673,34.2,4391,No
+2020,Tamil Nadu,Maize,628,37.8,3433,No
+2020,Tamil Nadu,Millet,556,24.2,3950,Yes
+2020,Tamil Nadu,Cotton,957,19.6,1599,No
+2020,Tamil Nadu,Sugarcane,1699,36.3,2131,Yes
+2020,Tamil Nadu,Pulses,1388,25.5,5419,Yes
+2020,Telangana,Rice,669,35.8,5274,Yes
+2020,Telangana,Wheat,543,36.3,5959,Yes
+2020,Telangana,Maize,589,29.7,3834,No
+2020,Telangana,Millet,756,24.5,5183,Yes
+2020,Telangana,Cotton,1766,21.1,2414,Yes
+2020,Telangana,Sugarcane,1925,19.0,5548,No
+2020,Telangana,Pulses,524,31.9,1846,No
+2020,Tripura,Rice,406,25.2,2192,Yes
+2020,Tripura,Wheat,1401,36.1,1908,Yes
+2020,Tripura,Maize,1818,23.4,2431,Yes
+2020,Tripura,Millet,869,23.6,2903,Yes
+2020,Tripura,Cotton,1404,23.0,5271,Yes
+2020,Tripura,Sugarcane,1446,28.7,3320,No
+2020,Tripura,Pulses,1512,37.1,4972,No
+2020,Uttar Pradesh,Rice,1987,21.8,1578,No
+2020,Uttar Pradesh,Wheat,1618,36.3,1647,Yes
+2020,Uttar Pradesh,Maize,1063,36.7,4325,Yes
+2020,Uttar Pradesh,Millet,802,30.1,3782,No
+2020,Uttar Pradesh,Cotton,1287,28.3,1992,No
+2020,Uttar Pradesh,Sugarcane,869,28.4,3584,No
+2020,Uttar Pradesh,Pulses,1402,33.3,4515,Yes
+2020,Uttarakhand,Rice,1443,36.7,1857,Yes
+2020,Uttarakhand,Wheat,438,24.1,5851,No
+2020,Uttarakhand,Maize,852,22.1,3699,No
+2020,Uttarakhand,Millet,1457,27.0,1698,No
+2020,Uttarakhand,Cotton,1424,28.2,3123,Yes
+2020,Uttarakhand,Sugarcane,931,29.7,1602,Yes
+2020,Uttarakhand,Pulses,1981,33.3,3474,Yes
+2020,West Bengal,Rice,1413,27.5,3333,Yes
+2020,West Bengal,Wheat,1897,33.1,5542,No
+2020,West Bengal,Maize,1915,22.8,3371,No
+2020,West Bengal,Millet,896,19.0,2974,No
+2020,West Bengal,Cotton,1764,33.4,2750,No
+2020,West Bengal,Sugarcane,1356,26.2,4516,Yes
+2020,West Bengal,Pulses,655,31.7,5545,Yes
+2021,Andhra Pradesh,Rice,1943,19.5,2225,Yes
+2021,Andhra Pradesh,Wheat,1197,35.0,4479,Yes
+2021,Andhra Pradesh,Maize,1253,19.8,5930,No
+2021,Andhra Pradesh,Millet,1899,37.0,2694,No
+2021,Andhra Pradesh,Cotton,1231,25.2,4220,No
+2021,Andhra Pradesh,Sugarcane,1053,33.5,4516,No
+2021,Andhra Pradesh,Pulses,1752,36.1,5313,Yes
+2021,Arunachal Pradesh,Rice,1976,37.2,2203,No
+2021,Arunachal Pradesh,Wheat,1813,31.0,2980,No
+2021,Arunachal Pradesh,Maize,848,31.8,2546,Yes
+2021,Arunachal Pradesh,Millet,934,31.7,3275,No
+2021,Arunachal Pradesh,Cotton,1865,24.4,4964,Yes
+2021,Arunachal Pradesh,Sugarcane,665,20.5,2372,No
+2021,Arunachal Pradesh,Pulses,1518,24.3,2945,No
+2021,Assam,Rice,1892,36.3,1640,No
+2021,Assam,Wheat,1418,19.6,5131,No
+2021,Assam,Maize,1384,27.9,5430,No
+2021,Assam,Millet,760,36.6,3750,Yes
+2021,Assam,Cotton,1838,24.5,4484,No
+2021,Assam,Sugarcane,1696,33.6,4949,Yes
+2021,Assam,Pulses,668,19.8,2727,No
+2021,Bihar,Rice,927,24.9,5539,No
+2021,Bihar,Wheat,1609,37.5,3896,No
+2021,Bihar,Maize,1726,24.9,4541,No
+2021,Bihar,Millet,1809,37.9,5571,Yes
+2021,Bihar,Cotton,769,26.7,5549,No
+2021,Bihar,Sugarcane,764,33.0,1894,No
+2021,Bihar,Pulses,1637,31.9,3393,Yes
+2021,Chhattisgarh,Rice,1414,22.3,5643,Yes
+2021,Chhattisgarh,Wheat,609,32.3,3383,Yes
+2021,Chhattisgarh,Maize,1307,32.0,2790,No
+2021,Chhattisgarh,Millet,980,31.0,5529,No
+2021,Chhattisgarh,Cotton,1786,27.6,2881,Yes
+2021,Chhattisgarh,Sugarcane,1919,36.8,3524,Yes
+2021,Chhattisgarh,Pulses,1201,23.3,4980,Yes
+2021,Goa,Rice,834,25.2,4936,No
+2021,Goa,Wheat,1482,36.8,5476,No
+2021,Goa,Maize,1898,25.3,1838,No
+2021,Goa,Millet,635,23.6,2684,No
+2021,Goa,Cotton,456,27.2,2443,Yes
+2021,Goa,Sugarcane,1780,25.8,5563,No
+2021,Goa,Pulses,1760,23.6,5344,No
+2021,Gujarat,Rice,833,25.2,4811,No
+2021,Gujarat,Wheat,407,28.2,4785,No
+2021,Gujarat,Maize,1922,18.5,5237,No
+2021,Gujarat,Millet,1428,20.9,2980,No
+2021,Gujarat,Cotton,414,34.0,4245,No
+2021,Gujarat,Sugarcane,1981,24.1,5026,Yes
+2021,Gujarat,Pulses,1058,27.8,3791,No
+2021,Haryana,Rice,1488,33.8,2533,Yes
+2021,Haryana,Wheat,1092,36.5,5880,Yes
+2021,Haryana,Maize,1993,31.2,2917,No
+2021,Haryana,Millet,624,21.3,4974,Yes
+2021,Haryana,Cotton,1819,36.1,2150,Yes
+2021,Haryana,Sugarcane,1244,37.3,3789,No
+2021,Haryana,Pulses,1420,36.8,2614,Yes
+2021,Himachal Pradesh,Rice,703,19.8,4644,No
+2021,Himachal Pradesh,Wheat,1399,26.0,4877,No
+2021,Himachal Pradesh,Maize,1113,30.9,5115,Yes
+2021,Himachal Pradesh,Millet,941,27.3,3405,Yes
+2021,Himachal Pradesh,Cotton,1682,19.8,2674,No
+2021,Himachal Pradesh,Sugarcane,1881,31.3,2383,No
+2021,Himachal Pradesh,Pulses,1830,32.4,1785,No
+2021,Jharkhand,Rice,1446,18.0,5959,Yes
+2021,Jharkhand,Wheat,600,34.2,5566,Yes
+2021,Jharkhand,Maize,1553,33.5,1671,No
+2021,Jharkhand,Millet,1065,23.4,5360,No
+2021,Jharkhand,Cotton,1223,20.2,2840,No
+2021,Jharkhand,Sugarcane,1568,36.5,5594,Yes
+2021,Jharkhand,Pulses,1841,28.5,3959,No
+2021,Karnataka,Rice,480,27.2,2732,No
+2021,Karnataka,Wheat,1082,37.9,1831,No
+2021,Karnataka,Maize,753,18.2,4744,No
+2021,Karnataka,Millet,1489,29.4,3723,No
+2021,Karnataka,Cotton,870,24.1,4646,No
+2021,Karnataka,Sugarcane,1721,32.9,5112,Yes
+2021,Karnataka,Pulses,1360,34.0,4679,No
+2021,Kerala,Rice,911,30.8,3186,Yes
+2021,Kerala,Wheat,469,30.1,5192,Yes
+2021,Kerala,Maize,912,32.5,3181,No
+2021,Kerala,Millet,1677,22.4,4147,No
+2021,Kerala,Cotton,598,35.6,3880,Yes
+2021,Kerala,Sugarcane,1135,35.5,3461,Yes
+2021,Kerala,Pulses,403,22.4,3987,Yes
+2021,Madhya Pradesh,Rice,1848,22.1,3607,Yes
+2021,Madhya Pradesh,Wheat,1028,25.4,5961,No
+2021,Madhya Pradesh,Maize,1128,26.2,2408,No
+2021,Madhya Pradesh,Millet,1425,19.9,4861,Yes
+2021,Madhya Pradesh,Cotton,1168,32.8,3378,No
+2021,Madhya Pradesh,Sugarcane,795,21.8,5028,Yes
+2021,Madhya Pradesh,Pulses,826,20.0,2907,No
+2021,Maharashtra,Rice,824,37.3,3693,Yes
+2021,Maharashtra,Wheat,938,37.0,4023,No
+2021,Maharashtra,Maize,1000,22.9,5196,Yes
+2021,Maharashtra,Millet,900,36.2,4138,Yes
+2021,Maharashtra,Cotton,1463,21.3,2567,No
+2021,Maharashtra,Sugarcane,1431,37.4,4337,No
+2021,Maharashtra,Pulses,1419,18.8,1602,Yes
+2021,Manipur,Rice,1246,33.9,2779,No
+2021,Manipur,Wheat,1001,20.8,4587,No
+2021,Manipur,Maize,1885,24.6,5119,No
+2021,Manipur,Millet,1409,18.6,4170,Yes
+2021,Manipur,Cotton,1388,19.2,5228,Yes
+2021,Manipur,Sugarcane,838,22.8,3214,Yes
+2021,Manipur,Pulses,577,28.6,3908,Yes
+2021,Meghalaya,Rice,729,36.1,1660,Yes
+2021,Meghalaya,Wheat,856,30.2,4752,No
+2021,Meghalaya,Maize,1715,28.1,3870,No
+2021,Meghalaya,Millet,1064,21.1,4514,Yes
+2021,Meghalaya,Cotton,771,36.0,3693,Yes
+2021,Meghalaya,Sugarcane,545,20.1,3096,No
+2021,Meghalaya,Pulses,1467,19.4,2629,Yes
+2021,Mizoram,Rice,1693,23.4,4098,Yes
+2021,Mizoram,Wheat,1627,19.9,2111,No
+2021,Mizoram,Maize,404,25.0,5693,Yes
+2021,Mizoram,Millet,443,26.9,4184,No
+2021,Mizoram,Cotton,1827,31.4,5433,No
+2021,Mizoram,Sugarcane,1537,25.3,4000,Yes
+2021,Mizoram,Pulses,917,36.4,5098,Yes
+2021,Nagaland,Rice,1330,28.1,2709,No
+2021,Nagaland,Wheat,1005,25.7,4503,Yes
+2021,Nagaland,Maize,1326,35.1,2675,Yes
+2021,Nagaland,Millet,760,21.5,2193,Yes
+2021,Nagaland,Cotton,1496,23.4,5895,Yes
+2021,Nagaland,Sugarcane,692,19.4,4943,Yes
+2021,Nagaland,Pulses,898,19.4,3366,Yes
+2021,Odisha,Rice,1098,37.4,3355,No
+2021,Odisha,Wheat,914,32.2,3260,Yes
+2021,Odisha,Maize,1398,25.8,3735,Yes
+2021,Odisha,Millet,534,19.2,4800,No
+2021,Odisha,Cotton,1851,37.7,4730,No
+2021,Odisha,Sugarcane,465,29.9,2738,Yes
+2021,Odisha,Pulses,1021,23.4,5784,No
+2021,Punjab,Rice,651,27.5,4348,No
+2021,Punjab,Wheat,486,32.1,3523,Yes
+2021,Punjab,Maize,680,19.2,4253,Yes
+2021,Punjab,Millet,1376,35.9,4708,Yes
+2021,Punjab,Cotton,1614,26.5,2471,No
+2021,Punjab,Sugarcane,542,24.8,4977,No
+2021,Punjab,Pulses,1969,35.2,4940,No
+2021,Rajasthan,Rice,1929,31.0,3057,No
+2021,Rajasthan,Wheat,468,20.0,5047,Yes
+2021,Rajasthan,Maize,605,21.5,5110,Yes
+2021,Rajasthan,Millet,1804,23.3,5310,No
+2021,Rajasthan,Cotton,1753,28.3,3386,No
+2021,Rajasthan,Sugarcane,1050,29.9,4751,No
+2021,Rajasthan,Pulses,632,29.4,4837,No
+2021,Sikkim,Rice,1043,24.7,2148,No
+2021,Sikkim,Wheat,1746,20.2,4387,No
+2021,Sikkim,Maize,1635,30.3,4842,No
+2021,Sikkim,Millet,1030,37.4,5608,No
+2021,Sikkim,Cotton,1772,24.2,4961,Yes
+2021,Sikkim,Sugarcane,1244,36.5,2645,Yes
+2021,Sikkim,Pulses,1053,35.5,3946,Yes
+2021,Tamil Nadu,Rice,1497,38.0,4742,Yes
+2021,Tamil Nadu,Wheat,1876,29.6,3313,No
+2021,Tamil Nadu,Maize,1286,32.2,5189,No
+2021,Tamil Nadu,Millet,509,27.6,3912,No
+2021,Tamil Nadu,Cotton,1045,21.2,2758,No
+2021,Tamil Nadu,Sugarcane,1182,21.9,4073,Yes
+2021,Tamil Nadu,Pulses,1630,26.2,2027,No
+2021,Telangana,Rice,1344,29.6,3219,No
+2021,Telangana,Wheat,1870,27.0,2191,Yes
+2021,Telangana,Maize,457,21.9,3398,Yes
+2021,Telangana,Millet,483,34.4,5275,No
+2021,Telangana,Cotton,1506,23.8,4046,No
+2021,Telangana,Sugarcane,1377,25.1,4906,Yes
+2021,Telangana,Pulses,1430,28.5,4063,Yes
+2021,Tripura,Rice,1600,31.3,5080,No
+2021,Tripura,Wheat,1579,24.8,2815,Yes
+2021,Tripura,Maize,1406,25.6,1582,Yes
+2021,Tripura,Millet,1083,21.3,5736,No
+2021,Tripura,Cotton,1848,28.7,2772,No
+2021,Tripura,Sugarcane,1731,34.5,3033,Yes
+2021,Tripura,Pulses,1769,23.1,5778,Yes
+2021,Uttar Pradesh,Rice,1362,28.2,4666,No
+2021,Uttar Pradesh,Wheat,1168,30.0,2350,Yes
+2021,Uttar Pradesh,Maize,1041,36.7,3516,Yes
+2021,Uttar Pradesh,Millet,1394,28.3,4008,Yes
+2021,Uttar Pradesh,Cotton,1405,33.9,3498,Yes
+2021,Uttar Pradesh,Sugarcane,1262,25.1,2740,Yes
+2021,Uttar Pradesh,Pulses,553,18.5,3635,No
+2021,Uttarakhand,Rice,562,37.7,1577,No
+2021,Uttarakhand,Wheat,1685,36.3,3689,No
+2021,Uttarakhand,Maize,1478,37.2,4318,No
+2021,Uttarakhand,Millet,1867,21.3,3032,No
+2021,Uttarakhand,Cotton,650,30.6,4158,No
+2021,Uttarakhand,Sugarcane,1727,32.9,5394,Yes
+2021,Uttarakhand,Pulses,729,33.2,4287,Yes
+2021,West Bengal,Rice,700,23.7,3147,No
+2021,West Bengal,Wheat,709,28.0,2336,No
+2021,West Bengal,Maize,1110,37.8,1915,Yes
+2021,West Bengal,Millet,1370,34.8,5111,Yes
+2021,West Bengal,Cotton,992,35.3,3459,No
+2021,West Bengal,Sugarcane,1545,33.2,4547,Yes
+2021,West Bengal,Pulses,1497,24.2,3222,Yes
+2022,Andhra Pradesh,Rice,1824,30.2,2136,No
+2022,Andhra Pradesh,Wheat,977,34.4,1949,No
+2022,Andhra Pradesh,Maize,1349,37.2,3976,Yes
+2022,Andhra Pradesh,Millet,629,31.4,2170,Yes
+2022,Andhra Pradesh,Cotton,1897,30.6,2745,No
+2022,Andhra Pradesh,Sugarcane,489,32.2,2807,Yes
+2022,Andhra Pradesh,Pulses,599,27.2,1628,Yes
+2022,Arunachal Pradesh,Rice,1741,35.9,4741,No
+2022,Arunachal Pradesh,Wheat,1080,24.3,5438,No
+2022,Arunachal Pradesh,Maize,1421,37.9,5336,No
+2022,Arunachal Pradesh,Millet,416,36.6,1890,Yes
+2022,Arunachal Pradesh,Cotton,1885,34.3,2395,Yes
+2022,Arunachal Pradesh,Sugarcane,1032,29.4,1832,Yes
+2022,Arunachal Pradesh,Pulses,1339,21.6,3669,Yes
+2022,Assam,Rice,1133,23.5,3741,Yes
+2022,Assam,Wheat,1025,28.7,1977,No
+2022,Assam,Maize,560,32.5,1577,Yes
+2022,Assam,Millet,1077,31.1,4122,Yes
+2022,Assam,Cotton,904,24.6,1618,No
+2022,Assam,Sugarcane,1430,21.7,2606,No
+2022,Assam,Pulses,667,23.2,1882,No
+2022,Bihar,Rice,999,34.8,3962,Yes
+2022,Bihar,Wheat,522,23.4,4507,No
+2022,Bihar,Maize,1421,35.2,4868,No
+2022,Bihar,Millet,1303,26.7,4188,Yes
+2022,Bihar,Cotton,1670,30.1,2254,Yes
+2022,Bihar,Sugarcane,1976,26.1,5085,Yes
+2022,Bihar,Pulses,1129,20.2,3743,Yes
+2022,Chhattisgarh,Rice,1976,35.7,2712,No
+2022,Chhattisgarh,Wheat,1609,30.9,3951,Yes
+2022,Chhattisgarh,Maize,1770,24.5,4274,No
+2022,Chhattisgarh,Millet,1657,32.3,4282,No
+2022,Chhattisgarh,Cotton,1424,26.1,2979,No
+2022,Chhattisgarh,Sugarcane,1788,18.8,5340,Yes
+2022,Chhattisgarh,Pulses,1783,35.0,1893,No
+2022,Goa,Rice,925,24.5,3389,Yes
+2022,Goa,Wheat,1568,27.3,4998,No
+2022,Goa,Maize,1207,27.6,4687,No
+2022,Goa,Millet,768,34.7,5213,Yes
+2022,Goa,Cotton,1162,29.0,4651,No
+2022,Goa,Sugarcane,1754,28.5,2739,Yes
+2022,Goa,Pulses,1131,30.9,5245,Yes
+2022,Gujarat,Rice,682,28.2,5881,No
+2022,Gujarat,Wheat,648,35.9,2097,No
+2022,Gujarat,Maize,875,19.8,3092,Yes
+2022,Gujarat,Millet,1687,37.2,5341,Yes
+2022,Gujarat,Cotton,401,33.3,3696,No
+2022,Gujarat,Sugarcane,1462,24.8,3530,Yes
+2022,Gujarat,Pulses,519,26.4,4131,Yes
+2022,Haryana,Rice,651,31.4,4778,Yes
+2022,Haryana,Wheat,461,26.7,1741,No
+2022,Haryana,Maize,1230,26.5,1963,No
+2022,Haryana,Millet,543,25.4,3602,No
+2022,Haryana,Cotton,608,29.5,3733,Yes
+2022,Haryana,Sugarcane,1571,32.6,2368,No
+2022,Haryana,Pulses,1988,23.7,3797,Yes
+2022,Himachal Pradesh,Rice,1826,21.3,2112,Yes
+2022,Himachal Pradesh,Wheat,1714,31.6,4910,Yes
+2022,Himachal Pradesh,Maize,1444,34.2,4346,Yes
+2022,Himachal Pradesh,Millet,1986,25.2,4445,No
+2022,Himachal Pradesh,Cotton,855,24.5,5670,Yes
+2022,Himachal Pradesh,Sugarcane,1549,36.0,1754,Yes
+2022,Himachal Pradesh,Pulses,1350,25.6,5141,Yes
+2022,Jharkhand,Rice,1175,21.2,3804,No
+2022,Jharkhand,Wheat,1976,32.1,4917,Yes
+2022,Jharkhand,Maize,499,37.4,4458,Yes
+2022,Jharkhand,Millet,1242,20.4,3185,Yes
+2022,Jharkhand,Cotton,767,36.1,4430,Yes
+2022,Jharkhand,Sugarcane,1035,32.3,1543,No
+2022,Jharkhand,Pulses,422,26.1,4595,No
+2022,Karnataka,Rice,1106,23.5,4567,No
+2022,Karnataka,Wheat,1840,35.5,3908,No
+2022,Karnataka,Maize,853,23.7,4330,Yes
+2022,Karnataka,Millet,707,30.5,3358,No
+2022,Karnataka,Cotton,728,29.6,5547,No
+2022,Karnataka,Sugarcane,1926,32.1,4430,Yes
+2022,Karnataka,Pulses,1422,24.6,2009,Yes
+2022,Kerala,Rice,1587,32.8,2072,Yes
+2022,Kerala,Wheat,1375,32.1,3572,Yes
+2022,Kerala,Maize,693,31.5,5108,No
+2022,Kerala,Millet,1429,20.8,4195,No
+2022,Kerala,Cotton,1339,29.0,5730,Yes
+2022,Kerala,Sugarcane,1709,28.6,2876,No
+2022,Kerala,Pulses,1684,28.1,4694,No
+2022,Madhya Pradesh,Rice,561,25.3,1786,No
+2022,Madhya Pradesh,Wheat,650,21.2,1621,No
+2022,Madhya Pradesh,Maize,1224,33.3,4523,No
+2022,Madhya Pradesh,Millet,1637,30.9,3246,Yes
+2022,Madhya Pradesh,Cotton,467,29.8,2819,Yes
+2022,Madhya Pradesh,Sugarcane,650,27.7,4038,No
+2022,Madhya Pradesh,Pulses,1140,26.4,4850,Yes
+2022,Maharashtra,Rice,1983,32.4,5771,Yes
+2022,Maharashtra,Wheat,1752,30.7,3146,Yes
+2022,Maharashtra,Maize,1316,25.8,5041,No
+2022,Maharashtra,Millet,1085,18.9,5616,No
+2022,Maharashtra,Cotton,810,36.6,3989,Yes
+2022,Maharashtra,Sugarcane,1216,20.5,4153,Yes
+2022,Maharashtra,Pulses,1240,27.5,4541,No
+2022,Manipur,Rice,1284,36.7,5167,Yes
+2022,Manipur,Wheat,1672,21.3,4836,Yes
+2022,Manipur,Maize,530,36.8,5904,Yes
+2022,Manipur,Millet,547,27.3,5571,No
+2022,Manipur,Cotton,960,24.0,3697,No
+2022,Manipur,Sugarcane,1236,32.6,3556,Yes
+2022,Manipur,Pulses,1633,22.2,2263,No
+2022,Meghalaya,Rice,634,36.3,2382,Yes
+2022,Meghalaya,Wheat,936,30.3,2492,No
+2022,Meghalaya,Maize,676,32.6,1813,Yes
+2022,Meghalaya,Millet,1834,30.5,4286,No
+2022,Meghalaya,Cotton,1019,22.5,1507,Yes
+2022,Meghalaya,Sugarcane,927,26.8,5132,No
+2022,Meghalaya,Pulses,676,28.0,3520,Yes
+2022,Mizoram,Rice,1048,27.1,5584,No
+2022,Mizoram,Wheat,1711,35.7,5831,Yes
+2022,Mizoram,Maize,1976,35.3,2817,Yes
+2022,Mizoram,Millet,923,33.3,4148,No
+2022,Mizoram,Cotton,1493,30.5,5723,No
+2022,Mizoram,Sugarcane,1761,29.8,5162,No
+2022,Mizoram,Pulses,1336,18.7,3193,Yes
+2022,Nagaland,Rice,673,33.5,1630,No
+2022,Nagaland,Wheat,1859,33.7,2263,Yes
+2022,Nagaland,Maize,1998,29.2,2559,No
+2022,Nagaland,Millet,552,33.0,4447,No
+2022,Nagaland,Cotton,1899,20.4,1581,Yes
+2022,Nagaland,Sugarcane,821,34.8,3748,No
+2022,Nagaland,Pulses,790,23.5,5718,No
+2022,Odisha,Rice,1610,36.0,3012,Yes
+2022,Odisha,Wheat,790,26.1,5889,Yes
+2022,Odisha,Maize,1962,28.6,5587,No
+2022,Odisha,Millet,633,35.6,5533,No
+2022,Odisha,Cotton,1429,22.3,1914,No
+2022,Odisha,Sugarcane,1521,23.2,4352,Yes
+2022,Odisha,Pulses,1629,20.6,2075,Yes
+2022,Punjab,Rice,946,21.4,2774,No
+2022,Punjab,Wheat,637,30.7,2191,Yes
+2022,Punjab,Maize,1194,28.7,3925,No
+2022,Punjab,Millet,960,24.3,3205,Yes
+2022,Punjab,Cotton,1273,19.0,3837,Yes
+2022,Punjab,Sugarcane,816,23.0,4760,No
+2022,Punjab,Pulses,1905,34.1,3578,No
+2022,Rajasthan,Rice,1523,37.1,4724,Yes
+2022,Rajasthan,Wheat,1953,18.2,4023,Yes
+2022,Rajasthan,Maize,513,24.7,5113,Yes
+2022,Rajasthan,Millet,1638,28.4,4197,Yes
+2022,Rajasthan,Cotton,682,35.7,3553,Yes
+2022,Rajasthan,Sugarcane,1210,28.8,4428,No
+2022,Rajasthan,Pulses,557,19.3,3838,Yes
+2022,Sikkim,Rice,1678,29.5,2232,Yes
+2022,Sikkim,Wheat,412,28.8,1742,No
+2022,Sikkim,Maize,1415,33.5,4083,No
+2022,Sikkim,Millet,940,35.1,5625,Yes
+2022,Sikkim,Cotton,1891,33.0,4384,No
+2022,Sikkim,Sugarcane,1670,36.2,2656,No
+2022,Sikkim,Pulses,561,20.2,4466,No
+2022,Tamil Nadu,Rice,1359,20.3,2209,No
+2022,Tamil Nadu,Wheat,1110,30.9,5845,Yes
+2022,Tamil Nadu,Maize,1362,27.2,1783,No
+2022,Tamil Nadu,Millet,1782,32.2,5617,Yes
+2022,Tamil Nadu,Cotton,1823,24.8,4857,No
+2022,Tamil Nadu,Sugarcane,1457,20.3,3733,Yes
+2022,Tamil Nadu,Pulses,1486,31.6,5147,Yes
+2022,Telangana,Rice,1744,21.6,3403,Yes
+2022,Telangana,Wheat,979,22.4,1968,Yes
+2022,Telangana,Maize,1303,35.6,4514,No
+2022,Telangana,Millet,1375,35.5,5770,Yes
+2022,Telangana,Cotton,494,37.2,3475,No
+2022,Telangana,Sugarcane,1821,32.1,2100,No
+2022,Telangana,Pulses,965,32.4,3810,Yes
+2022,Tripura,Rice,1988,18.5,3154,Yes
+2022,Tripura,Wheat,1513,32.6,4570,No
+2022,Tripura,Maize,1093,30.7,1911,Yes
+2022,Tripura,Millet,1463,19.8,1625,No
+2022,Tripura,Cotton,1216,34.0,5789,No
+2022,Tripura,Sugarcane,1080,37.7,2463,Yes
+2022,Tripura,Pulses,1895,27.7,4930,Yes
+2022,Uttar Pradesh,Rice,1778,31.8,4231,No
+2022,Uttar Pradesh,Wheat,1449,27.8,4515,No
+2022,Uttar Pradesh,Maize,908,37.5,3781,Yes
+2022,Uttar Pradesh,Millet,545,35.2,5872,Yes
+2022,Uttar Pradesh,Cotton,1158,37.5,2687,No
+2022,Uttar Pradesh,Sugarcane,944,31.9,5291,Yes
+2022,Uttar Pradesh,Pulses,1659,25.7,3926,Yes
+2022,Uttarakhand,Rice,1884,22.0,4821,No
+2022,Uttarakhand,Wheat,1303,24.9,4060,No
+2022,Uttarakhand,Maize,554,32.0,2748,Yes
+2022,Uttarakhand,Millet,820,37.2,5518,Yes
+2022,Uttarakhand,Cotton,1054,26.1,1702,Yes
+2022,Uttarakhand,Sugarcane,520,30.9,2948,Yes
+2022,Uttarakhand,Pulses,663,29.4,4367,Yes
+2022,West Bengal,Rice,719,23.1,5306,No
+2022,West Bengal,Wheat,965,20.1,5005,No
+2022,West Bengal,Maize,1270,22.6,5323,Yes
+2022,West Bengal,Millet,595,21.9,4934,Yes
+2022,West Bengal,Cotton,1046,27.6,1842,Yes
+2022,West Bengal,Sugarcane,937,23.0,5470,Yes
+2022,West Bengal,Pulses,695,26.5,4737,Yes
+2023,Andhra Pradesh,Rice,1724,20.6,4408,Yes
+2023,Andhra Pradesh,Wheat,1997,33.9,3751,No
+2023,Andhra Pradesh,Maize,896,19.6,5137,No
+2023,Andhra Pradesh,Millet,1850,35.4,2085,No
+2023,Andhra Pradesh,Cotton,1473,24.9,2007,No
+2023,Andhra Pradesh,Sugarcane,1857,37.7,2834,No
+2023,Andhra Pradesh,Pulses,1785,26.3,4430,Yes
+2023,Arunachal Pradesh,Rice,922,35.0,3817,No
+2023,Arunachal Pradesh,Wheat,1055,34.4,4454,Yes
+2023,Arunachal Pradesh,Maize,1728,27.4,5831,No
+2023,Arunachal Pradesh,Millet,1047,22.8,5758,Yes
+2023,Arunachal Pradesh,Cotton,1001,20.9,4364,Yes
+2023,Arunachal Pradesh,Sugarcane,1267,25.1,2468,No
+2023,Arunachal Pradesh,Pulses,1424,30.5,4345,Yes
+2023,Assam,Rice,1821,23.2,2696,Yes
+2023,Assam,Wheat,1295,29.5,3986,No
+2023,Assam,Maize,830,27.0,3310,No
+2023,Assam,Millet,934,21.4,3822,No
+2023,Assam,Cotton,626,23.5,5527,Yes
+2023,Assam,Sugarcane,1107,32.0,4096,No
+2023,Assam,Pulses,935,26.1,1716,Yes
+2023,Bihar,Rice,1476,33.4,5853,No
+2023,Bihar,Wheat,1837,36.5,5358,No
+2023,Bihar,Maize,1029,18.0,5121,No
+2023,Bihar,Millet,1529,23.8,3214,Yes
+2023,Bihar,Cotton,1797,26.1,5379,Yes
+2023,Bihar,Sugarcane,1293,25.9,5557,Yes
+2023,Bihar,Pulses,554,33.6,2424,Yes
+2023,Chhattisgarh,Rice,1137,27.3,2512,No
+2023,Chhattisgarh,Wheat,1511,22.0,1723,Yes
+2023,Chhattisgarh,Maize,1262,22.3,2364,Yes
+2023,Chhattisgarh,Millet,869,20.5,3246,Yes
+2023,Chhattisgarh,Cotton,1589,22.4,5414,Yes
+2023,Chhattisgarh,Sugarcane,748,28.4,4943,No
+2023,Chhattisgarh,Pulses,1298,19.1,2971,No
+2023,Goa,Rice,1512,35.1,1982,No
+2023,Goa,Wheat,860,29.5,5134,Yes
+2023,Goa,Maize,1536,30.0,2811,Yes
+2023,Goa,Millet,1553,35.2,1811,Yes
+2023,Goa,Cotton,1636,28.4,5041,Yes
+2023,Goa,Sugarcane,1166,36.9,4624,No
+2023,Goa,Pulses,1989,30.0,5883,No
+2023,Gujarat,Rice,496,36.1,5857,Yes
+2023,Gujarat,Wheat,1407,37.8,3051,No
+2023,Gujarat,Maize,1977,18.4,3751,Yes
+2023,Gujarat,Millet,696,35.8,1501,No
+2023,Gujarat,Cotton,531,27.0,1901,No
+2023,Gujarat,Sugarcane,1608,25.6,4397,No
+2023,Gujarat,Pulses,459,33.9,1578,Yes
+2023,Haryana,Rice,1374,24.8,4099,No
+2023,Haryana,Wheat,1244,30.5,2946,No
+2023,Haryana,Maize,652,24.7,2993,No
+2023,Haryana,Millet,1324,21.9,3994,No
+2023,Haryana,Cotton,770,27.5,4660,Yes
+2023,Haryana,Sugarcane,771,20.5,4252,No
+2023,Haryana,Pulses,1523,31.4,1902,No
+2023,Himachal Pradesh,Rice,669,33.0,3824,Yes
+2023,Himachal Pradesh,Wheat,1623,27.7,3334,No
+2023,Himachal Pradesh,Maize,1336,21.5,2726,Yes
+2023,Himachal Pradesh,Millet,702,19.1,5376,No
+2023,Himachal Pradesh,Cotton,1803,18.8,4399,No
+2023,Himachal Pradesh,Sugarcane,1549,25.7,5405,Yes
+2023,Himachal Pradesh,Pulses,1278,38.0,1947,Yes
+2023,Jharkhand,Rice,1989,35.3,1602,Yes
+2023,Jharkhand,Wheat,1653,37.4,4631,Yes
+2023,Jharkhand,Maize,561,28.8,1717,No
+2023,Jharkhand,Millet,534,33.2,4267,No
+2023,Jharkhand,Cotton,1855,33.0,3043,Yes
+2023,Jharkhand,Sugarcane,1982,37.1,2849,No
+2023,Jharkhand,Pulses,548,18.7,4600,No
+2023,Karnataka,Rice,715,32.8,5606,No
+2023,Karnataka,Wheat,828,33.8,5972,Yes
+2023,Karnataka,Maize,1557,28.5,2900,Yes
+2023,Karnataka,Millet,519,31.1,3017,No
+2023,Karnataka,Cotton,1019,26.9,5997,No
+2023,Karnataka,Sugarcane,960,32.2,5794,Yes
+2023,Karnataka,Pulses,1785,31.8,5627,Yes
+2023,Kerala,Rice,1768,33.0,4899,Yes
+2023,Kerala,Wheat,1435,32.2,4400,Yes
+2023,Kerala,Maize,629,37.0,4120,Yes
+2023,Kerala,Millet,1314,18.1,3825,No
+2023,Kerala,Cotton,556,35.2,1797,No
+2023,Kerala,Sugarcane,1788,18.4,1735,Yes
+2023,Kerala,Pulses,499,20.0,1893,No
+2023,Madhya Pradesh,Rice,832,23.2,2878,Yes
+2023,Madhya Pradesh,Wheat,767,22.7,4510,Yes
+2023,Madhya Pradesh,Maize,1356,21.2,2684,No
+2023,Madhya Pradesh,Millet,455,36.3,5113,No
+2023,Madhya Pradesh,Cotton,1470,31.7,2859,No
+2023,Madhya Pradesh,Sugarcane,1960,18.9,3822,No
+2023,Madhya Pradesh,Pulses,1367,29.5,3840,Yes
+2023,Maharashtra,Rice,1083,24.6,2687,Yes
+2023,Maharashtra,Wheat,1413,22.9,5171,No
+2023,Maharashtra,Maize,431,29.8,1833,No
+2023,Maharashtra,Millet,1691,19.2,5433,No
+2023,Maharashtra,Cotton,1937,26.3,3567,Yes
+2023,Maharashtra,Sugarcane,413,35.4,3695,Yes
+2023,Maharashtra,Pulses,976,25.5,2379,Yes
+2023,Manipur,Rice,1805,22.7,4350,No
+2023,Manipur,Wheat,1216,30.9,3054,No
+2023,Manipur,Maize,1565,34.2,4462,Yes
+2023,Manipur,Millet,1450,36.6,3444,Yes
+2023,Manipur,Cotton,1704,37.7,2768,Yes
+2023,Manipur,Sugarcane,1448,31.7,5153,Yes
+2023,Manipur,Pulses,1904,24.6,1973,Yes
+2023,Meghalaya,Rice,701,37.5,1798,Yes
+2023,Meghalaya,Wheat,1151,35.8,3667,No
+2023,Meghalaya,Maize,770,21.1,2427,No
+2023,Meghalaya,Millet,1166,21.0,3818,No
+2023,Meghalaya,Cotton,1593,24.8,1567,No
+2023,Meghalaya,Sugarcane,916,27.5,3550,No
+2023,Meghalaya,Pulses,652,37.9,3834,Yes
+2023,Mizoram,Rice,968,24.1,4345,Yes
+2023,Mizoram,Wheat,654,21.1,2560,No
+2023,Mizoram,Maize,1035,23.2,5146,No
+2023,Mizoram,Millet,1328,34.2,3351,Yes
+2023,Mizoram,Cotton,1512,18.6,1821,No
+2023,Mizoram,Sugarcane,691,32.4,4119,Yes
+2023,Mizoram,Pulses,1172,20.9,4651,Yes
+2023,Nagaland,Rice,1353,18.3,3558,No
+2023,Nagaland,Wheat,1506,27.0,5944,Yes
+2023,Nagaland,Maize,910,19.7,1554,No
+2023,Nagaland,Millet,689,34.5,3557,No
+2023,Nagaland,Cotton,415,22.1,3899,Yes
+2023,Nagaland,Sugarcane,1616,30.3,2909,Yes
+2023,Nagaland,Pulses,788,29.3,1687,Yes
+2023,Odisha,Rice,1756,23.0,5612,No
+2023,Odisha,Wheat,812,18.0,4911,Yes
+2023,Odisha,Maize,584,37.0,1633,No
+2023,Odisha,Millet,1419,31.4,1834,Yes
+2023,Odisha,Cotton,1506,22.2,3593,Yes
+2023,Odisha,Sugarcane,1812,36.5,4409,No
+2023,Odisha,Pulses,874,24.2,1782,Yes
+2023,Punjab,Rice,1455,34.7,2528,Yes
+2023,Punjab,Wheat,1639,29.1,2514,Yes
+2023,Punjab,Maize,1594,29.4,2230,Yes
+2023,Punjab,Millet,402,30.1,2189,Yes
+2023,Punjab,Cotton,938,34.8,2783,Yes
+2023,Punjab,Sugarcane,465,22.7,2513,No
+2023,Punjab,Pulses,1906,29.3,3742,Yes
+2023,Rajasthan,Rice,1725,33.8,5769,Yes
+2023,Rajasthan,Wheat,1258,30.6,4645,Yes
+2023,Rajasthan,Maize,813,33.1,4470,No
+2023,Rajasthan,Millet,1525,25.0,2501,Yes
+2023,Rajasthan,Cotton,579,35.1,4806,No
+2023,Rajasthan,Sugarcane,1439,35.1,1525,Yes
+2023,Rajasthan,Pulses,756,36.9,4060,Yes
+2023,Sikkim,Rice,1995,36.0,3861,Yes
+2023,Sikkim,Wheat,1851,22.1,2028,No
+2023,Sikkim,Maize,1275,29.5,5089,Yes
+2023,Sikkim,Millet,811,37.8,1622,No
+2023,Sikkim,Cotton,713,24.5,2134,No
+2023,Sikkim,Sugarcane,1525,21.1,2214,Yes
+2023,Sikkim,Pulses,680,25.3,3658,Yes
+2023,Tamil Nadu,Rice,1737,19.6,3656,Yes
+2023,Tamil Nadu,Wheat,1067,26.8,4420,No
+2023,Tamil Nadu,Maize,586,20.7,2272,Yes
+2023,Tamil Nadu,Millet,1590,18.6,1962,No
+2023,Tamil Nadu,Cotton,475,35.9,1534,No
+2023,Tamil Nadu,Sugarcane,519,22.9,5523,Yes
+2023,Tamil Nadu,Pulses,1005,31.2,3029,No
+2023,Telangana,Rice,1657,31.5,3792,No
+2023,Telangana,Wheat,1318,22.5,4833,Yes
+2023,Telangana,Maize,1162,31.8,4281,No
+2023,Telangana,Millet,1067,24.3,5746,Yes
+2023,Telangana,Cotton,1111,35.5,1882,No
+2023,Telangana,Sugarcane,1237,30.1,1575,No
+2023,Telangana,Pulses,530,30.4,2242,Yes
+2023,Tripura,Rice,1723,35.0,4888,No
+2023,Tripura,Wheat,1459,35.0,4012,No
+2023,Tripura,Maize,712,21.4,5314,Yes
+2023,Tripura,Millet,850,31.2,4331,Yes
+2023,Tripura,Cotton,733,20.8,4505,No
+2023,Tripura,Sugarcane,819,36.1,5040,No
+2023,Tripura,Pulses,1963,35.8,5168,No
+2023,Uttar Pradesh,Rice,1890,19.5,2237,No
+2023,Uttar Pradesh,Wheat,950,35.3,4790,No
+2023,Uttar Pradesh,Maize,1834,37.6,4033,Yes
+2023,Uttar Pradesh,Millet,843,37.5,2481,Yes
+2023,Uttar Pradesh,Cotton,787,26.8,4477,Yes
+2023,Uttar Pradesh,Sugarcane,762,34.2,2752,No
+2023,Uttar Pradesh,Pulses,458,31.5,4146,No
+2023,Uttarakhand,Rice,1368,29.3,1774,Yes
+2023,Uttarakhand,Wheat,1667,23.2,4091,No
+2023,Uttarakhand,Maize,431,18.7,2877,Yes
+2023,Uttarakhand,Millet,523,20.6,4181,Yes
+2023,Uttarakhand,Cotton,1628,23.0,3348,Yes
+2023,Uttarakhand,Sugarcane,1015,34.4,5888,Yes
+2023,Uttarakhand,Pulses,755,35.4,1666,No
+2023,West Bengal,Rice,1826,21.3,1686,No
+2023,West Bengal,Wheat,512,37.9,3497,No
+2023,West Bengal,Maize,635,24.5,5754,No
+2023,West Bengal,Millet,569,27.5,5373,No
+2023,West Bengal,Cotton,1664,23.3,4643,No
+2023,West Bengal,Sugarcane,1566,28.5,2488,Yes
+2023,West Bengal,Pulses,822,33.1,5871,No
+2024,Andhra Pradesh,Rice,855,26.4,5576,Yes
+2024,Andhra Pradesh,Wheat,1316,18.5,2691,No
+2024,Andhra Pradesh,Maize,1286,33.8,3454,Yes
+2024,Andhra Pradesh,Millet,735,21.4,3280,Yes
+2024,Andhra Pradesh,Cotton,1166,26.0,4028,Yes
+2024,Andhra Pradesh,Sugarcane,1567,23.1,4248,No
+2024,Andhra Pradesh,Pulses,645,21.9,2962,No
+2024,Arunachal Pradesh,Rice,921,27.2,1901,No
+2024,Arunachal Pradesh,Wheat,1667,21.9,2609,No
+2024,Arunachal Pradesh,Maize,1512,26.1,3634,Yes
+2024,Arunachal Pradesh,Millet,1090,19.1,5289,No
+2024,Arunachal Pradesh,Cotton,1723,37.7,5170,No
+2024,Arunachal Pradesh,Sugarcane,553,24.3,3342,No
+2024,Arunachal Pradesh,Pulses,1237,31.2,2014,No
+2024,Assam,Rice,1034,22.5,2236,No
+2024,Assam,Wheat,1134,34.8,3600,Yes
+2024,Assam,Maize,955,21.5,4648,No
+2024,Assam,Millet,1234,23.0,5264,No
+2024,Assam,Cotton,1162,31.7,1936,Yes
+2024,Assam,Sugarcane,473,18.5,2337,Yes
+2024,Assam,Pulses,1041,29.1,4188,No
+2024,Bihar,Rice,1563,29.2,3014,Yes
+2024,Bihar,Wheat,805,30.7,5602,Yes
+2024,Bihar,Maize,983,35.7,3462,Yes
+2024,Bihar,Millet,1593,36.2,4261,No
+2024,Bihar,Cotton,1053,37.1,2235,Yes
+2024,Bihar,Sugarcane,1485,36.6,2993,Yes
+2024,Bihar,Pulses,410,18.5,1829,No
+2024,Chhattisgarh,Rice,1858,37.7,1626,Yes
+2024,Chhattisgarh,Wheat,1388,20.3,4253,Yes
+2024,Chhattisgarh,Maize,1984,32.4,2305,Yes
+2024,Chhattisgarh,Millet,1624,33.5,5770,Yes
+2024,Chhattisgarh,Cotton,648,35.9,3816,No
+2024,Chhattisgarh,Sugarcane,491,27.7,1910,No
+2024,Chhattisgarh,Pulses,1450,29.6,2739,Yes
+2024,Goa,Rice,1042,19.6,2015,No
+2024,Goa,Wheat,1129,29.1,1972,No
+2024,Goa,Maize,510,33.1,3527,Yes
+2024,Goa,Millet,1351,36.4,1920,Yes
+2024,Goa,Cotton,672,26.7,3197,No
+2024,Goa,Sugarcane,1964,32.7,2981,Yes
+2024,Goa,Pulses,1931,35.9,4722,No
+2024,Gujarat,Rice,855,30.6,2986,No
+2024,Gujarat,Wheat,1658,21.5,1792,No
+2024,Gujarat,Maize,988,29.5,5077,Yes
+2024,Gujarat,Millet,427,26.6,2368,No
+2024,Gujarat,Cotton,1403,25.5,5137,Yes
+2024,Gujarat,Sugarcane,813,36.2,3519,No
+2024,Gujarat,Pulses,1101,23.4,3555,No
+2024,Haryana,Rice,625,18.9,5325,No
+2024,Haryana,Wheat,1181,29.2,4074,No
+2024,Haryana,Maize,657,24.3,3798,Yes
+2024,Haryana,Millet,1561,25.5,2202,Yes
+2024,Haryana,Cotton,769,29.6,5602,No
+2024,Haryana,Sugarcane,1719,35.6,1772,Yes
+2024,Haryana,Pulses,1993,26.3,4885,Yes
+2024,Himachal Pradesh,Rice,1889,20.0,4376,Yes
+2024,Himachal Pradesh,Wheat,1639,24.0,2927,No
+2024,Himachal Pradesh,Maize,1514,29.1,3758,Yes
+2024,Himachal Pradesh,Millet,1466,31.9,4524,Yes
+2024,Himachal Pradesh,Cotton,1854,18.5,1962,No
+2024,Himachal Pradesh,Sugarcane,934,19.7,3345,No
+2024,Himachal Pradesh,Pulses,944,36.8,5299,Yes
+2024,Jharkhand,Rice,1244,29.3,5588,No
+2024,Jharkhand,Wheat,966,20.8,4957,No
+2024,Jharkhand,Maize,1979,31.7,2580,Yes
+2024,Jharkhand,Millet,1210,20.4,2669,Yes
+2024,Jharkhand,Cotton,766,31.1,3491,Yes
+2024,Jharkhand,Sugarcane,1854,33.6,5143,No
+2024,Jharkhand,Pulses,1736,34.9,3966,No
+2024,Karnataka,Rice,1326,30.0,4298,No
+2024,Karnataka,Wheat,1498,28.8,4520,Yes
+2024,Karnataka,Maize,1606,35.7,1780,No
+2024,Karnataka,Millet,1562,22.7,5708,No
+2024,Karnataka,Cotton,771,35.6,1827,No
+2024,Karnataka,Sugarcane,1201,32.4,2885,No
+2024,Karnataka,Pulses,982,27.3,2801,No
+2024,Kerala,Rice,1114,29.1,2252,No
+2024,Kerala,Wheat,1408,36.6,4399,No
+2024,Kerala,Maize,1487,34.7,3980,No
+2024,Kerala,Millet,1758,24.7,3388,Yes
+2024,Kerala,Cotton,1845,21.4,2236,No
+2024,Kerala,Sugarcane,696,24.6,4988,Yes
+2024,Kerala,Pulses,626,19.7,1624,Yes
+2024,Madhya Pradesh,Rice,661,18.1,2105,Yes
+2024,Madhya Pradesh,Wheat,915,29.0,3811,Yes
+2024,Madhya Pradesh,Maize,1331,30.6,5065,No
+2024,Madhya Pradesh,Millet,1425,30.4,4658,Yes
+2024,Madhya Pradesh,Cotton,1520,19.7,4529,No
+2024,Madhya Pradesh,Sugarcane,937,30.4,2521,No
+2024,Madhya Pradesh,Pulses,872,25.7,4312,Yes
+2024,Maharashtra,Rice,1277,36.5,1777,Yes
+2024,Maharashtra,Wheat,772,32.2,3039,No
+2024,Maharashtra,Maize,983,32.8,3003,No
+2024,Maharashtra,Millet,1333,34.8,5311,No
+2024,Maharashtra,Cotton,1317,23.8,5217,No
+2024,Maharashtra,Sugarcane,1490,26.7,2375,No
+2024,Maharashtra,Pulses,1087,23.6,1989,Yes
+2024,Manipur,Rice,1196,24.9,2145,No
+2024,Manipur,Wheat,1665,34.3,4129,Yes
+2024,Manipur,Maize,1774,24.2,2982,No
+2024,Manipur,Millet,418,26.4,5287,Yes
+2024,Manipur,Cotton,1921,25.6,4238,Yes
+2024,Manipur,Sugarcane,538,36.6,2170,Yes
+2024,Manipur,Pulses,1760,18.6,5755,Yes
+2024,Meghalaya,Rice,1837,36.7,5607,Yes
+2024,Meghalaya,Wheat,1770,33.0,1913,No
+2024,Meghalaya,Maize,934,24.2,3456,Yes
+2024,Meghalaya,Millet,1370,20.5,5495,Yes
+2024,Meghalaya,Cotton,407,35.0,1698,No
+2024,Meghalaya,Sugarcane,478,23.9,2984,No
+2024,Meghalaya,Pulses,1138,23.5,3300,No
+2024,Mizoram,Rice,1918,25.0,3348,No
+2024,Mizoram,Wheat,980,20.7,2437,No
+2024,Mizoram,Maize,574,19.7,3576,No
+2024,Mizoram,Millet,1049,19.8,1761,Yes
+2024,Mizoram,Cotton,600,27.1,5874,Yes
+2024,Mizoram,Sugarcane,790,24.3,2571,Yes
+2024,Mizoram,Pulses,1685,26.3,2504,No
+2024,Nagaland,Rice,554,32.3,5470,Yes
+2024,Nagaland,Wheat,1439,20.3,5288,Yes
+2024,Nagaland,Maize,1042,30.0,3481,Yes
+2024,Nagaland,Millet,1326,22.1,2472,No
+2024,Nagaland,Cotton,1634,33.0,2441,No
+2024,Nagaland,Sugarcane,1107,31.6,5866,Yes
+2024,Nagaland,Pulses,1076,27.5,1775,No
+2024,Odisha,Rice,1215,36.7,2497,Yes
+2024,Odisha,Wheat,460,25.1,4752,No
+2024,Odisha,Maize,773,24.2,2003,No
+2024,Odisha,Millet,831,25.5,2902,No
+2024,Odisha,Cotton,1635,18.2,3166,Yes
+2024,Odisha,Sugarcane,1238,28.0,5432,Yes
+2024,Odisha,Pulses,487,20.4,3611,Yes
+2024,Punjab,Rice,1201,31.2,4065,No
+2024,Punjab,Wheat,1699,37.8,4512,No
+2024,Punjab,Maize,1175,20.7,4839,No
+2024,Punjab,Millet,774,28.5,4184,Yes
+2024,Punjab,Cotton,505,30.7,1670,Yes
+2024,Punjab,Sugarcane,1593,23.9,5744,Yes
+2024,Punjab,Pulses,738,27.6,3682,No
+2024,Rajasthan,Rice,1973,23.1,5096,No
+2024,Rajasthan,Wheat,754,28.2,3683,Yes
+2024,Rajasthan,Maize,938,31.3,3491,No
+2024,Rajasthan,Millet,778,30.3,4080,No
+2024,Rajasthan,Cotton,1590,21.5,5066,Yes
+2024,Rajasthan,Sugarcane,1322,18.4,4305,No
+2024,Rajasthan,Pulses,1460,20.0,3012,Yes
+2024,Sikkim,Rice,1491,30.6,3529,Yes
+2024,Sikkim,Wheat,1561,33.8,1962,No
+2024,Sikkim,Maize,1668,27.7,2740,Yes
+2024,Sikkim,Millet,1750,34.3,4104,No
+2024,Sikkim,Cotton,1377,33.7,3477,Yes
+2024,Sikkim,Sugarcane,1292,28.3,1792,No
+2024,Sikkim,Pulses,1182,34.0,2799,No
+2024,Tamil Nadu,Rice,1000,21.0,4378,No
+2024,Tamil Nadu,Wheat,1533,20.9,3391,No
+2024,Tamil Nadu,Maize,1175,30.4,3376,Yes
+2024,Tamil Nadu,Millet,702,30.4,3443,Yes
+2024,Tamil Nadu,Cotton,1325,35.1,3146,No
+2024,Tamil Nadu,Sugarcane,1964,38.0,3636,Yes
+2024,Tamil Nadu,Pulses,1608,29.9,5181,Yes
+2024,Telangana,Rice,423,23.8,4518,Yes
+2024,Telangana,Wheat,1161,27.2,5270,No
+2024,Telangana,Maize,1779,32.8,1593,No
+2024,Telangana,Millet,575,26.7,5664,Yes
+2024,Telangana,Cotton,811,37.2,2638,Yes
+2024,Telangana,Sugarcane,818,30.6,2311,No
+2024,Telangana,Pulses,1425,23.6,2810,Yes
+2024,Tripura,Rice,1502,24.0,4550,Yes
+2024,Tripura,Wheat,1667,26.7,3364,Yes
+2024,Tripura,Maize,1474,33.4,2713,No
+2024,Tripura,Millet,1840,20.0,3755,No
+2024,Tripura,Cotton,787,37.7,3484,No
+2024,Tripura,Sugarcane,1743,21.5,4374,No
+2024,Tripura,Pulses,1051,21.1,4541,No
+2024,Uttar Pradesh,Rice,988,34.9,2641,Yes
+2024,Uttar Pradesh,Wheat,1492,29.2,4323,No
+2024,Uttar Pradesh,Maize,706,24.1,1970,No
+2024,Uttar Pradesh,Millet,1053,20.5,4814,Yes
+2024,Uttar Pradesh,Cotton,1818,31.9,3368,No
+2024,Uttar Pradesh,Sugarcane,547,36.2,1716,No
+2024,Uttar Pradesh,Pulses,586,31.2,2347,Yes
+2024,Uttarakhand,Rice,875,36.7,5509,No
+2024,Uttarakhand,Wheat,1391,29.4,3320,No
+2024,Uttarakhand,Maize,1708,33.0,4820,Yes
+2024,Uttarakhand,Millet,1229,22.8,5176,Yes
+2024,Uttarakhand,Cotton,1557,19.1,5260,Yes
+2024,Uttarakhand,Sugarcane,1489,37.4,4136,No
+2024,Uttarakhand,Pulses,1183,24.4,2390,Yes
+2024,West Bengal,Rice,1410,26.9,1890,Yes
+2024,West Bengal,Wheat,1342,24.4,3620,Yes
+2024,West Bengal,Maize,1738,30.0,3303,No
+2024,West Bengal,Millet,1526,32.8,5195,Yes
+2024,West Bengal,Cotton,1003,18.8,4196,No
+2024,West Bengal,Sugarcane,1837,26.5,4917,Yes
+2024,West Bengal,Pulses,731,20.0,3887,No

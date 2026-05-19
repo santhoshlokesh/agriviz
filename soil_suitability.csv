@@ -1,0 +1,1177 @@
+state,soil_type,crop,avg_yield,suitability_score
+Andhra Pradesh,Alluvial,Rice,5462,10
+Andhra Pradesh,Alluvial,Wheat,4561,6
+Andhra Pradesh,Alluvial,Maize,3705,10
+Andhra Pradesh,Alluvial,Millet,2571,8
+Andhra Pradesh,Alluvial,Cotton,2689,7
+Andhra Pradesh,Alluvial,Sugarcane,4087,7
+Andhra Pradesh,Alluvial,Pulses,4291,6
+Andhra Pradesh,Black,Rice,2320,9
+Andhra Pradesh,Black,Wheat,4947,7
+Andhra Pradesh,Black,Maize,3032,8
+Andhra Pradesh,Black,Millet,3162,6
+Andhra Pradesh,Black,Cotton,5900,9
+Andhra Pradesh,Black,Sugarcane,4372,10
+Andhra Pradesh,Black,Pulses,4577,8
+Andhra Pradesh,Red,Rice,4425,10
+Andhra Pradesh,Red,Wheat,4035,9
+Andhra Pradesh,Red,Maize,3185,5
+Andhra Pradesh,Red,Millet,4461,6
+Andhra Pradesh,Red,Cotton,5797,9
+Andhra Pradesh,Red,Sugarcane,4166,9
+Andhra Pradesh,Red,Pulses,2896,9
+Andhra Pradesh,Laterite,Rice,2710,8
+Andhra Pradesh,Laterite,Wheat,2058,5
+Andhra Pradesh,Laterite,Maize,3070,9
+Andhra Pradesh,Laterite,Millet,4907,10
+Andhra Pradesh,Laterite,Cotton,5120,10
+Andhra Pradesh,Laterite,Sugarcane,2960,8
+Andhra Pradesh,Laterite,Pulses,5570,8
+Andhra Pradesh,Sandy,Rice,3242,8
+Andhra Pradesh,Sandy,Wheat,3863,8
+Andhra Pradesh,Sandy,Maize,2320,10
+Andhra Pradesh,Sandy,Millet,5550,10
+Andhra Pradesh,Sandy,Cotton,3281,5
+Andhra Pradesh,Sandy,Sugarcane,5961,6
+Andhra Pradesh,Sandy,Pulses,4389,10
+Andhra Pradesh,Clay,Rice,2966,10
+Andhra Pradesh,Clay,Wheat,3237,8
+Andhra Pradesh,Clay,Maize,4002,8
+Andhra Pradesh,Clay,Millet,5974,6
+Andhra Pradesh,Clay,Cotton,4606,5
+Andhra Pradesh,Clay,Sugarcane,4707,5
+Andhra Pradesh,Clay,Pulses,3117,5
+Arunachal Pradesh,Alluvial,Rice,3829,9
+Arunachal Pradesh,Alluvial,Wheat,4066,6
+Arunachal Pradesh,Alluvial,Maize,5978,8
+Arunachal Pradesh,Alluvial,Millet,5322,7
+Arunachal Pradesh,Alluvial,Cotton,3460,9
+Arunachal Pradesh,Alluvial,Sugarcane,3713,7
+Arunachal Pradesh,Alluvial,Pulses,5744,9
+Arunachal Pradesh,Black,Rice,5361,6
+Arunachal Pradesh,Black,Wheat,3960,9
+Arunachal Pradesh,Black,Maize,2110,8
+Arunachal Pradesh,Black,Millet,3619,10
+Arunachal Pradesh,Black,Cotton,3956,10
+Arunachal Pradesh,Black,Sugarcane,4782,7
+Arunachal Pradesh,Black,Pulses,5788,8
+Arunachal Pradesh,Red,Rice,3442,7
+Arunachal Pradesh,Red,Wheat,3384,9
+Arunachal Pradesh,Red,Maize,5215,9
+Arunachal Pradesh,Red,Millet,4411,7
+Arunachal Pradesh,Red,Cotton,4173,10
+Arunachal Pradesh,Red,Sugarcane,5761,6
+Arunachal Pradesh,Red,Pulses,3443,8
+Arunachal Pradesh,Laterite,Rice,4911,7
+Arunachal Pradesh,Laterite,Wheat,4640,8
+Arunachal Pradesh,Laterite,Maize,2378,9
+Arunachal Pradesh,Laterite,Millet,4710,5
+Arunachal Pradesh,Laterite,Cotton,3460,6
+Arunachal Pradesh,Laterite,Sugarcane,2589,5
+Arunachal Pradesh,Laterite,Pulses,3120,8
+Arunachal Pradesh,Sandy,Rice,2051,7
+Arunachal Pradesh,Sandy,Wheat,2239,8
+Arunachal Pradesh,Sandy,Maize,3182,8
+Arunachal Pradesh,Sandy,Millet,4757,8
+Arunachal Pradesh,Sandy,Cotton,4929,9
+Arunachal Pradesh,Sandy,Sugarcane,5697,5
+Arunachal Pradesh,Sandy,Pulses,4321,8
+Arunachal Pradesh,Clay,Rice,2485,8
+Arunachal Pradesh,Clay,Wheat,4686,6
+Arunachal Pradesh,Clay,Maize,2783,5
+Arunachal Pradesh,Clay,Millet,5894,6
+Arunachal Pradesh,Clay,Cotton,2907,6
+Arunachal Pradesh,Clay,Sugarcane,5132,7
+Arunachal Pradesh,Clay,Pulses,5631,8
+Assam,Alluvial,Rice,5950,8
+Assam,Alluvial,Wheat,2131,9
+Assam,Alluvial,Maize,4167,7
+Assam,Alluvial,Millet,3568,6
+Assam,Alluvial,Cotton,2442,8
+Assam,Alluvial,Sugarcane,3573,7
+Assam,Alluvial,Pulses,2446,8
+Assam,Black,Rice,4409,8
+Assam,Black,Wheat,4588,7
+Assam,Black,Maize,4825,5
+Assam,Black,Millet,5790,10
+Assam,Black,Cotton,4780,7
+Assam,Black,Sugarcane,3680,6
+Assam,Black,Pulses,2200,9
+Assam,Red,Rice,3373,5
+Assam,Red,Wheat,2757,8
+Assam,Red,Maize,5935,9
+Assam,Red,Millet,4298,7
+Assam,Red,Cotton,4913,9
+Assam,Red,Sugarcane,4963,7
+Assam,Red,Pulses,4145,10
+Assam,Laterite,Rice,4184,9
+Assam,Laterite,Wheat,2223,7
+Assam,Laterite,Maize,5817,7
+Assam,Laterite,Millet,5428,8
+Assam,Laterite,Cotton,2697,10
+Assam,Laterite,Sugarcane,4838,5
+Assam,Laterite,Pulses,5907,5
+Assam,Sandy,Rice,2638,10
+Assam,Sandy,Wheat,4519,10
+Assam,Sandy,Maize,5465,7
+Assam,Sandy,Millet,5699,7
+Assam,Sandy,Cotton,4710,8
+Assam,Sandy,Sugarcane,3312,7
+Assam,Sandy,Pulses,5972,5
+Assam,Clay,Rice,5463,7
+Assam,Clay,Wheat,5588,8
+Assam,Clay,Maize,5420,7
+Assam,Clay,Millet,2977,9
+Assam,Clay,Cotton,5490,6
+Assam,Clay,Sugarcane,3036,5
+Assam,Clay,Pulses,5395,6
+Bihar,Alluvial,Rice,4763,10
+Bihar,Alluvial,Wheat,2656,9
+Bihar,Alluvial,Maize,5160,5
+Bihar,Alluvial,Millet,4820,5
+Bihar,Alluvial,Cotton,5546,10
+Bihar,Alluvial,Sugarcane,5756,8
+Bihar,Alluvial,Pulses,5181,6
+Bihar,Black,Rice,3702,8
+Bihar,Black,Wheat,5566,9
+Bihar,Black,Maize,3275,9
+Bihar,Black,Millet,3478,9
+Bihar,Black,Cotton,5274,8
+Bihar,Black,Sugarcane,3021,10
+Bihar,Black,Pulses,2735,7
+Bihar,Red,Rice,4425,7
+Bihar,Red,Wheat,5630,8
+Bihar,Red,Maize,3072,7
+Bihar,Red,Millet,5301,10
+Bihar,Red,Cotton,4592,10
+Bihar,Red,Sugarcane,4589,5
+Bihar,Red,Pulses,5236,6
+Bihar,Laterite,Rice,5813,10
+Bihar,Laterite,Wheat,4351,7
+Bihar,Laterite,Maize,4725,7
+Bihar,Laterite,Millet,2769,10
+Bihar,Laterite,Cotton,3187,10
+Bihar,Laterite,Sugarcane,4901,10
+Bihar,Laterite,Pulses,3557,6
+Bihar,Sandy,Rice,3188,6
+Bihar,Sandy,Wheat,2341,10
+Bihar,Sandy,Maize,4158,6
+Bihar,Sandy,Millet,3426,10
+Bihar,Sandy,Cotton,4105,7
+Bihar,Sandy,Sugarcane,5614,10
+Bihar,Sandy,Pulses,2648,5
+Bihar,Clay,Rice,4041,6
+Bihar,Clay,Wheat,3715,6
+Bihar,Clay,Maize,2809,9
+Bihar,Clay,Millet,2011,7
+Bihar,Clay,Cotton,3782,10
+Bihar,Clay,Sugarcane,4613,5
+Bihar,Clay,Pulses,3567,5
+Chhattisgarh,Alluvial,Rice,5818,9
+Chhattisgarh,Alluvial,Wheat,2506,8
+Chhattisgarh,Alluvial,Maize,2241,7
+Chhattisgarh,Alluvial,Millet,2510,5
+Chhattisgarh,Alluvial,Cotton,3405,7
+Chhattisgarh,Alluvial,Sugarcane,3073,7
+Chhattisgarh,Alluvial,Pulses,2959,10
+Chhattisgarh,Black,Rice,3753,6
+Chhattisgarh,Black,Wheat,4557,9
+Chhattisgarh,Black,Maize,5040,5
+Chhattisgarh,Black,Millet,5963,9
+Chhattisgarh,Black,Cotton,5782,6
+Chhattisgarh,Black,Sugarcane,2160,9
+Chhattisgarh,Black,Pulses,4968,6
+Chhattisgarh,Red,Rice,4093,9
+Chhattisgarh,Red,Wheat,2218,8
+Chhattisgarh,Red,Maize,3511,9
+Chhattisgarh,Red,Millet,2006,9
+Chhattisgarh,Red,Cotton,3604,7
+Chhattisgarh,Red,Sugarcane,3850,7
+Chhattisgarh,Red,Pulses,5085,6
+Chhattisgarh,Laterite,Rice,5125,10
+Chhattisgarh,Laterite,Wheat,2385,9
+Chhattisgarh,Laterite,Maize,2084,6
+Chhattisgarh,Laterite,Millet,4718,9
+Chhattisgarh,Laterite,Cotton,4688,8
+Chhattisgarh,Laterite,Sugarcane,3261,9
+Chhattisgarh,Laterite,Pulses,2593,5
+Chhattisgarh,Sandy,Rice,3115,10
+Chhattisgarh,Sandy,Wheat,4255,7
+Chhattisgarh,Sandy,Maize,5569,9
+Chhattisgarh,Sandy,Millet,4774,6
+Chhattisgarh,Sandy,Cotton,2405,5
+Chhattisgarh,Sandy,Sugarcane,3780,5
+Chhattisgarh,Sandy,Pulses,5756,7
+Chhattisgarh,Clay,Rice,5366,6
+Chhattisgarh,Clay,Wheat,2918,5
+Chhattisgarh,Clay,Maize,3679,7
+Chhattisgarh,Clay,Millet,4940,9
+Chhattisgarh,Clay,Cotton,3123,9
+Chhattisgarh,Clay,Sugarcane,3604,10
+Chhattisgarh,Clay,Pulses,3546,7
+Goa,Alluvial,Rice,4270,6
+Goa,Alluvial,Wheat,2988,10
+Goa,Alluvial,Maize,5070,6
+Goa,Alluvial,Millet,5267,5
+Goa,Alluvial,Cotton,5125,6
+Goa,Alluvial,Sugarcane,4811,5
+Goa,Alluvial,Pulses,5416,6
+Goa,Black,Rice,2616,6
+Goa,Black,Wheat,4707,8
+Goa,Black,Maize,3366,6
+Goa,Black,Millet,5544,9
+Goa,Black,Cotton,4387,8
+Goa,Black,Sugarcane,5395,8
+Goa,Black,Pulses,2952,10
+Goa,Red,Rice,5858,8
+Goa,Red,Wheat,2070,8
+Goa,Red,Maize,2296,6
+Goa,Red,Millet,2326,6
+Goa,Red,Cotton,5495,6
+Goa,Red,Sugarcane,5726,8
+Goa,Red,Pulses,5886,6
+Goa,Laterite,Rice,4969,5
+Goa,Laterite,Wheat,4272,8
+Goa,Laterite,Maize,4322,8
+Goa,Laterite,Millet,3542,10
+Goa,Laterite,Cotton,3115,5
+Goa,Laterite,Sugarcane,5059,6
+Goa,Laterite,Pulses,4630,8
+Goa,Sandy,Rice,4407,10
+Goa,Sandy,Wheat,5605,7
+Goa,Sandy,Maize,5557,6
+Goa,Sandy,Millet,3513,5
+Goa,Sandy,Cotton,5578,6
+Goa,Sandy,Sugarcane,2552,8
+Goa,Sandy,Pulses,3235,5
+Goa,Clay,Rice,3765,5
+Goa,Clay,Wheat,2981,6
+Goa,Clay,Maize,4055,7
+Goa,Clay,Millet,5509,6
+Goa,Clay,Cotton,3497,5
+Goa,Clay,Sugarcane,3064,8
+Goa,Clay,Pulses,4850,5
+Gujarat,Alluvial,Rice,3100,6
+Gujarat,Alluvial,Wheat,4146,8
+Gujarat,Alluvial,Maize,5484,8
+Gujarat,Alluvial,Millet,5243,8
+Gujarat,Alluvial,Cotton,2627,10
+Gujarat,Alluvial,Sugarcane,4495,8
+Gujarat,Alluvial,Pulses,2005,10
+Gujarat,Black,Rice,5628,8
+Gujarat,Black,Wheat,5741,8
+Gujarat,Black,Maize,3712,8
+Gujarat,Black,Millet,3292,10
+Gujarat,Black,Cotton,2538,9
+Gujarat,Black,Sugarcane,2680,7
+Gujarat,Black,Pulses,2509,10
+Gujarat,Red,Rice,3189,6
+Gujarat,Red,Wheat,4248,5
+Gujarat,Red,Maize,2411,8
+Gujarat,Red,Millet,3652,8
+Gujarat,Red,Cotton,3500,10
+Gujarat,Red,Sugarcane,2719,9
+Gujarat,Red,Pulses,5517,10
+Gujarat,Laterite,Rice,5244,9
+Gujarat,Laterite,Wheat,3129,8
+Gujarat,Laterite,Maize,2627,8
+Gujarat,Laterite,Millet,2153,6
+Gujarat,Laterite,Cotton,5615,8
+Gujarat,Laterite,Sugarcane,2241,8
+Gujarat,Laterite,Pulses,3842,8
+Gujarat,Sandy,Rice,5625,8
+Gujarat,Sandy,Wheat,3890,7
+Gujarat,Sandy,Maize,5568,5
+Gujarat,Sandy,Millet,4145,5
+Gujarat,Sandy,Cotton,5181,10
+Gujarat,Sandy,Sugarcane,3375,5
+Gujarat,Sandy,Pulses,5241,5
+Gujarat,Clay,Rice,2733,5
+Gujarat,Clay,Wheat,3781,10
+Gujarat,Clay,Maize,3980,5
+Gujarat,Clay,Millet,4503,6
+Gujarat,Clay,Cotton,3231,5
+Gujarat,Clay,Sugarcane,4126,7
+Gujarat,Clay,Pulses,3555,8
+Haryana,Alluvial,Rice,2680,6
+Haryana,Alluvial,Wheat,5731,9
+Haryana,Alluvial,Maize,2107,7
+Haryana,Alluvial,Millet,4520,8
+Haryana,Alluvial,Cotton,5631,7
+Haryana,Alluvial,Sugarcane,5575,5
+Haryana,Alluvial,Pulses,3156,6
+Haryana,Black,Rice,2279,8
+Haryana,Black,Wheat,2483,9
+Haryana,Black,Maize,4039,7
+Haryana,Black,Millet,2345,8
+Haryana,Black,Cotton,5554,8
+Haryana,Black,Sugarcane,4651,9
+Haryana,Black,Pulses,4890,9
+Haryana,Red,Rice,4932,6
+Haryana,Red,Wheat,2853,8
+Haryana,Red,Maize,2741,7
+Haryana,Red,Millet,5177,10
+Haryana,Red,Cotton,3851,8
+Haryana,Red,Sugarcane,2665,8
+Haryana,Red,Pulses,4660,10
+Haryana,Laterite,Rice,3647,5
+Haryana,Laterite,Wheat,3118,6
+Haryana,Laterite,Maize,4475,6
+Haryana,Laterite,Millet,2267,5
+Haryana,Laterite,Cotton,3288,6
+Haryana,Laterite,Sugarcane,4341,10
+Haryana,Laterite,Pulses,4477,9
+Haryana,Sandy,Rice,5095,8
+Haryana,Sandy,Wheat,4209,7
+Haryana,Sandy,Maize,3922,5
+Haryana,Sandy,Millet,3129,6
+Haryana,Sandy,Cotton,4635,6
+Haryana,Sandy,Sugarcane,3285,7
+Haryana,Sandy,Pulses,2139,5
+Haryana,Clay,Rice,4824,8
+Haryana,Clay,Wheat,5247,7
+Haryana,Clay,Maize,4014,6
+Haryana,Clay,Millet,4098,8
+Haryana,Clay,Cotton,2956,6
+Haryana,Clay,Sugarcane,2018,8
+Haryana,Clay,Pulses,5995,8
+Himachal Pradesh,Alluvial,Rice,5090,7
+Himachal Pradesh,Alluvial,Wheat,3271,6
+Himachal Pradesh,Alluvial,Maize,2402,7
+Himachal Pradesh,Alluvial,Millet,3814,5
+Himachal Pradesh,Alluvial,Cotton,2315,9
+Himachal Pradesh,Alluvial,Sugarcane,2090,8
+Himachal Pradesh,Alluvial,Pulses,3036,6
+Himachal Pradesh,Black,Rice,3675,9
+Himachal Pradesh,Black,Wheat,2233,6
+Himachal Pradesh,Black,Maize,3222,6
+Himachal Pradesh,Black,Millet,4393,5
+Himachal Pradesh,Black,Cotton,3717,7
+Himachal Pradesh,Black,Sugarcane,2704,10
+Himachal Pradesh,Black,Pulses,4171,9
+Himachal Pradesh,Red,Rice,2617,7
+Himachal Pradesh,Red,Wheat,4911,5
+Himachal Pradesh,Red,Maize,4759,7
+Himachal Pradesh,Red,Millet,5181,9
+Himachal Pradesh,Red,Cotton,4785,7
+Himachal Pradesh,Red,Sugarcane,4727,6
+Himachal Pradesh,Red,Pulses,4156,8
+Himachal Pradesh,Laterite,Rice,4141,10
+Himachal Pradesh,Laterite,Wheat,5487,5
+Himachal Pradesh,Laterite,Maize,2821,9
+Himachal Pradesh,Laterite,Millet,2440,7
+Himachal Pradesh,Laterite,Cotton,2392,5
+Himachal Pradesh,Laterite,Sugarcane,3183,10
+Himachal Pradesh,Laterite,Pulses,2269,10
+Himachal Pradesh,Sandy,Rice,4071,7
+Himachal Pradesh,Sandy,Wheat,4611,7
+Himachal Pradesh,Sandy,Maize,3102,6
+Himachal Pradesh,Sandy,Millet,3769,6
+Himachal Pradesh,Sandy,Cotton,2781,9
+Himachal Pradesh,Sandy,Sugarcane,5897,5
+Himachal Pradesh,Sandy,Pulses,2473,7
+Himachal Pradesh,Clay,Rice,5236,9
+Himachal Pradesh,Clay,Wheat,3541,5
+Himachal Pradesh,Clay,Maize,3475,10
+Himachal Pradesh,Clay,Millet,5337,10
+Himachal Pradesh,Clay,Cotton,4798,5
+Himachal Pradesh,Clay,Sugarcane,4833,7
+Himachal Pradesh,Clay,Pulses,3434,9
+Jharkhand,Alluvial,Rice,4637,10
+Jharkhand,Alluvial,Wheat,4141,10
+Jharkhand,Alluvial,Maize,2741,8
+Jharkhand,Alluvial,Millet,5159,10
+Jharkhand,Alluvial,Cotton,3543,5
+Jharkhand,Alluvial,Sugarcane,5187,9
+Jharkhand,Alluvial,Pulses,3398,7
+Jharkhand,Black,Rice,3202,7
+Jharkhand,Black,Wheat,4287,7
+Jharkhand,Black,Maize,5162,5
+Jharkhand,Black,Millet,5452,6
+Jharkhand,Black,Cotton,3900,8
+Jharkhand,Black,Sugarcane,4252,9
+Jharkhand,Black,Pulses,4257,9
+Jharkhand,Red,Rice,5804,10
+Jharkhand,Red,Wheat,5979,9
+Jharkhand,Red,Maize,2369,10
+Jharkhand,Red,Millet,5421,5
+Jharkhand,Red,Cotton,2549,8
+Jharkhand,Red,Sugarcane,2360,6
+Jharkhand,Red,Pulses,5639,7
+Jharkhand,Laterite,Rice,5348,8
+Jharkhand,Laterite,Wheat,3081,10
+Jharkhand,Laterite,Maize,4282,6
+Jharkhand,Laterite,Millet,3537,10
+Jharkhand,Laterite,Cotton,2707,8
+Jharkhand,Laterite,Sugarcane,3164,10
+Jharkhand,Laterite,Pulses,5544,8
+Jharkhand,Sandy,Rice,3715,7
+Jharkhand,Sandy,Wheat,2370,5
+Jharkhand,Sandy,Maize,5085,6
+Jharkhand,Sandy,Millet,5823,6
+Jharkhand,Sandy,Cotton,3303,7
+Jharkhand,Sandy,Sugarcane,3613,10
+Jharkhand,Sandy,Pulses,5110,10
+Jharkhand,Clay,Rice,2826,9
+Jharkhand,Clay,Wheat,5982,5
+Jharkhand,Clay,Maize,5599,7
+Jharkhand,Clay,Millet,5664,8
+Jharkhand,Clay,Cotton,3532,10
+Jharkhand,Clay,Sugarcane,5542,8
+Jharkhand,Clay,Pulses,3306,5
+Karnataka,Alluvial,Rice,2041,7
+Karnataka,Alluvial,Wheat,5614,6
+Karnataka,Alluvial,Maize,5722,6
+Karnataka,Alluvial,Millet,5342,10
+Karnataka,Alluvial,Cotton,3145,8
+Karnataka,Alluvial,Sugarcane,2811,6
+Karnataka,Alluvial,Pulses,4016,5
+Karnataka,Black,Rice,3505,10
+Karnataka,Black,Wheat,2441,6
+Karnataka,Black,Maize,2490,5
+Karnataka,Black,Millet,2868,10
+Karnataka,Black,Cotton,2503,7
+Karnataka,Black,Sugarcane,2623,9
+Karnataka,Black,Pulses,5938,5
+Karnataka,Red,Rice,3727,10
+Karnataka,Red,Wheat,4390,8
+Karnataka,Red,Maize,4796,9
+Karnataka,Red,Millet,5183,6
+Karnataka,Red,Cotton,2023,7
+Karnataka,Red,Sugarcane,2122,6
+Karnataka,Red,Pulses,3660,8
+Karnataka,Laterite,Rice,2038,6
+Karnataka,Laterite,Wheat,2010,9
+Karnataka,Laterite,Maize,3800,10
+Karnataka,Laterite,Millet,2264,7
+Karnataka,Laterite,Cotton,4860,7
+Karnataka,Laterite,Sugarcane,5891,7
+Karnataka,Laterite,Pulses,5900,9
+Karnataka,Sandy,Rice,3386,9
+Karnataka,Sandy,Wheat,4732,6
+Karnataka,Sandy,Maize,3867,5
+Karnataka,Sandy,Millet,3539,8
+Karnataka,Sandy,Cotton,2695,9
+Karnataka,Sandy,Sugarcane,4943,6
+Karnataka,Sandy,Pulses,2971,5
+Karnataka,Clay,Rice,2299,7
+Karnataka,Clay,Wheat,3515,10
+Karnataka,Clay,Maize,5394,5
+Karnataka,Clay,Millet,3293,8
+Karnataka,Clay,Cotton,2258,7
+Karnataka,Clay,Sugarcane,2176,9
+Karnataka,Clay,Pulses,5168,5
+Kerala,Alluvial,Rice,3472,10
+Kerala,Alluvial,Wheat,5840,8
+Kerala,Alluvial,Maize,3587,9
+Kerala,Alluvial,Millet,3154,10
+Kerala,Alluvial,Cotton,4630,8
+Kerala,Alluvial,Sugarcane,3569,6
+Kerala,Alluvial,Pulses,5822,8
+Kerala,Black,Rice,4774,5
+Kerala,Black,Wheat,3390,8
+Kerala,Black,Maize,3806,5
+Kerala,Black,Millet,4648,7
+Kerala,Black,Cotton,4843,10
+Kerala,Black,Sugarcane,3278,10
+Kerala,Black,Pulses,3693,9
+Kerala,Red,Rice,2129,7
+Kerala,Red,Wheat,4007,9
+Kerala,Red,Maize,4257,10
+Kerala,Red,Millet,4331,5
+Kerala,Red,Cotton,2093,7
+Kerala,Red,Sugarcane,4758,9
+Kerala,Red,Pulses,3299,8
+Kerala,Laterite,Rice,2163,9
+Kerala,Laterite,Wheat,3411,6
+Kerala,Laterite,Maize,4619,5
+Kerala,Laterite,Millet,2053,9
+Kerala,Laterite,Cotton,4133,10
+Kerala,Laterite,Sugarcane,2352,10
+Kerala,Laterite,Pulses,5511,6
+Kerala,Sandy,Rice,3357,7
+Kerala,Sandy,Wheat,4439,7
+Kerala,Sandy,Maize,2413,5
+Kerala,Sandy,Millet,4880,7
+Kerala,Sandy,Cotton,5412,10
+Kerala,Sandy,Sugarcane,4424,7
+Kerala,Sandy,Pulses,4659,9
+Kerala,Clay,Rice,5081,7
+Kerala,Clay,Wheat,5870,10
+Kerala,Clay,Maize,4149,9
+Kerala,Clay,Millet,3224,7
+Kerala,Clay,Cotton,2388,9
+Kerala,Clay,Sugarcane,4796,7
+Kerala,Clay,Pulses,4188,8
+Madhya Pradesh,Alluvial,Rice,3440,7
+Madhya Pradesh,Alluvial,Wheat,5343,7
+Madhya Pradesh,Alluvial,Maize,5644,10
+Madhya Pradesh,Alluvial,Millet,3561,5
+Madhya Pradesh,Alluvial,Cotton,5683,5
+Madhya Pradesh,Alluvial,Sugarcane,3800,9
+Madhya Pradesh,Alluvial,Pulses,2863,5
+Madhya Pradesh,Black,Rice,2976,9
+Madhya Pradesh,Black,Wheat,3775,6
+Madhya Pradesh,Black,Maize,3061,10
+Madhya Pradesh,Black,Millet,2325,9
+Madhya Pradesh,Black,Cotton,2524,9
+Madhya Pradesh,Black,Sugarcane,4089,8
+Madhya Pradesh,Black,Pulses,2300,6
+Madhya Pradesh,Red,Rice,3117,9
+Madhya Pradesh,Red,Wheat,5332,7
+Madhya Pradesh,Red,Maize,5807,8
+Madhya Pradesh,Red,Millet,2362,6
+Madhya Pradesh,Red,Cotton,2633,10
+Madhya Pradesh,Red,Sugarcane,2778,5
+Madhya Pradesh,Red,Pulses,3108,5
+Madhya Pradesh,Laterite,Rice,2843,6
+Madhya Pradesh,Laterite,Wheat,4242,7
+Madhya Pradesh,Laterite,Maize,5044,8
+Madhya Pradesh,Laterite,Millet,4981,9
+Madhya Pradesh,Laterite,Cotton,4300,7
+Madhya Pradesh,Laterite,Sugarcane,4622,9
+Madhya Pradesh,Laterite,Pulses,3020,9
+Madhya Pradesh,Sandy,Rice,2553,8
+Madhya Pradesh,Sandy,Wheat,3289,9
+Madhya Pradesh,Sandy,Maize,3336,9
+Madhya Pradesh,Sandy,Millet,3496,9
+Madhya Pradesh,Sandy,Cotton,3488,7
+Madhya Pradesh,Sandy,Sugarcane,4354,6
+Madhya Pradesh,Sandy,Pulses,4237,10
+Madhya Pradesh,Clay,Rice,4874,8
+Madhya Pradesh,Clay,Wheat,3187,10
+Madhya Pradesh,Clay,Maize,4970,6
+Madhya Pradesh,Clay,Millet,4770,7
+Madhya Pradesh,Clay,Cotton,3734,6
+Madhya Pradesh,Clay,Sugarcane,4650,9
+Madhya Pradesh,Clay,Pulses,5536,7
+Maharashtra,Alluvial,Rice,3438,9
+Maharashtra,Alluvial,Wheat,5781,6
+Maharashtra,Alluvial,Maize,2746,6
+Maharashtra,Alluvial,Millet,5885,9
+Maharashtra,Alluvial,Cotton,4106,9
+Maharashtra,Alluvial,Sugarcane,2394,6
+Maharashtra,Alluvial,Pulses,2993,8
+Maharashtra,Black,Rice,3407,8
+Maharashtra,Black,Wheat,3345,9
+Maharashtra,Black,Maize,3786,5
+Maharashtra,Black,Millet,3773,6
+Maharashtra,Black,Cotton,5475,9
+Maharashtra,Black,Sugarcane,2784,10
+Maharashtra,Black,Pulses,3939,9
+Maharashtra,Red,Rice,5635,7
+Maharashtra,Red,Wheat,2800,5
+Maharashtra,Red,Maize,2952,9
+Maharashtra,Red,Millet,3065,7
+Maharashtra,Red,Cotton,3217,6
+Maharashtra,Red,Sugarcane,5785,5
+Maharashtra,Red,Pulses,5281,5
+Maharashtra,Laterite,Rice,2437,7
+Maharashtra,Laterite,Wheat,4654,7
+Maharashtra,Laterite,Maize,5998,10
+Maharashtra,Laterite,Millet,5185,5
+Maharashtra,Laterite,Cotton,5848,9
+Maharashtra,Laterite,Sugarcane,3887,7
+Maharashtra,Laterite,Pulses,5692,6
+Maharashtra,Sandy,Rice,3594,8
+Maharashtra,Sandy,Wheat,5178,7
+Maharashtra,Sandy,Maize,5727,8
+Maharashtra,Sandy,Millet,3321,10
+Maharashtra,Sandy,Cotton,2970,8
+Maharashtra,Sandy,Sugarcane,2460,9
+Maharashtra,Sandy,Pulses,4649,8
+Maharashtra,Clay,Rice,5748,7
+Maharashtra,Clay,Wheat,2986,9
+Maharashtra,Clay,Maize,5373,8
+Maharashtra,Clay,Millet,3347,9
+Maharashtra,Clay,Cotton,4556,9
+Maharashtra,Clay,Sugarcane,3778,6
+Maharashtra,Clay,Pulses,4227,7
+Manipur,Alluvial,Rice,3190,5
+Manipur,Alluvial,Wheat,4222,7
+Manipur,Alluvial,Maize,3465,9
+Manipur,Alluvial,Millet,5478,6
+Manipur,Alluvial,Cotton,4055,10
+Manipur,Alluvial,Sugarcane,5138,9
+Manipur,Alluvial,Pulses,3498,6
+Manipur,Black,Rice,4272,7
+Manipur,Black,Wheat,5203,5
+Manipur,Black,Maize,2424,6
+Manipur,Black,Millet,5123,9
+Manipur,Black,Cotton,3442,5
+Manipur,Black,Sugarcane,5048,5
+Manipur,Black,Pulses,3597,8
+Manipur,Red,Rice,5373,8
+Manipur,Red,Wheat,4438,9
+Manipur,Red,Maize,2906,8
+Manipur,Red,Millet,3125,5
+Manipur,Red,Cotton,2945,7
+Manipur,Red,Sugarcane,5329,8
+Manipur,Red,Pulses,4703,6
+Manipur,Laterite,Rice,4592,10
+Manipur,Laterite,Wheat,4349,7
+Manipur,Laterite,Maize,3174,6
+Manipur,Laterite,Millet,4003,8
+Manipur,Laterite,Cotton,3586,7
+Manipur,Laterite,Sugarcane,4573,10
+Manipur,Laterite,Pulses,3401,8
+Manipur,Sandy,Rice,2743,7
+Manipur,Sandy,Wheat,5013,10
+Manipur,Sandy,Maize,5223,5
+Manipur,Sandy,Millet,2211,10
+Manipur,Sandy,Cotton,2853,10
+Manipur,Sandy,Sugarcane,4407,10
+Manipur,Sandy,Pulses,4258,5
+Manipur,Clay,Rice,4836,7
+Manipur,Clay,Wheat,4039,8
+Manipur,Clay,Maize,5322,5
+Manipur,Clay,Millet,4588,9
+Manipur,Clay,Cotton,5071,5
+Manipur,Clay,Sugarcane,2135,7
+Manipur,Clay,Pulses,5355,10
+Meghalaya,Alluvial,Rice,4673,7
+Meghalaya,Alluvial,Wheat,4220,10
+Meghalaya,Alluvial,Maize,4960,10
+Meghalaya,Alluvial,Millet,3783,9
+Meghalaya,Alluvial,Cotton,5555,6
+Meghalaya,Alluvial,Sugarcane,3516,6
+Meghalaya,Alluvial,Pulses,4048,5
+Meghalaya,Black,Rice,5257,8
+Meghalaya,Black,Wheat,2891,10
+Meghalaya,Black,Maize,4422,10
+Meghalaya,Black,Millet,3619,7
+Meghalaya,Black,Cotton,5332,10
+Meghalaya,Black,Sugarcane,4227,9
+Meghalaya,Black,Pulses,2095,9
+Meghalaya,Red,Rice,5765,9
+Meghalaya,Red,Wheat,2217,9
+Meghalaya,Red,Maize,2390,8
+Meghalaya,Red,Millet,4067,10
+Meghalaya,Red,Cotton,5506,6
+Meghalaya,Red,Sugarcane,4002,10
+Meghalaya,Red,Pulses,4143,5
+Meghalaya,Laterite,Rice,3432,5
+Meghalaya,Laterite,Wheat,5597,10
+Meghalaya,Laterite,Maize,3831,8
+Meghalaya,Laterite,Millet,2984,9
+Meghalaya,Laterite,Cotton,3946,8
+Meghalaya,Laterite,Sugarcane,4355,5
+Meghalaya,Laterite,Pulses,2187,7
+Meghalaya,Sandy,Rice,3134,5
+Meghalaya,Sandy,Wheat,3057,10
+Meghalaya,Sandy,Maize,3905,8
+Meghalaya,Sandy,Millet,5619,7
+Meghalaya,Sandy,Cotton,2557,7
+Meghalaya,Sandy,Sugarcane,3265,8
+Meghalaya,Sandy,Pulses,3303,5
+Meghalaya,Clay,Rice,2408,8
+Meghalaya,Clay,Wheat,5362,10
+Meghalaya,Clay,Maize,3530,10
+Meghalaya,Clay,Millet,5843,5
+Meghalaya,Clay,Cotton,5007,5
+Meghalaya,Clay,Sugarcane,2003,7
+Meghalaya,Clay,Pulses,4551,5
+Mizoram,Alluvial,Rice,5838,10
+Mizoram,Alluvial,Wheat,5186,5
+Mizoram,Alluvial,Maize,4097,9
+Mizoram,Alluvial,Millet,5737,9
+Mizoram,Alluvial,Cotton,4083,6
+Mizoram,Alluvial,Sugarcane,5109,8
+Mizoram,Alluvial,Pulses,2368,9
+Mizoram,Black,Rice,4101,7
+Mizoram,Black,Wheat,5486,10
+Mizoram,Black,Maize,2829,7
+Mizoram,Black,Millet,4501,10
+Mizoram,Black,Cotton,4174,5
+Mizoram,Black,Sugarcane,4701,10
+Mizoram,Black,Pulses,4639,5
+Mizoram,Red,Rice,2247,5
+Mizoram,Red,Wheat,2015,5
+Mizoram,Red,Maize,4719,10
+Mizoram,Red,Millet,2260,7
+Mizoram,Red,Cotton,5230,6
+Mizoram,Red,Sugarcane,4255,10
+Mizoram,Red,Pulses,4011,6
+Mizoram,Laterite,Rice,2277,10
+Mizoram,Laterite,Wheat,2418,7
+Mizoram,Laterite,Maize,4277,10
+Mizoram,Laterite,Millet,5147,6
+Mizoram,Laterite,Cotton,2518,8
+Mizoram,Laterite,Sugarcane,2102,6
+Mizoram,Laterite,Pulses,4704,5
+Mizoram,Sandy,Rice,4227,8
+Mizoram,Sandy,Wheat,4326,9
+Mizoram,Sandy,Maize,3912,6
+Mizoram,Sandy,Millet,5684,7
+Mizoram,Sandy,Cotton,5928,6
+Mizoram,Sandy,Sugarcane,2961,5
+Mizoram,Sandy,Pulses,5016,8
+Mizoram,Clay,Rice,5894,6
+Mizoram,Clay,Wheat,5984,9
+Mizoram,Clay,Maize,3830,10
+Mizoram,Clay,Millet,5169,9
+Mizoram,Clay,Cotton,4184,9
+Mizoram,Clay,Sugarcane,5386,8
+Mizoram,Clay,Pulses,5436,10
+Nagaland,Alluvial,Rice,2431,8
+Nagaland,Alluvial,Wheat,2501,8
+Nagaland,Alluvial,Maize,5662,9
+Nagaland,Alluvial,Millet,5668,5
+Nagaland,Alluvial,Cotton,5638,7
+Nagaland,Alluvial,Sugarcane,4830,9
+Nagaland,Alluvial,Pulses,2894,10
+Nagaland,Black,Rice,5235,9
+Nagaland,Black,Wheat,4668,7
+Nagaland,Black,Maize,4165,9
+Nagaland,Black,Millet,3630,8
+Nagaland,Black,Cotton,3559,10
+Nagaland,Black,Sugarcane,3196,6
+Nagaland,Black,Pulses,4692,10
+Nagaland,Red,Rice,2587,8
+Nagaland,Red,Wheat,5520,9
+Nagaland,Red,Maize,3359,8
+Nagaland,Red,Millet,5070,8
+Nagaland,Red,Cotton,2484,9
+Nagaland,Red,Sugarcane,4499,10
+Nagaland,Red,Pulses,4608,9
+Nagaland,Laterite,Rice,4668,5
+Nagaland,Laterite,Wheat,2378,10
+Nagaland,Laterite,Maize,2086,9
+Nagaland,Laterite,Millet,3703,7
+Nagaland,Laterite,Cotton,4032,9
+Nagaland,Laterite,Sugarcane,4970,7
+Nagaland,Laterite,Pulses,4591,6
+Nagaland,Sandy,Rice,4930,9
+Nagaland,Sandy,Wheat,5426,7
+Nagaland,Sandy,Maize,4919,9
+Nagaland,Sandy,Millet,2113,5
+Nagaland,Sandy,Cotton,5303,8
+Nagaland,Sandy,Sugarcane,2716,7
+Nagaland,Sandy,Pulses,2330,8
+Nagaland,Clay,Rice,3906,8
+Nagaland,Clay,Wheat,3241,10
+Nagaland,Clay,Maize,2528,6
+Nagaland,Clay,Millet,4634,9
+Nagaland,Clay,Cotton,4100,8
+Nagaland,Clay,Sugarcane,3265,7
+Nagaland,Clay,Pulses,2561,5
+Odisha,Alluvial,Rice,2836,8
+Odisha,Alluvial,Wheat,4316,8
+Odisha,Alluvial,Maize,5157,9
+Odisha,Alluvial,Millet,5705,9
+Odisha,Alluvial,Cotton,3504,9
+Odisha,Alluvial,Sugarcane,3425,5
+Odisha,Alluvial,Pulses,4908,8
+Odisha,Black,Rice,4578,6
+Odisha,Black,Wheat,3955,9
+Odisha,Black,Maize,4605,8
+Odisha,Black,Millet,3527,10
+Odisha,Black,Cotton,3850,10
+Odisha,Black,Sugarcane,2831,6
+Odisha,Black,Pulses,5347,5
+Odisha,Red,Rice,3707,10
+Odisha,Red,Wheat,5968,8
+Odisha,Red,Maize,2431,8
+Odisha,Red,Millet,4138,9
+Odisha,Red,Cotton,4852,9
+Odisha,Red,Sugarcane,5570,6
+Odisha,Red,Pulses,3543,8
+Odisha,Laterite,Rice,4725,6
+Odisha,Laterite,Wheat,3114,9
+Odisha,Laterite,Maize,5056,5
+Odisha,Laterite,Millet,3414,7
+Odisha,Laterite,Cotton,2568,5
+Odisha,Laterite,Sugarcane,3938,10
+Odisha,Laterite,Pulses,2406,5
+Odisha,Sandy,Rice,5272,6
+Odisha,Sandy,Wheat,3002,8
+Odisha,Sandy,Maize,3942,6
+Odisha,Sandy,Millet,5317,6
+Odisha,Sandy,Cotton,3479,5
+Odisha,Sandy,Sugarcane,5836,5
+Odisha,Sandy,Pulses,3946,9
+Odisha,Clay,Rice,5508,9
+Odisha,Clay,Wheat,4283,5
+Odisha,Clay,Maize,2174,6
+Odisha,Clay,Millet,5741,6
+Odisha,Clay,Cotton,5375,5
+Odisha,Clay,Sugarcane,3527,7
+Odisha,Clay,Pulses,3754,5
+Punjab,Alluvial,Rice,5186,5
+Punjab,Alluvial,Wheat,3391,5
+Punjab,Alluvial,Maize,5894,7
+Punjab,Alluvial,Millet,2356,8
+Punjab,Alluvial,Cotton,2485,10
+Punjab,Alluvial,Sugarcane,3358,7
+Punjab,Alluvial,Pulses,4695,10
+Punjab,Black,Rice,5760,10
+Punjab,Black,Wheat,5281,6
+Punjab,Black,Maize,2915,8
+Punjab,Black,Millet,3839,7
+Punjab,Black,Cotton,4135,5
+Punjab,Black,Sugarcane,3245,9
+Punjab,Black,Pulses,5774,9
+Punjab,Red,Rice,2516,10
+Punjab,Red,Wheat,2246,5
+Punjab,Red,Maize,2117,10
+Punjab,Red,Millet,5069,10
+Punjab,Red,Cotton,2238,10
+Punjab,Red,Sugarcane,4664,6
+Punjab,Red,Pulses,4432,6
+Punjab,Laterite,Rice,4045,10
+Punjab,Laterite,Wheat,4022,7
+Punjab,Laterite,Maize,5040,10
+Punjab,Laterite,Millet,4342,10
+Punjab,Laterite,Cotton,3831,6
+Punjab,Laterite,Sugarcane,3965,10
+Punjab,Laterite,Pulses,2099,7
+Punjab,Sandy,Rice,4014,7
+Punjab,Sandy,Wheat,2133,10
+Punjab,Sandy,Maize,4612,10
+Punjab,Sandy,Millet,4005,6
+Punjab,Sandy,Cotton,4629,10
+Punjab,Sandy,Sugarcane,4513,8
+Punjab,Sandy,Pulses,5046,8
+Punjab,Clay,Rice,3388,6
+Punjab,Clay,Wheat,3916,10
+Punjab,Clay,Maize,4596,8
+Punjab,Clay,Millet,5872,8
+Punjab,Clay,Cotton,2752,10
+Punjab,Clay,Sugarcane,3316,9
+Punjab,Clay,Pulses,3619,6
+Rajasthan,Alluvial,Rice,4684,8
+Rajasthan,Alluvial,Wheat,2311,9
+Rajasthan,Alluvial,Maize,2846,9
+Rajasthan,Alluvial,Millet,2038,6
+Rajasthan,Alluvial,Cotton,4955,8
+Rajasthan,Alluvial,Sugarcane,2979,7
+Rajasthan,Alluvial,Pulses,5249,10
+Rajasthan,Black,Rice,5302,8
+Rajasthan,Black,Wheat,5782,7
+Rajasthan,Black,Maize,4204,8
+Rajasthan,Black,Millet,3389,9
+Rajasthan,Black,Cotton,2071,6
+Rajasthan,Black,Sugarcane,2205,6
+Rajasthan,Black,Pulses,3624,7
+Rajasthan,Red,Rice,2244,7
+Rajasthan,Red,Wheat,3949,5
+Rajasthan,Red,Maize,5804,9
+Rajasthan,Red,Millet,3673,6
+Rajasthan,Red,Cotton,3466,8
+Rajasthan,Red,Sugarcane,4411,9
+Rajasthan,Red,Pulses,3880,8
+Rajasthan,Laterite,Rice,2752,10
+Rajasthan,Laterite,Wheat,5465,5
+Rajasthan,Laterite,Maize,4221,8
+Rajasthan,Laterite,Millet,4833,10
+Rajasthan,Laterite,Cotton,5668,10
+Rajasthan,Laterite,Sugarcane,3003,10
+Rajasthan,Laterite,Pulses,4189,9
+Rajasthan,Sandy,Rice,4603,10
+Rajasthan,Sandy,Wheat,4883,10
+Rajasthan,Sandy,Maize,2572,5
+Rajasthan,Sandy,Millet,3862,10
+Rajasthan,Sandy,Cotton,3564,10
+Rajasthan,Sandy,Sugarcane,3922,8
+Rajasthan,Sandy,Pulses,3507,7
+Rajasthan,Clay,Rice,4619,8
+Rajasthan,Clay,Wheat,4064,7
+Rajasthan,Clay,Maize,4692,10
+Rajasthan,Clay,Millet,2398,6
+Rajasthan,Clay,Cotton,5036,10
+Rajasthan,Clay,Sugarcane,4034,9
+Rajasthan,Clay,Pulses,4533,5
+Sikkim,Alluvial,Rice,3959,10
+Sikkim,Alluvial,Wheat,4545,9
+Sikkim,Alluvial,Maize,4833,5
+Sikkim,Alluvial,Millet,4128,8
+Sikkim,Alluvial,Cotton,2018,8
+Sikkim,Alluvial,Sugarcane,2185,10
+Sikkim,Alluvial,Pulses,3611,10
+Sikkim,Black,Rice,3572,6
+Sikkim,Black,Wheat,5792,7
+Sikkim,Black,Maize,5253,6
+Sikkim,Black,Millet,2181,8
+Sikkim,Black,Cotton,5452,5
+Sikkim,Black,Sugarcane,5674,8
+Sikkim,Black,Pulses,2114,9
+Sikkim,Red,Rice,2547,10
+Sikkim,Red,Wheat,5562,5
+Sikkim,Red,Maize,2770,10
+Sikkim,Red,Millet,5448,7
+Sikkim,Red,Cotton,3283,10
+Sikkim,Red,Sugarcane,4219,9
+Sikkim,Red,Pulses,3801,6
+Sikkim,Laterite,Rice,4079,10
+Sikkim,Laterite,Wheat,5458,5
+Sikkim,Laterite,Maize,5758,6
+Sikkim,Laterite,Millet,4572,6
+Sikkim,Laterite,Cotton,4068,7
+Sikkim,Laterite,Sugarcane,3497,7
+Sikkim,Laterite,Pulses,2294,9
+Sikkim,Sandy,Rice,5576,8
+Sikkim,Sandy,Wheat,4723,8
+Sikkim,Sandy,Maize,4931,7
+Sikkim,Sandy,Millet,3379,6
+Sikkim,Sandy,Cotton,3992,10
+Sikkim,Sandy,Sugarcane,3037,10
+Sikkim,Sandy,Pulses,5942,9
+Sikkim,Clay,Rice,5295,6
+Sikkim,Clay,Wheat,3401,10
+Sikkim,Clay,Maize,5042,6
+Sikkim,Clay,Millet,3405,7
+Sikkim,Clay,Cotton,5424,10
+Sikkim,Clay,Sugarcane,2061,5
+Sikkim,Clay,Pulses,5227,9
+Tamil Nadu,Alluvial,Rice,3708,10
+Tamil Nadu,Alluvial,Wheat,2258,6
+Tamil Nadu,Alluvial,Maize,3557,6
+Tamil Nadu,Alluvial,Millet,5186,6
+Tamil Nadu,Alluvial,Cotton,2431,10
+Tamil Nadu,Alluvial,Sugarcane,2698,7
+Tamil Nadu,Alluvial,Pulses,2557,6
+Tamil Nadu,Black,Rice,2676,7
+Tamil Nadu,Black,Wheat,3772,8
+Tamil Nadu,Black,Maize,2908,9
+Tamil Nadu,Black,Millet,5633,10
+Tamil Nadu,Black,Cotton,5764,7
+Tamil Nadu,Black,Sugarcane,3557,9
+Tamil Nadu,Black,Pulses,4579,10
+Tamil Nadu,Red,Rice,2356,8
+Tamil Nadu,Red,Wheat,3708,8
+Tamil Nadu,Red,Maize,4646,8
+Tamil Nadu,Red,Millet,2718,8
+Tamil Nadu,Red,Cotton,5465,8
+Tamil Nadu,Red,Sugarcane,5230,10
+Tamil Nadu,Red,Pulses,2960,8
+Tamil Nadu,Laterite,Rice,3099,8
+Tamil Nadu,Laterite,Wheat,3812,5
+Tamil Nadu,Laterite,Maize,5846,5
+Tamil Nadu,Laterite,Millet,4838,5
+Tamil Nadu,Laterite,Cotton,5276,6
+Tamil Nadu,Laterite,Sugarcane,5159,6
+Tamil Nadu,Laterite,Pulses,4006,5
+Tamil Nadu,Sandy,Rice,3351,5
+Tamil Nadu,Sandy,Wheat,4939,8
+Tamil Nadu,Sandy,Maize,2968,7
+Tamil Nadu,Sandy,Millet,2985,6
+Tamil Nadu,Sandy,Cotton,5695,8
+Tamil Nadu,Sandy,Sugarcane,5401,10
+Tamil Nadu,Sandy,Pulses,4686,6
+Tamil Nadu,Clay,Rice,2362,10
+Tamil Nadu,Clay,Wheat,4527,6
+Tamil Nadu,Clay,Maize,5620,10
+Tamil Nadu,Clay,Millet,5132,6
+Tamil Nadu,Clay,Cotton,3845,8
+Tamil Nadu,Clay,Sugarcane,4650,8
+Tamil Nadu,Clay,Pulses,5645,7
+Telangana,Alluvial,Rice,2197,7
+Telangana,Alluvial,Wheat,3643,8
+Telangana,Alluvial,Maize,2817,7
+Telangana,Alluvial,Millet,2712,5
+Telangana,Alluvial,Cotton,2625,5
+Telangana,Alluvial,Sugarcane,5602,5
+Telangana,Alluvial,Pulses,4010,10
+Telangana,Black,Rice,4647,8
+Telangana,Black,Wheat,4480,8
+Telangana,Black,Maize,4803,7
+Telangana,Black,Millet,4779,10
+Telangana,Black,Cotton,4398,10
+Telangana,Black,Sugarcane,5828,6
+Telangana,Black,Pulses,2159,10
+Telangana,Red,Rice,2898,10
+Telangana,Red,Wheat,2476,10
+Telangana,Red,Maize,4035,8
+Telangana,Red,Millet,2227,6
+Telangana,Red,Cotton,4621,6
+Telangana,Red,Sugarcane,5887,10
+Telangana,Red,Pulses,4316,5
+Telangana,Laterite,Rice,4960,5
+Telangana,Laterite,Wheat,5520,6
+Telangana,Laterite,Maize,2998,8
+Telangana,Laterite,Millet,3279,7
+Telangana,Laterite,Cotton,2774,7
+Telangana,Laterite,Sugarcane,2935,7
+Telangana,Laterite,Pulses,4425,7
+Telangana,Sandy,Rice,3447,6
+Telangana,Sandy,Wheat,2696,10
+Telangana,Sandy,Maize,2491,7
+Telangana,Sandy,Millet,4426,8
+Telangana,Sandy,Cotton,5569,8
+Telangana,Sandy,Sugarcane,3699,5
+Telangana,Sandy,Pulses,2573,9
+Telangana,Clay,Rice,4330,5
+Telangana,Clay,Wheat,3535,10
+Telangana,Clay,Maize,2650,5
+Telangana,Clay,Millet,2563,10
+Telangana,Clay,Cotton,5892,5
+Telangana,Clay,Sugarcane,5628,9
+Telangana,Clay,Pulses,4000,8
+Tripura,Alluvial,Rice,3447,5
+Tripura,Alluvial,Wheat,3412,8
+Tripura,Alluvial,Maize,2374,6
+Tripura,Alluvial,Millet,2839,7
+Tripura,Alluvial,Cotton,3990,6
+Tripura,Alluvial,Sugarcane,3542,10
+Tripura,Alluvial,Pulses,5891,5
+Tripura,Black,Rice,2394,9
+Tripura,Black,Wheat,4350,8
+Tripura,Black,Maize,5872,8
+Tripura,Black,Millet,4112,10
+Tripura,Black,Cotton,5216,7
+Tripura,Black,Sugarcane,3033,6
+Tripura,Black,Pulses,5510,6
+Tripura,Red,Rice,5661,8
+Tripura,Red,Wheat,3143,5
+Tripura,Red,Maize,3952,5
+Tripura,Red,Millet,2599,6
+Tripura,Red,Cotton,3021,8
+Tripura,Red,Sugarcane,5418,10
+Tripura,Red,Pulses,2547,9
+Tripura,Laterite,Rice,4854,10
+Tripura,Laterite,Wheat,5637,6
+Tripura,Laterite,Maize,2479,8
+Tripura,Laterite,Millet,2065,6
+Tripura,Laterite,Cotton,5676,10
+Tripura,Laterite,Sugarcane,4822,6
+Tripura,Laterite,Pulses,2034,9
+Tripura,Sandy,Rice,4470,6
+Tripura,Sandy,Wheat,3772,5
+Tripura,Sandy,Maize,3613,7
+Tripura,Sandy,Millet,2824,10
+Tripura,Sandy,Cotton,4742,8
+Tripura,Sandy,Sugarcane,5726,10
+Tripura,Sandy,Pulses,4367,8
+Tripura,Clay,Rice,2704,5
+Tripura,Clay,Wheat,4876,6
+Tripura,Clay,Maize,2878,5
+Tripura,Clay,Millet,3905,8
+Tripura,Clay,Cotton,4391,7
+Tripura,Clay,Sugarcane,3513,7
+Tripura,Clay,Pulses,2320,8
+Uttar Pradesh,Alluvial,Rice,5835,8
+Uttar Pradesh,Alluvial,Wheat,2229,8
+Uttar Pradesh,Alluvial,Maize,5628,10
+Uttar Pradesh,Alluvial,Millet,5161,5
+Uttar Pradesh,Alluvial,Cotton,5622,7
+Uttar Pradesh,Alluvial,Sugarcane,2754,7
+Uttar Pradesh,Alluvial,Pulses,5110,9
+Uttar Pradesh,Black,Rice,3738,10
+Uttar Pradesh,Black,Wheat,4784,9
+Uttar Pradesh,Black,Maize,3896,6
+Uttar Pradesh,Black,Millet,2069,5
+Uttar Pradesh,Black,Cotton,3278,6
+Uttar Pradesh,Black,Sugarcane,5125,9
+Uttar Pradesh,Black,Pulses,5420,6
+Uttar Pradesh,Red,Rice,4994,8
+Uttar Pradesh,Red,Wheat,5269,6
+Uttar Pradesh,Red,Maize,3537,10
+Uttar Pradesh,Red,Millet,5822,6
+Uttar Pradesh,Red,Cotton,2452,10
+Uttar Pradesh,Red,Sugarcane,5728,10
+Uttar Pradesh,Red,Pulses,5031,9
+Uttar Pradesh,Laterite,Rice,3218,6
+Uttar Pradesh,Laterite,Wheat,5619,5
+Uttar Pradesh,Laterite,Maize,4356,9
+Uttar Pradesh,Laterite,Millet,5373,10
+Uttar Pradesh,Laterite,Cotton,4144,10
+Uttar Pradesh,Laterite,Sugarcane,5599,5
+Uttar Pradesh,Laterite,Pulses,5404,6
+Uttar Pradesh,Sandy,Rice,4990,7
+Uttar Pradesh,Sandy,Wheat,4381,8
+Uttar Pradesh,Sandy,Maize,5884,8
+Uttar Pradesh,Sandy,Millet,2186,10
+Uttar Pradesh,Sandy,Cotton,4802,8
+Uttar Pradesh,Sandy,Sugarcane,4826,10
+Uttar Pradesh,Sandy,Pulses,3241,5
+Uttar Pradesh,Clay,Rice,5437,5
+Uttar Pradesh,Clay,Wheat,2141,7
+Uttar Pradesh,Clay,Maize,2762,7
+Uttar Pradesh,Clay,Millet,3073,9
+Uttar Pradesh,Clay,Cotton,4128,7
+Uttar Pradesh,Clay,Sugarcane,3639,10
+Uttar Pradesh,Clay,Pulses,5428,9
+Uttarakhand,Alluvial,Rice,5452,7
+Uttarakhand,Alluvial,Wheat,4205,8
+Uttarakhand,Alluvial,Maize,3982,8
+Uttarakhand,Alluvial,Millet,4113,9
+Uttarakhand,Alluvial,Cotton,5970,6
+Uttarakhand,Alluvial,Sugarcane,3756,6
+Uttarakhand,Alluvial,Pulses,4545,7
+Uttarakhand,Black,Rice,3986,5
+Uttarakhand,Black,Wheat,4849,7
+Uttarakhand,Black,Maize,4948,7
+Uttarakhand,Black,Millet,2876,6
+Uttarakhand,Black,Cotton,5162,9
+Uttarakhand,Black,Sugarcane,5134,7
+Uttarakhand,Black,Pulses,2188,9
+Uttarakhand,Red,Rice,2409,8
+Uttarakhand,Red,Wheat,4248,8
+Uttarakhand,Red,Maize,4707,8
+Uttarakhand,Red,Millet,5902,7
+Uttarakhand,Red,Cotton,4011,7
+Uttarakhand,Red,Sugarcane,4322,10
+Uttarakhand,Red,Pulses,4267,8
+Uttarakhand,Laterite,Rice,2420,10
+Uttarakhand,Laterite,Wheat,4569,9
+Uttarakhand,Laterite,Maize,5722,7
+Uttarakhand,Laterite,Millet,5990,9
+Uttarakhand,Laterite,Cotton,4356,7
+Uttarakhand,Laterite,Sugarcane,5447,5
+Uttarakhand,Laterite,Pulses,3441,5
+Uttarakhand,Sandy,Rice,4602,5
+Uttarakhand,Sandy,Wheat,4172,5
+Uttarakhand,Sandy,Maize,5649,8
+Uttarakhand,Sandy,Millet,2568,10
+Uttarakhand,Sandy,Cotton,4748,6
+Uttarakhand,Sandy,Sugarcane,3841,8
+Uttarakhand,Sandy,Pulses,4784,6
+Uttarakhand,Clay,Rice,3078,9
+Uttarakhand,Clay,Wheat,4099,8
+Uttarakhand,Clay,Maize,4944,7
+Uttarakhand,Clay,Millet,4614,6
+Uttarakhand,Clay,Cotton,6000,8
+Uttarakhand,Clay,Sugarcane,5480,9
+Uttarakhand,Clay,Pulses,2014,8
+West Bengal,Alluvial,Rice,4385,10
+West Bengal,Alluvial,Wheat,5384,10
+West Bengal,Alluvial,Maize,2711,6
+West Bengal,Alluvial,Millet,4476,8
+West Bengal,Alluvial,Cotton,2449,8
+West Bengal,Alluvial,Sugarcane,2939,7
+West Bengal,Alluvial,Pulses,5534,7
+West Bengal,Black,Rice,3289,6
+West Bengal,Black,Wheat,3461,10
+West Bengal,Black,Maize,2985,7
+West Bengal,Black,Millet,2664,7
+West Bengal,Black,Cotton,3105,5
+West Bengal,Black,Sugarcane,5064,5
+West Bengal,Black,Pulses,2622,6
+West Bengal,Red,Rice,5714,9
+West Bengal,Red,Wheat,2897,7
+West Bengal,Red,Maize,3054,8
+West Bengal,Red,Millet,4853,5
+West Bengal,Red,Cotton,4940,9
+West Bengal,Red,Sugarcane,2852,9
+West Bengal,Red,Pulses,4071,10
+West Bengal,Laterite,Rice,3806,8
+West Bengal,Laterite,Wheat,4313,7
+West Bengal,Laterite,Maize,3021,6
+West Bengal,Laterite,Millet,3206,5
+West Bengal,Laterite,Cotton,2957,8
+West Bengal,Laterite,Sugarcane,3472,6
+West Bengal,Laterite,Pulses,3424,8
+West Bengal,Sandy,Rice,3398,8
+West Bengal,Sandy,Wheat,5147,8
+West Bengal,Sandy,Maize,3969,7
+West Bengal,Sandy,Millet,4874,6
+West Bengal,Sandy,Cotton,5587,8
+West Bengal,Sandy,Sugarcane,2956,9
+West Bengal,Sandy,Pulses,4187,8
+West Bengal,Clay,Rice,3927,10
+West Bengal,Clay,Wheat,4646,9
+West Bengal,Clay,Maize,4201,8
+West Bengal,Clay,Millet,4942,10
+West Bengal,Clay,Cotton,3256,5
+West Bengal,Clay,Sugarcane,4959,6
+West Bengal,Clay,Pulses,5841,9

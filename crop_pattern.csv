@@ -1,0 +1,1373 @@
+year,state,crop,area_ha,cropping_type
+2018,Andhra Pradesh,Rice,32720,Mono
+2018,Andhra Pradesh,Wheat,197380,Multi
+2018,Andhra Pradesh,Maize,151222,Multi
+2018,Andhra Pradesh,Millet,108429,Mono
+2018,Andhra Pradesh,Cotton,174317,Multi
+2018,Andhra Pradesh,Sugarcane,166527,Multi
+2018,Andhra Pradesh,Pulses,143088,Multi
+2018,Arunachal Pradesh,Rice,81597,Mono
+2018,Arunachal Pradesh,Wheat,155776,Mono
+2018,Arunachal Pradesh,Maize,69765,Mono
+2018,Arunachal Pradesh,Millet,195631,Mono
+2018,Arunachal Pradesh,Cotton,103016,Multi
+2018,Arunachal Pradesh,Sugarcane,114222,Mono
+2018,Arunachal Pradesh,Pulses,95950,Multi
+2018,Assam,Rice,51355,Multi
+2018,Assam,Wheat,152166,Multi
+2018,Assam,Maize,91232,Multi
+2018,Assam,Millet,196649,Multi
+2018,Assam,Cotton,89736,Multi
+2018,Assam,Sugarcane,99296,Mono
+2018,Assam,Pulses,156858,Mono
+2018,Bihar,Rice,143922,Mono
+2018,Bihar,Wheat,147115,Multi
+2018,Bihar,Maize,116044,Mono
+2018,Bihar,Millet,23800,Mono
+2018,Bihar,Cotton,40175,Multi
+2018,Bihar,Sugarcane,197110,Multi
+2018,Bihar,Pulses,152965,Mono
+2018,Chhattisgarh,Rice,82920,Mono
+2018,Chhattisgarh,Wheat,108247,Mono
+2018,Chhattisgarh,Maize,48747,Multi
+2018,Chhattisgarh,Millet,92223,Multi
+2018,Chhattisgarh,Cotton,186581,Multi
+2018,Chhattisgarh,Sugarcane,65129,Mono
+2018,Chhattisgarh,Pulses,134562,Multi
+2018,Goa,Rice,181597,Multi
+2018,Goa,Wheat,147728,Mono
+2018,Goa,Maize,121650,Multi
+2018,Goa,Millet,54584,Multi
+2018,Goa,Cotton,195188,Mono
+2018,Goa,Sugarcane,184360,Multi
+2018,Goa,Pulses,52274,Mono
+2018,Gujarat,Rice,155838,Multi
+2018,Gujarat,Wheat,134792,Multi
+2018,Gujarat,Maize,169012,Multi
+2018,Gujarat,Millet,168886,Multi
+2018,Gujarat,Cotton,74627,Multi
+2018,Gujarat,Sugarcane,66386,Mono
+2018,Gujarat,Pulses,43181,Multi
+2018,Haryana,Rice,191422,Multi
+2018,Haryana,Wheat,109281,Multi
+2018,Haryana,Maize,56464,Mono
+2018,Haryana,Millet,152744,Multi
+2018,Haryana,Cotton,21477,Multi
+2018,Haryana,Sugarcane,56791,Multi
+2018,Haryana,Pulses,161827,Mono
+2018,Himachal Pradesh,Rice,84694,Mono
+2018,Himachal Pradesh,Wheat,23059,Multi
+2018,Himachal Pradesh,Maize,179662,Multi
+2018,Himachal Pradesh,Millet,171008,Mono
+2018,Himachal Pradesh,Cotton,141042,Mono
+2018,Himachal Pradesh,Sugarcane,107639,Multi
+2018,Himachal Pradesh,Pulses,89323,Mono
+2018,Jharkhand,Rice,65173,Multi
+2018,Jharkhand,Wheat,183334,Mono
+2018,Jharkhand,Maize,120515,Multi
+2018,Jharkhand,Millet,68339,Mono
+2018,Jharkhand,Cotton,22309,Multi
+2018,Jharkhand,Sugarcane,144924,Mono
+2018,Jharkhand,Pulses,165054,Multi
+2018,Karnataka,Rice,142672,Mono
+2018,Karnataka,Wheat,75164,Multi
+2018,Karnataka,Maize,170559,Multi
+2018,Karnataka,Millet,182155,Mono
+2018,Karnataka,Cotton,142257,Multi
+2018,Karnataka,Sugarcane,55106,Multi
+2018,Karnataka,Pulses,95119,Multi
+2018,Kerala,Rice,164395,Mono
+2018,Kerala,Wheat,120711,Mono
+2018,Kerala,Maize,60262,Mono
+2018,Kerala,Millet,153953,Mono
+2018,Kerala,Cotton,68167,Multi
+2018,Kerala,Sugarcane,60626,Multi
+2018,Kerala,Pulses,94506,Mono
+2018,Madhya Pradesh,Rice,79318,Multi
+2018,Madhya Pradesh,Wheat,179310,Multi
+2018,Madhya Pradesh,Maize,172206,Multi
+2018,Madhya Pradesh,Millet,54631,Mono
+2018,Madhya Pradesh,Cotton,40867,Mono
+2018,Madhya Pradesh,Sugarcane,180491,Mono
+2018,Madhya Pradesh,Pulses,105036,Multi
+2018,Maharashtra,Rice,109493,Mono
+2018,Maharashtra,Wheat,190094,Mono
+2018,Maharashtra,Maize,66415,Multi
+2018,Maharashtra,Millet,66972,Multi
+2018,Maharashtra,Cotton,68767,Mono
+2018,Maharashtra,Sugarcane,72977,Mono
+2018,Maharashtra,Pulses,58317,Multi
+2018,Manipur,Rice,104036,Mono
+2018,Manipur,Wheat,43324,Multi
+2018,Manipur,Maize,167648,Mono
+2018,Manipur,Millet,195999,Multi
+2018,Manipur,Cotton,109293,Mono
+2018,Manipur,Sugarcane,38728,Mono
+2018,Manipur,Pulses,132693,Mono
+2018,Meghalaya,Rice,87530,Mono
+2018,Meghalaya,Wheat,147284,Mono
+2018,Meghalaya,Maize,96830,Multi
+2018,Meghalaya,Millet,194100,Mono
+2018,Meghalaya,Cotton,118961,Mono
+2018,Meghalaya,Sugarcane,118582,Mono
+2018,Meghalaya,Pulses,128353,Mono
+2018,Mizoram,Rice,62384,Mono
+2018,Mizoram,Wheat,135046,Mono
+2018,Mizoram,Maize,68666,Mono
+2018,Mizoram,Millet,69030,Multi
+2018,Mizoram,Cotton,42780,Multi
+2018,Mizoram,Sugarcane,29155,Mono
+2018,Mizoram,Pulses,163442,Mono
+2018,Nagaland,Rice,190929,Multi
+2018,Nagaland,Wheat,82579,Mono
+2018,Nagaland,Maize,127323,Multi
+2018,Nagaland,Millet,32946,Mono
+2018,Nagaland,Cotton,162013,Mono
+2018,Nagaland,Sugarcane,159431,Multi
+2018,Nagaland,Pulses,61847,Mono
+2018,Odisha,Rice,119456,Multi
+2018,Odisha,Wheat,105884,Multi
+2018,Odisha,Maize,133340,Mono
+2018,Odisha,Millet,166718,Mono
+2018,Odisha,Cotton,186032,Mono
+2018,Odisha,Sugarcane,119252,Multi
+2018,Odisha,Pulses,63288,Multi
+2018,Punjab,Rice,61299,Multi
+2018,Punjab,Wheat,179635,Multi
+2018,Punjab,Maize,75880,Mono
+2018,Punjab,Millet,65034,Multi
+2018,Punjab,Cotton,34470,Mono
+2018,Punjab,Sugarcane,130334,Multi
+2018,Punjab,Pulses,196249,Multi
+2018,Rajasthan,Rice,167366,Multi
+2018,Rajasthan,Wheat,36952,Multi
+2018,Rajasthan,Maize,95877,Multi
+2018,Rajasthan,Millet,159950,Multi
+2018,Rajasthan,Cotton,165775,Multi
+2018,Rajasthan,Sugarcane,108690,Multi
+2018,Rajasthan,Pulses,170157,Multi
+2018,Sikkim,Rice,53452,Mono
+2018,Sikkim,Wheat,175051,Multi
+2018,Sikkim,Maize,119383,Mono
+2018,Sikkim,Millet,37311,Multi
+2018,Sikkim,Cotton,95544,Multi
+2018,Sikkim,Sugarcane,192407,Mono
+2018,Sikkim,Pulses,174068,Multi
+2018,Tamil Nadu,Rice,184003,Mono
+2018,Tamil Nadu,Wheat,74330,Mono
+2018,Tamil Nadu,Maize,82347,Multi
+2018,Tamil Nadu,Millet,162590,Multi
+2018,Tamil Nadu,Cotton,24822,Mono
+2018,Tamil Nadu,Sugarcane,77476,Mono
+2018,Tamil Nadu,Pulses,48529,Mono
+2018,Telangana,Rice,146427,Multi
+2018,Telangana,Wheat,115095,Mono
+2018,Telangana,Maize,37305,Multi
+2018,Telangana,Millet,37211,Multi
+2018,Telangana,Cotton,157372,Multi
+2018,Telangana,Sugarcane,34382,Mono
+2018,Telangana,Pulses,59337,Mono
+2018,Tripura,Rice,85203,Multi
+2018,Tripura,Wheat,115947,Mono
+2018,Tripura,Maize,128561,Mono
+2018,Tripura,Millet,135679,Multi
+2018,Tripura,Cotton,117333,Mono
+2018,Tripura,Sugarcane,100263,Multi
+2018,Tripura,Pulses,181568,Multi
+2018,Uttar Pradesh,Rice,83528,Multi
+2018,Uttar Pradesh,Wheat,39793,Multi
+2018,Uttar Pradesh,Maize,88496,Mono
+2018,Uttar Pradesh,Millet,151292,Multi
+2018,Uttar Pradesh,Cotton,124410,Mono
+2018,Uttar Pradesh,Sugarcane,193461,Multi
+2018,Uttar Pradesh,Pulses,179283,Multi
+2018,Uttarakhand,Rice,105018,Multi
+2018,Uttarakhand,Wheat,179109,Mono
+2018,Uttarakhand,Maize,169040,Mono
+2018,Uttarakhand,Millet,195391,Multi
+2018,Uttarakhand,Cotton,119635,Mono
+2018,Uttarakhand,Sugarcane,159068,Multi
+2018,Uttarakhand,Pulses,153387,Multi
+2018,West Bengal,Rice,35399,Multi
+2018,West Bengal,Wheat,168232,Mono
+2018,West Bengal,Maize,78728,Mono
+2018,West Bengal,Millet,136360,Multi
+2018,West Bengal,Cotton,147245,Mono
+2018,West Bengal,Sugarcane,44100,Mono
+2018,West Bengal,Pulses,193528,Multi
+2019,Andhra Pradesh,Rice,136159,Mono
+2019,Andhra Pradesh,Wheat,174892,Mono
+2019,Andhra Pradesh,Maize,36063,Multi
+2019,Andhra Pradesh,Millet,46768,Multi
+2019,Andhra Pradesh,Cotton,158357,Multi
+2019,Andhra Pradesh,Sugarcane,125177,Mono
+2019,Andhra Pradesh,Pulses,177685,Mono
+2019,Arunachal Pradesh,Rice,143552,Mono
+2019,Arunachal Pradesh,Wheat,122025,Mono
+2019,Arunachal Pradesh,Maize,158757,Mono
+2019,Arunachal Pradesh,Millet,118833,Mono
+2019,Arunachal Pradesh,Cotton,195941,Multi
+2019,Arunachal Pradesh,Sugarcane,78351,Multi
+2019,Arunachal Pradesh,Pulses,192414,Mono
+2019,Assam,Rice,77615,Multi
+2019,Assam,Wheat,143300,Mono
+2019,Assam,Maize,57906,Mono
+2019,Assam,Millet,167995,Mono
+2019,Assam,Cotton,140638,Mono
+2019,Assam,Sugarcane,55429,Multi
+2019,Assam,Pulses,78285,Mono
+2019,Bihar,Rice,130288,Mono
+2019,Bihar,Wheat,77272,Mono
+2019,Bihar,Maize,55889,Multi
+2019,Bihar,Millet,164097,Mono
+2019,Bihar,Cotton,163634,Multi
+2019,Bihar,Sugarcane,185183,Multi
+2019,Bihar,Pulses,89232,Multi
+2019,Chhattisgarh,Rice,131970,Mono
+2019,Chhattisgarh,Wheat,90083,Multi
+2019,Chhattisgarh,Maize,163921,Mono
+2019,Chhattisgarh,Millet,192933,Mono
+2019,Chhattisgarh,Cotton,182341,Mono
+2019,Chhattisgarh,Sugarcane,25810,Mono
+2019,Chhattisgarh,Pulses,39731,Mono
+2019,Goa,Rice,46113,Mono
+2019,Goa,Wheat,161401,Mono
+2019,Goa,Maize,154758,Mono
+2019,Goa,Millet,125244,Mono
+2019,Goa,Cotton,26609,Mono
+2019,Goa,Sugarcane,43382,Mono
+2019,Goa,Pulses,182171,Multi
+2019,Gujarat,Rice,194752,Multi
+2019,Gujarat,Wheat,176422,Mono
+2019,Gujarat,Maize,179275,Mono
+2019,Gujarat,Millet,158633,Multi
+2019,Gujarat,Cotton,141905,Multi
+2019,Gujarat,Sugarcane,76393,Multi
+2019,Gujarat,Pulses,74891,Multi
+2019,Haryana,Rice,33738,Multi
+2019,Haryana,Wheat,196886,Mono
+2019,Haryana,Maize,101152,Multi
+2019,Haryana,Millet,160224,Multi
+2019,Haryana,Cotton,123285,Mono
+2019,Haryana,Sugarcane,169383,Mono
+2019,Haryana,Pulses,91964,Multi
+2019,Himachal Pradesh,Rice,23099,Mono
+2019,Himachal Pradesh,Wheat,57386,Mono
+2019,Himachal Pradesh,Maize,165533,Multi
+2019,Himachal Pradesh,Millet,114403,Mono
+2019,Himachal Pradesh,Cotton,160793,Multi
+2019,Himachal Pradesh,Sugarcane,105972,Multi
+2019,Himachal Pradesh,Pulses,163137,Mono
+2019,Jharkhand,Rice,135856,Mono
+2019,Jharkhand,Wheat,94539,Multi
+2019,Jharkhand,Maize,195295,Mono
+2019,Jharkhand,Millet,162541,Multi
+2019,Jharkhand,Cotton,188938,Mono
+2019,Jharkhand,Sugarcane,143571,Mono
+2019,Jharkhand,Pulses,180212,Multi
+2019,Karnataka,Rice,96500,Multi
+2019,Karnataka,Wheat,22965,Mono
+2019,Karnataka,Maize,127016,Mono
+2019,Karnataka,Millet,116873,Mono
+2019,Karnataka,Cotton,21432,Multi
+2019,Karnataka,Sugarcane,103092,Mono
+2019,Karnataka,Pulses,93752,Multi
+2019,Kerala,Rice,138765,Multi
+2019,Kerala,Wheat,190738,Mono
+2019,Kerala,Maize,30132,Mono
+2019,Kerala,Millet,108583,Multi
+2019,Kerala,Cotton,125790,Mono
+2019,Kerala,Sugarcane,27107,Mono
+2019,Kerala,Pulses,174471,Multi
+2019,Madhya Pradesh,Rice,125564,Mono
+2019,Madhya Pradesh,Wheat,104697,Mono
+2019,Madhya Pradesh,Maize,115634,Multi
+2019,Madhya Pradesh,Millet,189886,Mono
+2019,Madhya Pradesh,Cotton,60474,Mono
+2019,Madhya Pradesh,Sugarcane,199524,Mono
+2019,Madhya Pradesh,Pulses,122406,Multi
+2019,Maharashtra,Rice,110757,Mono
+2019,Maharashtra,Wheat,83218,Multi
+2019,Maharashtra,Maize,26787,Mono
+2019,Maharashtra,Millet,173347,Mono
+2019,Maharashtra,Cotton,89510,Multi
+2019,Maharashtra,Sugarcane,142874,Mono
+2019,Maharashtra,Pulses,56948,Mono
+2019,Manipur,Rice,98479,Multi
+2019,Manipur,Wheat,161397,Mono
+2019,Manipur,Maize,74417,Multi
+2019,Manipur,Millet,106379,Multi
+2019,Manipur,Cotton,158724,Multi
+2019,Manipur,Sugarcane,145378,Mono
+2019,Manipur,Pulses,35357,Mono
+2019,Meghalaya,Rice,185553,Mono
+2019,Meghalaya,Wheat,166958,Mono
+2019,Meghalaya,Maize,178118,Multi
+2019,Meghalaya,Millet,151178,Mono
+2019,Meghalaya,Cotton,116718,Multi
+2019,Meghalaya,Sugarcane,69484,Multi
+2019,Meghalaya,Pulses,46221,Mono
+2019,Mizoram,Rice,137449,Mono
+2019,Mizoram,Wheat,187769,Mono
+2019,Mizoram,Maize,71087,Multi
+2019,Mizoram,Millet,132526,Mono
+2019,Mizoram,Cotton,61224,Mono
+2019,Mizoram,Sugarcane,100002,Mono
+2019,Mizoram,Pulses,171026,Mono
+2019,Nagaland,Rice,55054,Multi
+2019,Nagaland,Wheat,23919,Mono
+2019,Nagaland,Maize,65336,Mono
+2019,Nagaland,Millet,80915,Multi
+2019,Nagaland,Cotton,113090,Multi
+2019,Nagaland,Sugarcane,173834,Multi
+2019,Nagaland,Pulses,120921,Mono
+2019,Odisha,Rice,185577,Mono
+2019,Odisha,Wheat,92744,Mono
+2019,Odisha,Maize,132068,Mono
+2019,Odisha,Millet,48382,Mono
+2019,Odisha,Cotton,36088,Multi
+2019,Odisha,Sugarcane,192365,Multi
+2019,Odisha,Pulses,194297,Mono
+2019,Punjab,Rice,50977,Mono
+2019,Punjab,Wheat,53532,Multi
+2019,Punjab,Maize,154967,Mono
+2019,Punjab,Millet,144304,Multi
+2019,Punjab,Cotton,54464,Multi
+2019,Punjab,Sugarcane,108935,Multi
+2019,Punjab,Pulses,119771,Multi
+2019,Rajasthan,Rice,50791,Mono
+2019,Rajasthan,Wheat,80806,Multi
+2019,Rajasthan,Maize,24874,Multi
+2019,Rajasthan,Millet,30422,Multi
+2019,Rajasthan,Cotton,21937,Multi
+2019,Rajasthan,Sugarcane,74085,Mono
+2019,Rajasthan,Pulses,109590,Mono
+2019,Sikkim,Rice,99405,Mono
+2019,Sikkim,Wheat,146183,Multi
+2019,Sikkim,Maize,56988,Mono
+2019,Sikkim,Millet,113453,Mono
+2019,Sikkim,Cotton,25983,Mono
+2019,Sikkim,Sugarcane,137590,Multi
+2019,Sikkim,Pulses,192474,Mono
+2019,Tamil Nadu,Rice,180655,Mono
+2019,Tamil Nadu,Wheat,164021,Multi
+2019,Tamil Nadu,Maize,86524,Multi
+2019,Tamil Nadu,Millet,114383,Multi
+2019,Tamil Nadu,Cotton,136950,Mono
+2019,Tamil Nadu,Sugarcane,43314,Multi
+2019,Tamil Nadu,Pulses,123804,Mono
+2019,Telangana,Rice,158063,Multi
+2019,Telangana,Wheat,54609,Mono
+2019,Telangana,Maize,42852,Mono
+2019,Telangana,Millet,38046,Multi
+2019,Telangana,Cotton,67474,Multi
+2019,Telangana,Sugarcane,82922,Multi
+2019,Telangana,Pulses,83787,Multi
+2019,Tripura,Rice,45767,Multi
+2019,Tripura,Wheat,151930,Multi
+2019,Tripura,Maize,78038,Mono
+2019,Tripura,Millet,81485,Multi
+2019,Tripura,Cotton,23292,Multi
+2019,Tripura,Sugarcane,120510,Multi
+2019,Tripura,Pulses,45472,Multi
+2019,Uttar Pradesh,Rice,69742,Mono
+2019,Uttar Pradesh,Wheat,154335,Multi
+2019,Uttar Pradesh,Maize,120338,Mono
+2019,Uttar Pradesh,Millet,25508,Mono
+2019,Uttar Pradesh,Cotton,83790,Mono
+2019,Uttar Pradesh,Sugarcane,104221,Mono
+2019,Uttar Pradesh,Pulses,159150,Multi
+2019,Uttarakhand,Rice,82996,Multi
+2019,Uttarakhand,Wheat,168799,Mono
+2019,Uttarakhand,Maize,62108,Multi
+2019,Uttarakhand,Millet,76102,Multi
+2019,Uttarakhand,Cotton,198342,Multi
+2019,Uttarakhand,Sugarcane,62105,Mono
+2019,Uttarakhand,Pulses,56097,Mono
+2019,West Bengal,Rice,26035,Mono
+2019,West Bengal,Wheat,29309,Mono
+2019,West Bengal,Maize,110000,Multi
+2019,West Bengal,Millet,24662,Mono
+2019,West Bengal,Cotton,110031,Multi
+2019,West Bengal,Sugarcane,28916,Mono
+2019,West Bengal,Pulses,185236,Mono
+2020,Andhra Pradesh,Rice,61858,Multi
+2020,Andhra Pradesh,Wheat,187184,Mono
+2020,Andhra Pradesh,Maize,164750,Mono
+2020,Andhra Pradesh,Millet,150410,Multi
+2020,Andhra Pradesh,Cotton,92379,Multi
+2020,Andhra Pradesh,Sugarcane,183761,Multi
+2020,Andhra Pradesh,Pulses,35142,Mono
+2020,Arunachal Pradesh,Rice,109561,Multi
+2020,Arunachal Pradesh,Wheat,28611,Mono
+2020,Arunachal Pradesh,Maize,178869,Multi
+2020,Arunachal Pradesh,Millet,149094,Mono
+2020,Arunachal Pradesh,Cotton,27287,Mono
+2020,Arunachal Pradesh,Sugarcane,144483,Mono
+2020,Arunachal Pradesh,Pulses,45812,Multi
+2020,Assam,Rice,30483,Multi
+2020,Assam,Wheat,147880,Multi
+2020,Assam,Maize,27773,Mono
+2020,Assam,Millet,78809,Mono
+2020,Assam,Cotton,107395,Multi
+2020,Assam,Sugarcane,189401,Mono
+2020,Assam,Pulses,171072,Mono
+2020,Bihar,Rice,55338,Multi
+2020,Bihar,Wheat,139214,Mono
+2020,Bihar,Maize,127814,Multi
+2020,Bihar,Millet,179994,Multi
+2020,Bihar,Cotton,132713,Mono
+2020,Bihar,Sugarcane,20379,Multi
+2020,Bihar,Pulses,49099,Multi
+2020,Chhattisgarh,Rice,107933,Multi
+2020,Chhattisgarh,Wheat,172576,Mono
+2020,Chhattisgarh,Maize,115936,Mono
+2020,Chhattisgarh,Millet,54497,Multi
+2020,Chhattisgarh,Cotton,143003,Mono
+2020,Chhattisgarh,Sugarcane,73620,Mono
+2020,Chhattisgarh,Pulses,77541,Mono
+2020,Goa,Rice,94158,Mono
+2020,Goa,Wheat,120747,Mono
+2020,Goa,Maize,105403,Multi
+2020,Goa,Millet,170522,Mono
+2020,Goa,Cotton,114137,Mono
+2020,Goa,Sugarcane,53341,Mono
+2020,Goa,Pulses,70333,Multi
+2020,Gujarat,Rice,36380,Multi
+2020,Gujarat,Wheat,157615,Multi
+2020,Gujarat,Maize,153549,Multi
+2020,Gujarat,Millet,60992,Multi
+2020,Gujarat,Cotton,60681,Mono
+2020,Gujarat,Sugarcane,192302,Multi
+2020,Gujarat,Pulses,150794,Multi
+2020,Haryana,Rice,117597,Mono
+2020,Haryana,Wheat,57615,Mono
+2020,Haryana,Maize,45353,Multi
+2020,Haryana,Millet,93969,Mono
+2020,Haryana,Cotton,92092,Multi
+2020,Haryana,Sugarcane,59992,Mono
+2020,Haryana,Pulses,64168,Mono
+2020,Himachal Pradesh,Rice,172247,Mono
+2020,Himachal Pradesh,Wheat,141301,Mono
+2020,Himachal Pradesh,Maize,153057,Mono
+2020,Himachal Pradesh,Millet,63916,Multi
+2020,Himachal Pradesh,Cotton,109225,Mono
+2020,Himachal Pradesh,Sugarcane,139355,Mono
+2020,Himachal Pradesh,Pulses,86293,Multi
+2020,Jharkhand,Rice,173475,Multi
+2020,Jharkhand,Wheat,176058,Multi
+2020,Jharkhand,Maize,159618,Multi
+2020,Jharkhand,Millet,62932,Mono
+2020,Jharkhand,Cotton,67050,Multi
+2020,Jharkhand,Sugarcane,77867,Multi
+2020,Jharkhand,Pulses,26259,Multi
+2020,Karnataka,Rice,88922,Multi
+2020,Karnataka,Wheat,150863,Multi
+2020,Karnataka,Maize,180476,Mono
+2020,Karnataka,Millet,37552,Mono
+2020,Karnataka,Cotton,164499,Multi
+2020,Karnataka,Sugarcane,143762,Multi
+2020,Karnataka,Pulses,68604,Multi
+2020,Kerala,Rice,138760,Multi
+2020,Kerala,Wheat,150968,Mono
+2020,Kerala,Maize,116163,Multi
+2020,Kerala,Millet,89738,Mono
+2020,Kerala,Cotton,173492,Mono
+2020,Kerala,Sugarcane,102342,Multi
+2020,Kerala,Pulses,101235,Multi
+2020,Madhya Pradesh,Rice,137815,Mono
+2020,Madhya Pradesh,Wheat,179589,Mono
+2020,Madhya Pradesh,Maize,151143,Mono
+2020,Madhya Pradesh,Millet,21583,Multi
+2020,Madhya Pradesh,Cotton,197350,Mono
+2020,Madhya Pradesh,Sugarcane,196543,Multi
+2020,Madhya Pradesh,Pulses,162557,Mono
+2020,Maharashtra,Rice,84571,Mono
+2020,Maharashtra,Wheat,88988,Mono
+2020,Maharashtra,Maize,177883,Multi
+2020,Maharashtra,Millet,27586,Multi
+2020,Maharashtra,Cotton,131007,Mono
+2020,Maharashtra,Sugarcane,186643,Multi
+2020,Maharashtra,Pulses,34875,Mono
+2020,Manipur,Rice,150808,Multi
+2020,Manipur,Wheat,44272,Multi
+2020,Manipur,Maize,47612,Mono
+2020,Manipur,Millet,51583,Multi
+2020,Manipur,Cotton,105781,Mono
+2020,Manipur,Sugarcane,136577,Multi
+2020,Manipur,Pulses,69356,Multi
+2020,Meghalaya,Rice,90833,Multi
+2020,Meghalaya,Wheat,69021,Multi
+2020,Meghalaya,Maize,21538,Mono
+2020,Meghalaya,Millet,96374,Multi
+2020,Meghalaya,Cotton,182435,Multi
+2020,Meghalaya,Sugarcane,71423,Multi
+2020,Meghalaya,Pulses,82904,Multi
+2020,Mizoram,Rice,21719,Multi
+2020,Mizoram,Wheat,57276,Mono
+2020,Mizoram,Maize,21616,Multi
+2020,Mizoram,Millet,65755,Multi
+2020,Mizoram,Cotton,176096,Mono
+2020,Mizoram,Sugarcane,191771,Mono
+2020,Mizoram,Pulses,43860,Mono
+2020,Nagaland,Rice,129805,Mono
+2020,Nagaland,Wheat,197455,Multi
+2020,Nagaland,Maize,171551,Multi
+2020,Nagaland,Millet,140226,Multi
+2020,Nagaland,Cotton,50059,Mono
+2020,Nagaland,Sugarcane,41527,Multi
+2020,Nagaland,Pulses,177671,Multi
+2020,Odisha,Rice,181460,Multi
+2020,Odisha,Wheat,130163,Multi
+2020,Odisha,Maize,31539,Mono
+2020,Odisha,Millet,153260,Multi
+2020,Odisha,Cotton,117025,Multi
+2020,Odisha,Sugarcane,102055,Multi
+2020,Odisha,Pulses,139484,Multi
+2020,Punjab,Rice,190214,Mono
+2020,Punjab,Wheat,188987,Mono
+2020,Punjab,Maize,198153,Multi
+2020,Punjab,Millet,129698,Multi
+2020,Punjab,Cotton,127150,Mono
+2020,Punjab,Sugarcane,112629,Multi
+2020,Punjab,Pulses,36883,Multi
+2020,Rajasthan,Rice,124562,Mono
+2020,Rajasthan,Wheat,64959,Mono
+2020,Rajasthan,Maize,87561,Multi
+2020,Rajasthan,Millet,181776,Mono
+2020,Rajasthan,Cotton,153991,Multi
+2020,Rajasthan,Sugarcane,101295,Multi
+2020,Rajasthan,Pulses,86806,Multi
+2020,Sikkim,Rice,88421,Multi
+2020,Sikkim,Wheat,33721,Mono
+2020,Sikkim,Maize,193192,Multi
+2020,Sikkim,Millet,110167,Multi
+2020,Sikkim,Cotton,152089,Multi
+2020,Sikkim,Sugarcane,41445,Multi
+2020,Sikkim,Pulses,196315,Multi
+2020,Tamil Nadu,Rice,111384,Multi
+2020,Tamil Nadu,Wheat,93692,Multi
+2020,Tamil Nadu,Maize,166712,Mono
+2020,Tamil Nadu,Millet,163359,Mono
+2020,Tamil Nadu,Cotton,101230,Mono
+2020,Tamil Nadu,Sugarcane,54981,Mono
+2020,Tamil Nadu,Pulses,64551,Multi
+2020,Telangana,Rice,109466,Mono
+2020,Telangana,Wheat,128448,Mono
+2020,Telangana,Maize,119120,Mono
+2020,Telangana,Millet,115591,Mono
+2020,Telangana,Cotton,147614,Multi
+2020,Telangana,Sugarcane,61613,Mono
+2020,Telangana,Pulses,29994,Mono
+2020,Tripura,Rice,150938,Multi
+2020,Tripura,Wheat,122823,Mono
+2020,Tripura,Maize,192899,Mono
+2020,Tripura,Millet,198590,Mono
+2020,Tripura,Cotton,34449,Mono
+2020,Tripura,Sugarcane,71939,Multi
+2020,Tripura,Pulses,57480,Mono
+2020,Uttar Pradesh,Rice,191262,Multi
+2020,Uttar Pradesh,Wheat,91199,Mono
+2020,Uttar Pradesh,Maize,45079,Mono
+2020,Uttar Pradesh,Millet,20207,Mono
+2020,Uttar Pradesh,Cotton,98761,Mono
+2020,Uttar Pradesh,Sugarcane,156586,Multi
+2020,Uttar Pradesh,Pulses,129326,Multi
+2020,Uttarakhand,Rice,119517,Mono
+2020,Uttarakhand,Wheat,178367,Mono
+2020,Uttarakhand,Maize,71226,Mono
+2020,Uttarakhand,Millet,192386,Multi
+2020,Uttarakhand,Cotton,178541,Mono
+2020,Uttarakhand,Sugarcane,97176,Multi
+2020,Uttarakhand,Pulses,191849,Multi
+2020,West Bengal,Rice,86488,Multi
+2020,West Bengal,Wheat,35511,Mono
+2020,West Bengal,Maize,182468,Mono
+2020,West Bengal,Millet,84682,Multi
+2020,West Bengal,Cotton,181821,Mono
+2020,West Bengal,Sugarcane,98058,Multi
+2020,West Bengal,Pulses,22703,Multi
+2021,Andhra Pradesh,Rice,44111,Mono
+2021,Andhra Pradesh,Wheat,97829,Mono
+2021,Andhra Pradesh,Maize,54369,Multi
+2021,Andhra Pradesh,Millet,186382,Multi
+2021,Andhra Pradesh,Cotton,77381,Multi
+2021,Andhra Pradesh,Sugarcane,58240,Multi
+2021,Andhra Pradesh,Pulses,174116,Multi
+2021,Arunachal Pradesh,Rice,79876,Multi
+2021,Arunachal Pradesh,Wheat,112636,Mono
+2021,Arunachal Pradesh,Maize,133068,Multi
+2021,Arunachal Pradesh,Millet,122670,Mono
+2021,Arunachal Pradesh,Cotton,155339,Mono
+2021,Arunachal Pradesh,Sugarcane,34437,Multi
+2021,Arunachal Pradesh,Pulses,132033,Multi
+2021,Assam,Rice,161183,Mono
+2021,Assam,Wheat,56360,Multi
+2021,Assam,Maize,196482,Multi
+2021,Assam,Millet,137233,Mono
+2021,Assam,Cotton,190467,Multi
+2021,Assam,Sugarcane,84079,Multi
+2021,Assam,Pulses,36493,Mono
+2021,Bihar,Rice,196171,Mono
+2021,Bihar,Wheat,144319,Multi
+2021,Bihar,Maize,163226,Multi
+2021,Bihar,Millet,44946,Mono
+2021,Bihar,Cotton,138703,Mono
+2021,Bihar,Sugarcane,135953,Multi
+2021,Bihar,Pulses,134915,Multi
+2021,Chhattisgarh,Rice,192598,Multi
+2021,Chhattisgarh,Wheat,80695,Multi
+2021,Chhattisgarh,Maize,133220,Multi
+2021,Chhattisgarh,Millet,167180,Multi
+2021,Chhattisgarh,Cotton,92274,Multi
+2021,Chhattisgarh,Sugarcane,146097,Mono
+2021,Chhattisgarh,Pulses,92985,Mono
+2021,Goa,Rice,47119,Multi
+2021,Goa,Wheat,112911,Mono
+2021,Goa,Maize,41841,Multi
+2021,Goa,Millet,139268,Mono
+2021,Goa,Cotton,105905,Mono
+2021,Goa,Sugarcane,60906,Multi
+2021,Goa,Pulses,182178,Multi
+2021,Gujarat,Rice,171457,Mono
+2021,Gujarat,Wheat,155562,Multi
+2021,Gujarat,Maize,184790,Mono
+2021,Gujarat,Millet,21001,Mono
+2021,Gujarat,Cotton,73217,Mono
+2021,Gujarat,Sugarcane,132261,Mono
+2021,Gujarat,Pulses,164320,Mono
+2021,Haryana,Rice,196706,Multi
+2021,Haryana,Wheat,84864,Multi
+2021,Haryana,Maize,92966,Multi
+2021,Haryana,Millet,115828,Mono
+2021,Haryana,Cotton,94486,Mono
+2021,Haryana,Sugarcane,195335,Mono
+2021,Haryana,Pulses,134164,Multi
+2021,Himachal Pradesh,Rice,173057,Mono
+2021,Himachal Pradesh,Wheat,127558,Mono
+2021,Himachal Pradesh,Maize,182760,Multi
+2021,Himachal Pradesh,Millet,44846,Mono
+2021,Himachal Pradesh,Cotton,142943,Mono
+2021,Himachal Pradesh,Sugarcane,81112,Multi
+2021,Himachal Pradesh,Pulses,21659,Mono
+2021,Jharkhand,Rice,31702,Multi
+2021,Jharkhand,Wheat,60583,Multi
+2021,Jharkhand,Maize,70374,Mono
+2021,Jharkhand,Millet,131889,Multi
+2021,Jharkhand,Cotton,177390,Mono
+2021,Jharkhand,Sugarcane,69739,Mono
+2021,Jharkhand,Pulses,103451,Mono
+2021,Karnataka,Rice,75410,Mono
+2021,Karnataka,Wheat,20553,Mono
+2021,Karnataka,Maize,159136,Mono
+2021,Karnataka,Millet,168964,Multi
+2021,Karnataka,Cotton,51524,Multi
+2021,Karnataka,Sugarcane,99619,Mono
+2021,Karnataka,Pulses,161970,Multi
+2021,Kerala,Rice,178799,Mono
+2021,Kerala,Wheat,199877,Mono
+2021,Kerala,Maize,34858,Multi
+2021,Kerala,Millet,195334,Multi
+2021,Kerala,Cotton,119066,Mono
+2021,Kerala,Sugarcane,85627,Multi
+2021,Kerala,Pulses,86194,Mono
+2021,Madhya Pradesh,Rice,31599,Mono
+2021,Madhya Pradesh,Wheat,56503,Multi
+2021,Madhya Pradesh,Maize,157850,Multi
+2021,Madhya Pradesh,Millet,166016,Multi
+2021,Madhya Pradesh,Cotton,107664,Mono
+2021,Madhya Pradesh,Sugarcane,156516,Multi
+2021,Madhya Pradesh,Pulses,57383,Multi
+2021,Maharashtra,Rice,130938,Multi
+2021,Maharashtra,Wheat,155966,Multi
+2021,Maharashtra,Maize,81790,Multi
+2021,Maharashtra,Millet,46839,Mono
+2021,Maharashtra,Cotton,43261,Multi
+2021,Maharashtra,Sugarcane,192474,Multi
+2021,Maharashtra,Pulses,116593,Multi
+2021,Manipur,Rice,38750,Multi
+2021,Manipur,Wheat,43074,Mono
+2021,Manipur,Maize,131938,Multi
+2021,Manipur,Millet,189203,Multi
+2021,Manipur,Cotton,140005,Multi
+2021,Manipur,Sugarcane,98238,Multi
+2021,Manipur,Pulses,52888,Multi
+2021,Meghalaya,Rice,111966,Multi
+2021,Meghalaya,Wheat,173022,Mono
+2021,Meghalaya,Maize,29134,Multi
+2021,Meghalaya,Millet,68289,Mono
+2021,Meghalaya,Cotton,192912,Multi
+2021,Meghalaya,Sugarcane,58809,Mono
+2021,Meghalaya,Pulses,20228,Mono
+2021,Mizoram,Rice,163900,Multi
+2021,Mizoram,Wheat,37494,Mono
+2021,Mizoram,Maize,152859,Mono
+2021,Mizoram,Millet,189673,Mono
+2021,Mizoram,Cotton,41429,Multi
+2021,Mizoram,Sugarcane,83118,Mono
+2021,Mizoram,Pulses,155330,Mono
+2021,Nagaland,Rice,67480,Mono
+2021,Nagaland,Wheat,88515,Multi
+2021,Nagaland,Maize,39342,Multi
+2021,Nagaland,Millet,189790,Mono
+2021,Nagaland,Cotton,80994,Multi
+2021,Nagaland,Sugarcane,116456,Mono
+2021,Nagaland,Pulses,81203,Mono
+2021,Odisha,Rice,28812,Mono
+2021,Odisha,Wheat,125182,Multi
+2021,Odisha,Maize,71349,Multi
+2021,Odisha,Millet,24729,Multi
+2021,Odisha,Cotton,95847,Mono
+2021,Odisha,Sugarcane,63733,Mono
+2021,Odisha,Pulses,131630,Mono
+2021,Punjab,Rice,45700,Mono
+2021,Punjab,Wheat,134740,Multi
+2021,Punjab,Maize,149463,Multi
+2021,Punjab,Millet,161863,Multi
+2021,Punjab,Cotton,177713,Mono
+2021,Punjab,Sugarcane,49906,Mono
+2021,Punjab,Pulses,98346,Multi
+2021,Rajasthan,Rice,77933,Mono
+2021,Rajasthan,Wheat,99459,Mono
+2021,Rajasthan,Maize,186892,Multi
+2021,Rajasthan,Millet,121508,Multi
+2021,Rajasthan,Cotton,178887,Multi
+2021,Rajasthan,Sugarcane,83105,Mono
+2021,Rajasthan,Pulses,177536,Multi
+2021,Sikkim,Rice,188088,Multi
+2021,Sikkim,Wheat,102660,Multi
+2021,Sikkim,Maize,146609,Mono
+2021,Sikkim,Millet,27655,Mono
+2021,Sikkim,Cotton,76069,Multi
+2021,Sikkim,Sugarcane,49270,Mono
+2021,Sikkim,Pulses,139591,Mono
+2021,Tamil Nadu,Rice,83134,Multi
+2021,Tamil Nadu,Wheat,131973,Mono
+2021,Tamil Nadu,Maize,100754,Mono
+2021,Tamil Nadu,Millet,40043,Mono
+2021,Tamil Nadu,Cotton,148024,Mono
+2021,Tamil Nadu,Sugarcane,120807,Mono
+2021,Tamil Nadu,Pulses,164042,Mono
+2021,Telangana,Rice,168630,Multi
+2021,Telangana,Wheat,129011,Mono
+2021,Telangana,Maize,163793,Multi
+2021,Telangana,Millet,104122,Multi
+2021,Telangana,Cotton,125687,Mono
+2021,Telangana,Sugarcane,94386,Mono
+2021,Telangana,Pulses,58655,Multi
+2021,Tripura,Rice,95251,Multi
+2021,Tripura,Wheat,192517,Multi
+2021,Tripura,Maize,22500,Multi
+2021,Tripura,Millet,147371,Mono
+2021,Tripura,Cotton,100011,Multi
+2021,Tripura,Sugarcane,66101,Mono
+2021,Tripura,Pulses,85568,Mono
+2021,Uttar Pradesh,Rice,96681,Mono
+2021,Uttar Pradesh,Wheat,115854,Mono
+2021,Uttar Pradesh,Maize,37506,Multi
+2021,Uttar Pradesh,Millet,186431,Multi
+2021,Uttar Pradesh,Cotton,96716,Multi
+2021,Uttar Pradesh,Sugarcane,131310,Multi
+2021,Uttar Pradesh,Pulses,194268,Multi
+2021,Uttarakhand,Rice,73318,Multi
+2021,Uttarakhand,Wheat,117480,Multi
+2021,Uttarakhand,Maize,121942,Multi
+2021,Uttarakhand,Millet,139235,Mono
+2021,Uttarakhand,Cotton,33212,Multi
+2021,Uttarakhand,Sugarcane,154473,Mono
+2021,Uttarakhand,Pulses,114172,Mono
+2021,West Bengal,Rice,108323,Mono
+2021,West Bengal,Wheat,142219,Mono
+2021,West Bengal,Maize,177040,Multi
+2021,West Bengal,Millet,75523,Multi
+2021,West Bengal,Cotton,116230,Mono
+2021,West Bengal,Sugarcane,105225,Multi
+2021,West Bengal,Pulses,115068,Multi
+2022,Andhra Pradesh,Rice,177392,Mono
+2022,Andhra Pradesh,Wheat,118741,Multi
+2022,Andhra Pradesh,Maize,199301,Mono
+2022,Andhra Pradesh,Millet,21098,Mono
+2022,Andhra Pradesh,Cotton,28463,Multi
+2022,Andhra Pradesh,Sugarcane,157700,Multi
+2022,Andhra Pradesh,Pulses,195710,Multi
+2022,Arunachal Pradesh,Rice,118439,Multi
+2022,Arunachal Pradesh,Wheat,194427,Multi
+2022,Arunachal Pradesh,Maize,94659,Multi
+2022,Arunachal Pradesh,Millet,64320,Mono
+2022,Arunachal Pradesh,Cotton,95324,Multi
+2022,Arunachal Pradesh,Sugarcane,43069,Multi
+2022,Arunachal Pradesh,Pulses,125283,Mono
+2022,Assam,Rice,143842,Mono
+2022,Assam,Wheat,79785,Mono
+2022,Assam,Maize,43671,Multi
+2022,Assam,Millet,43031,Multi
+2022,Assam,Cotton,179110,Mono
+2022,Assam,Sugarcane,180044,Multi
+2022,Assam,Pulses,47408,Mono
+2022,Bihar,Rice,21123,Multi
+2022,Bihar,Wheat,22507,Multi
+2022,Bihar,Maize,128773,Multi
+2022,Bihar,Millet,82596,Mono
+2022,Bihar,Cotton,49159,Multi
+2022,Bihar,Sugarcane,69364,Multi
+2022,Bihar,Pulses,91506,Mono
+2022,Chhattisgarh,Rice,183114,Multi
+2022,Chhattisgarh,Wheat,135639,Multi
+2022,Chhattisgarh,Maize,184845,Multi
+2022,Chhattisgarh,Millet,91509,Multi
+2022,Chhattisgarh,Cotton,106535,Multi
+2022,Chhattisgarh,Sugarcane,65673,Mono
+2022,Chhattisgarh,Pulses,168908,Mono
+2022,Goa,Rice,176692,Mono
+2022,Goa,Wheat,168344,Multi
+2022,Goa,Maize,162225,Multi
+2022,Goa,Millet,77805,Mono
+2022,Goa,Cotton,167092,Mono
+2022,Goa,Sugarcane,138652,Mono
+2022,Goa,Pulses,38619,Mono
+2022,Gujarat,Rice,124201,Multi
+2022,Gujarat,Wheat,136012,Multi
+2022,Gujarat,Maize,86820,Multi
+2022,Gujarat,Millet,149891,Mono
+2022,Gujarat,Cotton,140460,Multi
+2022,Gujarat,Sugarcane,98165,Mono
+2022,Gujarat,Pulses,59526,Multi
+2022,Haryana,Rice,111029,Mono
+2022,Haryana,Wheat,142333,Mono
+2022,Haryana,Maize,87463,Mono
+2022,Haryana,Millet,110539,Multi
+2022,Haryana,Cotton,80101,Mono
+2022,Haryana,Sugarcane,149676,Multi
+2022,Haryana,Pulses,34852,Multi
+2022,Himachal Pradesh,Rice,115965,Mono
+2022,Himachal Pradesh,Wheat,182463,Mono
+2022,Himachal Pradesh,Maize,27109,Multi
+2022,Himachal Pradesh,Millet,81658,Multi
+2022,Himachal Pradesh,Cotton,111694,Mono
+2022,Himachal Pradesh,Sugarcane,143880,Multi
+2022,Himachal Pradesh,Pulses,130377,Mono
+2022,Jharkhand,Rice,120228,Multi
+2022,Jharkhand,Wheat,43348,Mono
+2022,Jharkhand,Maize,59010,Multi
+2022,Jharkhand,Millet,133052,Mono
+2022,Jharkhand,Cotton,92692,Multi
+2022,Jharkhand,Sugarcane,197796,Mono
+2022,Jharkhand,Pulses,76417,Multi
+2022,Karnataka,Rice,171472,Multi
+2022,Karnataka,Wheat,62456,Mono
+2022,Karnataka,Maize,130663,Mono
+2022,Karnataka,Millet,106950,Multi
+2022,Karnataka,Cotton,153144,Multi
+2022,Karnataka,Sugarcane,115726,Multi
+2022,Karnataka,Pulses,168307,Mono
+2022,Kerala,Rice,35102,Mono
+2022,Kerala,Wheat,70745,Multi
+2022,Kerala,Maize,82611,Mono
+2022,Kerala,Millet,117212,Mono
+2022,Kerala,Cotton,35616,Mono
+2022,Kerala,Sugarcane,149047,Multi
+2022,Kerala,Pulses,84192,Multi
+2022,Madhya Pradesh,Rice,155078,Mono
+2022,Madhya Pradesh,Wheat,156524,Mono
+2022,Madhya Pradesh,Maize,58451,Multi
+2022,Madhya Pradesh,Millet,123053,Mono
+2022,Madhya Pradesh,Cotton,73250,Mono
+2022,Madhya Pradesh,Sugarcane,168435,Multi
+2022,Madhya Pradesh,Pulses,142499,Mono
+2022,Maharashtra,Rice,128486,Mono
+2022,Maharashtra,Wheat,138639,Multi
+2022,Maharashtra,Maize,185251,Mono
+2022,Maharashtra,Millet,64260,Multi
+2022,Maharashtra,Cotton,152188,Multi
+2022,Maharashtra,Sugarcane,95159,Mono
+2022,Maharashtra,Pulses,118433,Multi
+2022,Manipur,Rice,135562,Mono
+2022,Manipur,Wheat,120876,Mono
+2022,Manipur,Maize,184291,Multi
+2022,Manipur,Millet,167161,Mono
+2022,Manipur,Cotton,101235,Multi
+2022,Manipur,Sugarcane,178257,Mono
+2022,Manipur,Pulses,72358,Mono
+2022,Meghalaya,Rice,167559,Mono
+2022,Meghalaya,Wheat,117425,Mono
+2022,Meghalaya,Maize,111795,Multi
+2022,Meghalaya,Millet,34866,Mono
+2022,Meghalaya,Cotton,117901,Mono
+2022,Meghalaya,Sugarcane,133424,Mono
+2022,Meghalaya,Pulses,119885,Mono
+2022,Mizoram,Rice,28514,Multi
+2022,Mizoram,Wheat,71279,Mono
+2022,Mizoram,Maize,190990,Multi
+2022,Mizoram,Millet,50324,Multi
+2022,Mizoram,Cotton,135778,Multi
+2022,Mizoram,Sugarcane,197946,Multi
+2022,Mizoram,Pulses,27017,Mono
+2022,Nagaland,Rice,142335,Multi
+2022,Nagaland,Wheat,179417,Multi
+2022,Nagaland,Maize,166387,Mono
+2022,Nagaland,Millet,161785,Mono
+2022,Nagaland,Cotton,60692,Mono
+2022,Nagaland,Sugarcane,52959,Mono
+2022,Nagaland,Pulses,156052,Mono
+2022,Odisha,Rice,66259,Mono
+2022,Odisha,Wheat,80592,Multi
+2022,Odisha,Maize,34378,Multi
+2022,Odisha,Millet,156048,Mono
+2022,Odisha,Cotton,27568,Multi
+2022,Odisha,Sugarcane,106130,Mono
+2022,Odisha,Pulses,152423,Mono
+2022,Punjab,Rice,22670,Mono
+2022,Punjab,Wheat,51174,Multi
+2022,Punjab,Maize,101566,Mono
+2022,Punjab,Millet,142756,Mono
+2022,Punjab,Cotton,49521,Mono
+2022,Punjab,Sugarcane,162434,Mono
+2022,Punjab,Pulses,121076,Mono
+2022,Rajasthan,Rice,182215,Multi
+2022,Rajasthan,Wheat,69431,Mono
+2022,Rajasthan,Maize,81521,Multi
+2022,Rajasthan,Millet,119570,Multi
+2022,Rajasthan,Cotton,172787,Multi
+2022,Rajasthan,Sugarcane,21163,Mono
+2022,Rajasthan,Pulses,102849,Mono
+2022,Sikkim,Rice,70206,Mono
+2022,Sikkim,Wheat,21106,Multi
+2022,Sikkim,Maize,146797,Multi
+2022,Sikkim,Millet,92640,Mono
+2022,Sikkim,Cotton,56146,Mono
+2022,Sikkim,Sugarcane,78968,Multi
+2022,Sikkim,Pulses,156953,Multi
+2022,Tamil Nadu,Rice,136087,Multi
+2022,Tamil Nadu,Wheat,174074,Multi
+2022,Tamil Nadu,Maize,98205,Multi
+2022,Tamil Nadu,Millet,169517,Multi
+2022,Tamil Nadu,Cotton,145518,Multi
+2022,Tamil Nadu,Sugarcane,142665,Multi
+2022,Tamil Nadu,Pulses,180066,Mono
+2022,Telangana,Rice,75625,Multi
+2022,Telangana,Wheat,62549,Multi
+2022,Telangana,Maize,147368,Multi
+2022,Telangana,Millet,88391,Mono
+2022,Telangana,Cotton,67910,Mono
+2022,Telangana,Sugarcane,149066,Mono
+2022,Telangana,Pulses,20543,Mono
+2022,Tripura,Rice,58573,Mono
+2022,Tripura,Wheat,180761,Multi
+2022,Tripura,Maize,123036,Multi
+2022,Tripura,Millet,125513,Mono
+2022,Tripura,Cotton,62414,Multi
+2022,Tripura,Sugarcane,163151,Mono
+2022,Tripura,Pulses,28536,Mono
+2022,Uttar Pradesh,Rice,130505,Mono
+2022,Uttar Pradesh,Wheat,180974,Mono
+2022,Uttar Pradesh,Maize,190744,Multi
+2022,Uttar Pradesh,Millet,160201,Mono
+2022,Uttar Pradesh,Cotton,141929,Multi
+2022,Uttar Pradesh,Sugarcane,33444,Mono
+2022,Uttar Pradesh,Pulses,77912,Mono
+2022,Uttarakhand,Rice,196914,Multi
+2022,Uttarakhand,Wheat,165559,Multi
+2022,Uttarakhand,Maize,109477,Mono
+2022,Uttarakhand,Millet,131566,Multi
+2022,Uttarakhand,Cotton,33049,Multi
+2022,Uttarakhand,Sugarcane,132047,Multi
+2022,Uttarakhand,Pulses,141110,Mono
+2022,West Bengal,Rice,26003,Multi
+2022,West Bengal,Wheat,153620,Mono
+2022,West Bengal,Maize,186498,Multi
+2022,West Bengal,Millet,97241,Mono
+2022,West Bengal,Cotton,133372,Mono
+2022,West Bengal,Sugarcane,170646,Multi
+2022,West Bengal,Pulses,80279,Mono
+2023,Andhra Pradesh,Rice,196634,Mono
+2023,Andhra Pradesh,Wheat,32532,Mono
+2023,Andhra Pradesh,Maize,86419,Multi
+2023,Andhra Pradesh,Millet,59447,Multi
+2023,Andhra Pradesh,Cotton,72995,Multi
+2023,Andhra Pradesh,Sugarcane,97318,Mono
+2023,Andhra Pradesh,Pulses,141252,Mono
+2023,Arunachal Pradesh,Rice,123960,Mono
+2023,Arunachal Pradesh,Wheat,30532,Mono
+2023,Arunachal Pradesh,Maize,183831,Multi
+2023,Arunachal Pradesh,Millet,176636,Multi
+2023,Arunachal Pradesh,Cotton,195113,Mono
+2023,Arunachal Pradesh,Sugarcane,168198,Multi
+2023,Arunachal Pradesh,Pulses,82215,Multi
+2023,Assam,Rice,124413,Mono
+2023,Assam,Wheat,116074,Multi
+2023,Assam,Maize,120542,Mono
+2023,Assam,Millet,21364,Mono
+2023,Assam,Cotton,135385,Mono
+2023,Assam,Sugarcane,88224,Multi
+2023,Assam,Pulses,55556,Multi
+2023,Bihar,Rice,138505,Multi
+2023,Bihar,Wheat,45141,Multi
+2023,Bihar,Maize,114302,Mono
+2023,Bihar,Millet,53588,Multi
+2023,Bihar,Cotton,147279,Multi
+2023,Bihar,Sugarcane,162483,Mono
+2023,Bihar,Pulses,22897,Mono
+2023,Chhattisgarh,Rice,142397,Mono
+2023,Chhattisgarh,Wheat,29597,Mono
+2023,Chhattisgarh,Maize,172076,Multi
+2023,Chhattisgarh,Millet,25101,Mono
+2023,Chhattisgarh,Cotton,194238,Multi
+2023,Chhattisgarh,Sugarcane,146654,Mono
+2023,Chhattisgarh,Pulses,78209,Mono
+2023,Goa,Rice,113646,Mono
+2023,Goa,Wheat,26690,Mono
+2023,Goa,Maize,140923,Multi
+2023,Goa,Millet,172998,Mono
+2023,Goa,Cotton,115903,Multi
+2023,Goa,Sugarcane,88392,Mono
+2023,Goa,Pulses,166618,Multi
+2023,Gujarat,Rice,69406,Multi
+2023,Gujarat,Wheat,72842,Mono
+2023,Gujarat,Maize,60734,Mono
+2023,Gujarat,Millet,141512,Mono
+2023,Gujarat,Cotton,128667,Multi
+2023,Gujarat,Sugarcane,29926,Mono
+2023,Gujarat,Pulses,187839,Multi
+2023,Haryana,Rice,37518,Multi
+2023,Haryana,Wheat,171480,Mono
+2023,Haryana,Maize,22442,Multi
+2023,Haryana,Millet,166145,Mono
+2023,Haryana,Cotton,105997,Multi
+2023,Haryana,Sugarcane,43146,Mono
+2023,Haryana,Pulses,68642,Multi
+2023,Himachal Pradesh,Rice,178723,Mono
+2023,Himachal Pradesh,Wheat,53258,Mono
+2023,Himachal Pradesh,Maize,37296,Multi
+2023,Himachal Pradesh,Millet,59881,Multi
+2023,Himachal Pradesh,Cotton,107965,Multi
+2023,Himachal Pradesh,Sugarcane,175308,Mono
+2023,Himachal Pradesh,Pulses,173076,Mono
+2023,Jharkhand,Rice,24314,Multi
+2023,Jharkhand,Wheat,122631,Multi
+2023,Jharkhand,Maize,64208,Multi
+2023,Jharkhand,Millet,152995,Mono
+2023,Jharkhand,Cotton,190692,Multi
+2023,Jharkhand,Sugarcane,92545,Multi
+2023,Jharkhand,Pulses,174302,Mono
+2023,Karnataka,Rice,61834,Multi
+2023,Karnataka,Wheat,155518,Multi
+2023,Karnataka,Maize,62260,Multi
+2023,Karnataka,Millet,61338,Multi
+2023,Karnataka,Cotton,166905,Multi
+2023,Karnataka,Sugarcane,138348,Multi
+2023,Karnataka,Pulses,52873,Mono
+2023,Kerala,Rice,51689,Multi
+2023,Kerala,Wheat,108332,Mono
+2023,Kerala,Maize,80978,Multi
+2023,Kerala,Millet,147605,Mono
+2023,Kerala,Cotton,182421,Multi
+2023,Kerala,Sugarcane,195879,Multi
+2023,Kerala,Pulses,46042,Mono
+2023,Madhya Pradesh,Rice,92741,Multi
+2023,Madhya Pradesh,Wheat,81344,Multi
+2023,Madhya Pradesh,Maize,168297,Multi
+2023,Madhya Pradesh,Millet,144504,Mono
+2023,Madhya Pradesh,Cotton,156873,Mono
+2023,Madhya Pradesh,Sugarcane,123350,Multi
+2023,Madhya Pradesh,Pulses,195978,Mono
+2023,Maharashtra,Rice,84342,Mono
+2023,Maharashtra,Wheat,49782,Mono
+2023,Maharashtra,Maize,44160,Multi
+2023,Maharashtra,Millet,129067,Multi
+2023,Maharashtra,Cotton,105473,Multi
+2023,Maharashtra,Sugarcane,165192,Multi
+2023,Maharashtra,Pulses,67144,Multi
+2023,Manipur,Rice,182448,Mono
+2023,Manipur,Wheat,80226,Multi
+2023,Manipur,Maize,50082,Multi
+2023,Manipur,Millet,62733,Mono
+2023,Manipur,Cotton,160722,Mono
+2023,Manipur,Sugarcane,40816,Multi
+2023,Manipur,Pulses,177940,Mono
+2023,Meghalaya,Rice,133840,Multi
+2023,Meghalaya,Wheat,168181,Mono
+2023,Meghalaya,Maize,151078,Multi
+2023,Meghalaya,Millet,51978,Multi
+2023,Meghalaya,Cotton,117967,Multi
+2023,Meghalaya,Sugarcane,44095,Mono
+2023,Meghalaya,Pulses,82236,Mono
+2023,Mizoram,Rice,135697,Multi
+2023,Mizoram,Wheat,78135,Multi
+2023,Mizoram,Maize,187880,Mono
+2023,Mizoram,Millet,63323,Multi
+2023,Mizoram,Cotton,109002,Multi
+2023,Mizoram,Sugarcane,20720,Mono
+2023,Mizoram,Pulses,134521,Mono
+2023,Nagaland,Rice,71887,Mono
+2023,Nagaland,Wheat,196082,Multi
+2023,Nagaland,Maize,88480,Mono
+2023,Nagaland,Millet,174399,Mono
+2023,Nagaland,Cotton,181019,Multi
+2023,Nagaland,Sugarcane,80532,Multi
+2023,Nagaland,Pulses,142307,Multi
+2023,Odisha,Rice,98150,Mono
+2023,Odisha,Wheat,152966,Mono
+2023,Odisha,Maize,74890,Multi
+2023,Odisha,Millet,162962,Mono
+2023,Odisha,Cotton,120109,Multi
+2023,Odisha,Sugarcane,189695,Multi
+2023,Odisha,Pulses,175148,Multi
+2023,Punjab,Rice,133926,Multi
+2023,Punjab,Wheat,48811,Mono
+2023,Punjab,Maize,55779,Multi
+2023,Punjab,Millet,155764,Multi
+2023,Punjab,Cotton,51536,Mono
+2023,Punjab,Sugarcane,20381,Mono
+2023,Punjab,Pulses,89810,Mono
+2023,Rajasthan,Rice,38396,Multi
+2023,Rajasthan,Wheat,83021,Mono
+2023,Rajasthan,Maize,40304,Mono
+2023,Rajasthan,Millet,37459,Mono
+2023,Rajasthan,Cotton,162560,Mono
+2023,Rajasthan,Sugarcane,60061,Multi
+2023,Rajasthan,Pulses,90243,Multi
+2023,Sikkim,Rice,30432,Mono
+2023,Sikkim,Wheat,70108,Mono
+2023,Sikkim,Maize,82093,Mono
+2023,Sikkim,Millet,109559,Mono
+2023,Sikkim,Cotton,30601,Multi
+2023,Sikkim,Sugarcane,142836,Multi
+2023,Sikkim,Pulses,106859,Multi
+2023,Tamil Nadu,Rice,96628,Mono
+2023,Tamil Nadu,Wheat,189876,Multi
+2023,Tamil Nadu,Maize,118194,Mono
+2023,Tamil Nadu,Millet,91484,Mono
+2023,Tamil Nadu,Cotton,129477,Multi
+2023,Tamil Nadu,Sugarcane,106371,Mono
+2023,Tamil Nadu,Pulses,56029,Multi
+2023,Telangana,Rice,58131,Multi
+2023,Telangana,Wheat,168574,Multi
+2023,Telangana,Maize,108632,Mono
+2023,Telangana,Millet,187434,Mono
+2023,Telangana,Cotton,62350,Mono
+2023,Telangana,Sugarcane,81719,Mono
+2023,Telangana,Pulses,84802,Multi
+2023,Tripura,Rice,161309,Multi
+2023,Tripura,Wheat,69031,Multi
+2023,Tripura,Maize,80673,Multi
+2023,Tripura,Millet,153404,Multi
+2023,Tripura,Cotton,47535,Multi
+2023,Tripura,Sugarcane,134202,Mono
+2023,Tripura,Pulses,114655,Mono
+2023,Uttar Pradesh,Rice,154853,Multi
+2023,Uttar Pradesh,Wheat,142011,Multi
+2023,Uttar Pradesh,Maize,84893,Mono
+2023,Uttar Pradesh,Millet,159784,Mono
+2023,Uttar Pradesh,Cotton,178133,Mono
+2023,Uttar Pradesh,Sugarcane,152195,Multi
+2023,Uttar Pradesh,Pulses,66155,Mono
+2023,Uttarakhand,Rice,150526,Mono
+2023,Uttarakhand,Wheat,83206,Mono
+2023,Uttarakhand,Maize,63585,Mono
+2023,Uttarakhand,Millet,111615,Multi
+2023,Uttarakhand,Cotton,147051,Mono
+2023,Uttarakhand,Sugarcane,116879,Mono
+2023,Uttarakhand,Pulses,68144,Multi
+2023,West Bengal,Rice,105974,Multi
+2023,West Bengal,Wheat,131864,Mono
+2023,West Bengal,Maize,41529,Multi
+2023,West Bengal,Millet,171765,Multi
+2023,West Bengal,Cotton,133634,Multi
+2023,West Bengal,Sugarcane,113498,Mono
+2023,West Bengal,Pulses,47278,Mono
+2024,Andhra Pradesh,Rice,45416,Multi
+2024,Andhra Pradesh,Wheat,175856,Multi
+2024,Andhra Pradesh,Maize,161343,Mono
+2024,Andhra Pradesh,Millet,102370,Multi
+2024,Andhra Pradesh,Cotton,27831,Multi
+2024,Andhra Pradesh,Sugarcane,71385,Mono
+2024,Andhra Pradesh,Pulses,54771,Multi
+2024,Arunachal Pradesh,Rice,139239,Multi
+2024,Arunachal Pradesh,Wheat,120560,Mono
+2024,Arunachal Pradesh,Maize,107960,Multi
+2024,Arunachal Pradesh,Millet,101088,Multi
+2024,Arunachal Pradesh,Cotton,140347,Multi
+2024,Arunachal Pradesh,Sugarcane,129284,Mono
+2024,Arunachal Pradesh,Pulses,152298,Multi
+2024,Assam,Rice,87042,Mono
+2024,Assam,Wheat,185188,Multi
+2024,Assam,Maize,196155,Multi
+2024,Assam,Millet,186503,Mono
+2024,Assam,Cotton,172840,Mono
+2024,Assam,Sugarcane,160667,Mono
+2024,Assam,Pulses,161230,Multi
+2024,Bihar,Rice,155837,Multi
+2024,Bihar,Wheat,189471,Mono
+2024,Bihar,Maize,114916,Mono
+2024,Bihar,Millet,155220,Multi
+2024,Bihar,Cotton,104622,Multi
+2024,Bihar,Sugarcane,57046,Multi
+2024,Bihar,Pulses,72762,Mono
+2024,Chhattisgarh,Rice,109424,Mono
+2024,Chhattisgarh,Wheat,152786,Multi
+2024,Chhattisgarh,Maize,155738,Multi
+2024,Chhattisgarh,Millet,116596,Mono
+2024,Chhattisgarh,Cotton,63202,Multi
+2024,Chhattisgarh,Sugarcane,96377,Multi
+2024,Chhattisgarh,Pulses,34971,Multi
+2024,Goa,Rice,168414,Multi
+2024,Goa,Wheat,60138,Multi
+2024,Goa,Maize,72696,Mono
+2024,Goa,Millet,102021,Mono
+2024,Goa,Cotton,36830,Mono
+2024,Goa,Sugarcane,38880,Multi
+2024,Goa,Pulses,35485,Mono
+2024,Gujarat,Rice,27066,Mono
+2024,Gujarat,Wheat,175980,Mono
+2024,Gujarat,Maize,20650,Mono
+2024,Gujarat,Millet,132620,Mono
+2024,Gujarat,Cotton,55721,Mono
+2024,Gujarat,Sugarcane,195282,Multi
+2024,Gujarat,Pulses,121248,Mono
+2024,Haryana,Rice,86089,Mono
+2024,Haryana,Wheat,109801,Multi
+2024,Haryana,Maize,136289,Multi
+2024,Haryana,Millet,151651,Multi
+2024,Haryana,Cotton,103424,Multi
+2024,Haryana,Sugarcane,128846,Mono
+2024,Haryana,Pulses,82191,Mono
+2024,Himachal Pradesh,Rice,21425,Multi
+2024,Himachal Pradesh,Wheat,74542,Mono
+2024,Himachal Pradesh,Maize,106962,Multi
+2024,Himachal Pradesh,Millet,101091,Mono
+2024,Himachal Pradesh,Cotton,45635,Multi
+2024,Himachal Pradesh,Sugarcane,193647,Mono
+2024,Himachal Pradesh,Pulses,165177,Multi
+2024,Jharkhand,Rice,151453,Mono
+2024,Jharkhand,Wheat,35261,Mono
+2024,Jharkhand,Maize,34551,Multi
+2024,Jharkhand,Millet,45980,Mono
+2024,Jharkhand,Cotton,47769,Mono
+2024,Jharkhand,Sugarcane,41228,Multi
+2024,Jharkhand,Pulses,115420,Mono
+2024,Karnataka,Rice,61676,Mono
+2024,Karnataka,Wheat,60910,Multi
+2024,Karnataka,Maize,28639,Multi
+2024,Karnataka,Millet,126937,Multi
+2024,Karnataka,Cotton,47270,Multi
+2024,Karnataka,Sugarcane,159827,Mono
+2024,Karnataka,Pulses,24918,Mono
+2024,Kerala,Rice,22740,Multi
+2024,Kerala,Wheat,153835,Mono
+2024,Kerala,Maize,119814,Multi
+2024,Kerala,Millet,54884,Multi
+2024,Kerala,Cotton,97030,Mono
+2024,Kerala,Sugarcane,84851,Multi
+2024,Kerala,Pulses,26928,Mono
+2024,Madhya Pradesh,Rice,53855,Multi
+2024,Madhya Pradesh,Wheat,32436,Mono
+2024,Madhya Pradesh,Maize,65436,Mono
+2024,Madhya Pradesh,Millet,172549,Mono
+2024,Madhya Pradesh,Cotton,115394,Mono
+2024,Madhya Pradesh,Sugarcane,44714,Multi
+2024,Madhya Pradesh,Pulses,139678,Mono
+2024,Maharashtra,Rice,190250,Multi
+2024,Maharashtra,Wheat,43555,Mono
+2024,Maharashtra,Maize,26850,Mono
+2024,Maharashtra,Millet,173037,Multi
+2024,Maharashtra,Cotton,196348,Multi
+2024,Maharashtra,Sugarcane,121094,Multi
+2024,Maharashtra,Pulses,20113,Mono
+2024,Manipur,Rice,154934,Multi
+2024,Manipur,Wheat,126554,Multi
+2024,Manipur,Maize,143511,Multi
+2024,Manipur,Millet,178095,Multi
+2024,Manipur,Cotton,100442,Mono
+2024,Manipur,Sugarcane,46130,Multi
+2024,Manipur,Pulses,100925,Multi
+2024,Meghalaya,Rice,163238,Multi
+2024,Meghalaya,Wheat,113323,Mono
+2024,Meghalaya,Maize,116172,Multi
+2024,Meghalaya,Millet,64775,Mono
+2024,Meghalaya,Cotton,153856,Mono
+2024,Meghalaya,Sugarcane,168908,Mono
+2024,Meghalaya,Pulses,145156,Multi
+2024,Mizoram,Rice,174476,Multi
+2024,Mizoram,Wheat,34329,Mono
+2024,Mizoram,Maize,67399,Multi
+2024,Mizoram,Millet,179687,Mono
+2024,Mizoram,Cotton,112094,Mono
+2024,Mizoram,Sugarcane,175929,Multi
+2024,Mizoram,Pulses,39107,Mono
+2024,Nagaland,Rice,28583,Multi
+2024,Nagaland,Wheat,156757,Mono
+2024,Nagaland,Maize,36787,Mono
+2024,Nagaland,Millet,92754,Multi
+2024,Nagaland,Cotton,40059,Multi
+2024,Nagaland,Sugarcane,48322,Mono
+2024,Nagaland,Pulses,179571,Mono
+2024,Odisha,Rice,156896,Mono
+2024,Odisha,Wheat,52000,Multi
+2024,Odisha,Maize,133272,Multi
+2024,Odisha,Millet,144942,Mono
+2024,Odisha,Cotton,155011,Multi
+2024,Odisha,Sugarcane,20507,Mono
+2024,Odisha,Pulses,73767,Mono
+2024,Punjab,Rice,137944,Multi
+2024,Punjab,Wheat,91892,Mono
+2024,Punjab,Maize,148939,Multi
+2024,Punjab,Millet,172653,Multi
+2024,Punjab,Cotton,95651,Mono
+2024,Punjab,Sugarcane,137337,Mono
+2024,Punjab,Pulses,29937,Mono
+2024,Rajasthan,Rice,135410,Multi
+2024,Rajasthan,Wheat,84176,Mono
+2024,Rajasthan,Maize,184638,Multi
+2024,Rajasthan,Millet,115145,Mono
+2024,Rajasthan,Cotton,140625,Multi
+2024,Rajasthan,Sugarcane,28086,Mono
+2024,Rajasthan,Pulses,35992,Multi
+2024,Sikkim,Rice,79476,Mono
+2024,Sikkim,Wheat,166599,Mono
+2024,Sikkim,Maize,30120,Multi
+2024,Sikkim,Millet,155703,Mono
+2024,Sikkim,Cotton,177651,Multi
+2024,Sikkim,Sugarcane,22363,Multi
+2024,Sikkim,Pulses,148364,Multi
+2024,Tamil Nadu,Rice,175870,Mono
+2024,Tamil Nadu,Wheat,148538,Multi
+2024,Tamil Nadu,Maize,79751,Mono
+2024,Tamil Nadu,Millet,55065,Mono
+2024,Tamil Nadu,Cotton,97894,Mono
+2024,Tamil Nadu,Sugarcane,143006,Multi
+2024,Tamil Nadu,Pulses,37874,Mono
+2024,Telangana,Rice,192333,Mono
+2024,Telangana,Wheat,170830,Multi
+2024,Telangana,Maize,174964,Mono
+2024,Telangana,Millet,176166,Mono
+2024,Telangana,Cotton,160245,Mono
+2024,Telangana,Sugarcane,91233,Multi
+2024,Telangana,Pulses,37945,Multi
+2024,Tripura,Rice,117778,Multi
+2024,Tripura,Wheat,116614,Multi
+2024,Tripura,Maize,152098,Multi
+2024,Tripura,Millet,169690,Multi
+2024,Tripura,Cotton,154628,Mono
+2024,Tripura,Sugarcane,128554,Mono
+2024,Tripura,Pulses,57302,Multi
+2024,Uttar Pradesh,Rice,64749,Mono
+2024,Uttar Pradesh,Wheat,196715,Multi
+2024,Uttar Pradesh,Maize,85638,Mono
+2024,Uttar Pradesh,Millet,89081,Multi
+2024,Uttar Pradesh,Cotton,101761,Multi
+2024,Uttar Pradesh,Sugarcane,100568,Multi
+2024,Uttar Pradesh,Pulses,189162,Multi
+2024,Uttarakhand,Rice,108916,Mono
+2024,Uttarakhand,Wheat,196386,Multi
+2024,Uttarakhand,Maize,71403,Multi
+2024,Uttarakhand,Millet,33889,Mono
+2024,Uttarakhand,Cotton,65971,Mono
+2024,Uttarakhand,Sugarcane,121378,Multi
+2024,Uttarakhand,Pulses,186058,Multi
+2024,West Bengal,Rice,182241,Mono
+2024,West Bengal,Wheat,80218,Multi
+2024,West Bengal,Maize,39282,Multi
+2024,West Bengal,Millet,145329,Mono
+2024,West Bengal,Cotton,141982,Multi
+2024,West Bengal,Sugarcane,128611,Mono
+2024,West Bengal,Pulses,144088,Mono
